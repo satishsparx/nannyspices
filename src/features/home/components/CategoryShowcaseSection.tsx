@@ -25,7 +25,6 @@ export function CategoryShowcaseSection({
     >
       <div id="categories-heading">
         <SectionHeading
-          eyebrow="Explore The Pantry"
           title="Shop by Category"
           teluguSubtitle="ఆంధ్ర వంటగది రుచుల విభాగాలు"
           description="From sun-cured red chillies and aromatic podis to classic veg & non-veg pickles, crisp vadiyalu, and coastal dry seafood."

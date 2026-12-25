@@ -103,7 +103,7 @@ export function ProductCard({
     <article
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}
-      className={`group relative flex overflow-hidden rounded-3xl border transition-all duration-300 ${
+      className={`group relative flex overflow-hidden rounded-2xl border transition-all duration-300 ${
         darkSurface
           ? 'border-turmeric-400/20 bg-earth-900/85 text-cream-100 hover:border-turmeric-400/45 shadow-warm-md'
           : 'border-earth-900/10 bg-white text-earth-900 hover:-translate-y-1 hover:shadow-warm-md shadow-warm-xs'
@@ -126,14 +126,15 @@ export function ProductCard({
           />
         </Link>
 
-        {/* Top Badges */}
-        <div className="pointer-events-none absolute left-3 top-3 flex flex-wrap gap-1.5">
-          <span className="pointer-events-auto rounded-md bg-white/90 p-1 shadow-xs backdrop-blur-xs">
-            <DietaryIndicator type={product.dietaryType} />
-          </span>
-          {product.bestseller && <Badge tone="chilli">Bestseller</Badge>}
-          {product.newArrival && !product.bestseller && <Badge tone="turmeric">New</Badge>}
-          {product.isDemoAddition && <Badge tone="earth">Demo Variety</Badge>}
+        {/* One primary label keeps the product photography clear. */}
+        <div className="pointer-events-none absolute left-3 top-3">
+          {product.isDemoAddition ? (
+            <Badge tone="earth">Demo variety</Badge>
+          ) : product.bestseller ? (
+            <Badge tone="chilli">Bestseller</Badge>
+          ) : product.newArrival ? (
+            <Badge tone="turmeric">New</Badge>
+          ) : null}
         </div>
 
         {/* Top Right Actions: Wishlist & Quick View */}
@@ -144,7 +145,7 @@ export function ProductCard({
             onClick={handleToggleWishlist}
             aria-label={isWishlisted ? `Remove ${product.name} from wishlist` : `Save ${product.name} to wishlist`}
             aria-pressed={isWishlisted}
-            className={`flex h-9 w-9 cursor-pointer items-center justify-center rounded-full border shadow-xs backdrop-blur-xs transition-colors ${
+            className={`flex h-11 w-11 cursor-pointer items-center justify-center rounded-full border shadow-xs backdrop-blur-xs transition-colors ${
               isWishlisted
                 ? 'border-chilli-500 bg-chilli-500 text-white'
                 : 'border-white/50 bg-white/90 text-earth-800 hover:bg-white hover:text-chilli-500'
@@ -161,61 +162,40 @@ export function ProductCard({
               type="button"
               onClick={() => onQuickView(product)}
               aria-label={`Quick view ${product.name}`}
-              className="flex h-9 w-9 cursor-pointer items-center justify-center rounded-full border border-white/50 bg-white/90 text-earth-800 shadow-xs backdrop-blur-xs transition-all hover:bg-white hover:text-chilli-500"
+              className="flex h-11 w-11 cursor-pointer items-center justify-center rounded-full border border-white/50 bg-white/90 text-earth-800 shadow-xs backdrop-blur-xs transition-all hover:bg-white hover:text-chilli-500"
             >
               <Eye className="h-4 w-4" aria-hidden="true" />
             </button>
           )}
         </div>
 
-        {/* Bottom Spice Indicator */}
-        <div className="pointer-events-none absolute bottom-3 left-3">
-          <SpiceLevelBadge level={product.spiceLevel} darkSurface />
-        </div>
+
       </div>
 
       {/* Card Body */}
       <div className="flex flex-1 flex-col justify-between p-4 sm:p-5">
         <div>
-          <div className="flex items-center justify-between gap-2">
-            <span
-              lang="te"
-              className={`font-telugu text-xs font-medium ${
-                darkSurface ? 'text-turmeric-300' : 'text-chilli-600'
-              }`}
-            >
-              {product.teluguName}
-            </span>
-            <span
-              className={`inline-flex items-center gap-1 text-xs font-medium ${
-                darkSurface ? 'text-cream-200/85' : 'text-earth-600'
-              }`}
-              title={
-                product.reviewsVerified
-                  ? 'Verified customer rating'
-                  : 'Sample preview rating'
-              }
-            >
-              <Star className="h-3.5 w-3.5 fill-turmeric-400 text-turmeric-400" aria-hidden="true" />
-              <span>{product.rating.toFixed(1)}</span>
-              <span className="opacity-65">({product.reviewCount})</span>
-            </span>
+          <div className="flex flex-wrap items-center gap-2">
+            <DietaryIndicator type={product.dietaryType} showLabel />
+            <SpiceLevelBadge level={product.spiceLevel} />
           </div>
-
-          <Link to={`/products/${product.slug}`} className="mt-1 block">
-            <h3
-              className={`font-display text-lg font-bold leading-snug transition-colors sm:text-xl ${
-                darkSurface
-                  ? 'text-white group-hover:text-turmeric-300'
-                  : 'text-earth-900 group-hover:text-chilli-500'
-              }`}
-            >
+          <Link to={`/products/${product.slug}`} className="mt-3 block">
+            <h3 className={`font-display text-xl font-bold leading-snug transition-colors ${darkSurface ? 'text-white group-hover:text-turmeric-300' : 'text-earth-900 group-hover:text-chilli-500'}`}>
               {product.name}
             </h3>
           </Link>
+          <p lang="te" className={`font-telugu mt-1 text-xs font-medium ${darkSurface ? 'text-turmeric-300' : 'text-chilli-600'}`}>
+            {product.teluguName}
+          </p>
+          {product.reviewsVerified && (
+            <span className={`mt-2 inline-flex items-center gap-1 text-xs font-medium ${darkSurface ? 'text-cream-200' : 'text-earth-600'}`}>
+              <Star className="h-3.5 w-3.5 fill-turmeric-400 text-turmeric-400" aria-hidden="true" />
+              {product.rating.toFixed(1)} ({product.reviewCount})
+            </span>
+          )}
 
           <p
-            className={`mt-1.5 line-clamp-2 text-xs leading-relaxed ${
+            className={`mt-2 line-clamp-2 text-sm leading-relaxed ${
               darkSurface ? 'text-cream-200/75' : 'text-earth-600'
             }`}
           >
@@ -271,7 +251,7 @@ export function ProductCard({
               disabled={isOutOfStock}
               whileTap={reducedMotion ? undefined : { scale: 0.96 }}
               onClick={handleAddToCart}
-              className={`inline-flex h-10 cursor-pointer items-center gap-1.5 rounded-full px-4 text-xs font-semibold transition-all disabled:cursor-not-allowed disabled:opacity-45 ${
+              className={`inline-flex h-11 cursor-pointer items-center gap-1.5 rounded-full px-4 text-sm font-semibold transition-all disabled:cursor-not-allowed disabled:opacity-45 ${
                 justAdded
                   ? 'bg-curry-500 text-white'
                   : darkSurface

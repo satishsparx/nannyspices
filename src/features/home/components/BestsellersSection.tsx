@@ -26,10 +26,9 @@ export function BestsellersSection({
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div id="bestsellers-heading" className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
           <SectionHeading
-            eyebrow="Most Loved Classics"
             title="Kitchen Bestsellers"
             teluguSubtitle="అందరికీ ఇష్టమైన ప్రత్యేక రుచులు"
-            description="Sample showcase of our signature picks across spices, leafy podis, heritage pickles, and crispy vadiyalu."
+            description="Explore signature picks across spices, leafy podis, heritage pickles, and crispy vadiyalu."
           />
 
           <div className="flex items-center gap-2 self-start md:self-end">

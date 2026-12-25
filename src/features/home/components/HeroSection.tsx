@@ -59,7 +59,7 @@ export function HeroSection() {
     <section
       ref={containerRef}
       aria-label="Hero showcase"
-      className="relative isolate flex min-h-[84dvh] items-center overflow-hidden bg-earth-950 text-cream-100"
+      className="relative isolate flex min-h-[72dvh] items-center overflow-hidden bg-earth-950 text-cream-100"
     >
       {/* Background Video or Fallback Hero Image with Subtle Parallax */}
       <motion.div
@@ -100,22 +100,6 @@ export function HeroSection() {
         aria-hidden="true"
       />
 
-      {/* Subtle Floating Spice Elements (Respecting Reduced Motion) */}
-      {!reducedMotion && (
-        <div className="pointer-events-none absolute inset-0 -z-5 overflow-hidden" aria-hidden="true">
-          <motion.div
-            animate={{ y: [0, -14, 0], rotate: [0, 6, 0] }}
-            transition={{ duration: 7, repeat: Infinity, ease: 'easeInOut' }}
-            className="absolute right-[10%] top-[18%] hidden h-20 w-20 rounded-full bg-chilli-500/20 blur-xl lg:block"
-          />
-          <motion.div
-            animate={{ y: [0, 16, 0], rotate: [0, -8, 0] }}
-            transition={{ duration: 9, repeat: Infinity, ease: 'easeInOut' }}
-            className="absolute right-[22%] bottom-[22%] hidden h-28 w-28 rounded-full bg-turmeric-400/20 blur-2xl lg:block"
-          />
-        </div>
-      )}
-
       {/* Hero Foreground Content */}
       <div className="mx-auto w-full max-w-7xl px-4 py-16 sm:px-6 sm:py-24 lg:px-8">
         <div className="max-w-2xl">
@@ -148,7 +132,7 @@ export function HeroSection() {
             {siteConfig.heroSupportingText}
           </motion.p>
 
-          <motion.div {...stagger(0.4)} className="mt-8 flex flex-wrap items-center gap-3.5">
+          <motion.div {...stagger(0.4)} className="mt-8 flex flex-wrap items-center gap-3">
             <Link to="/shop">
               <Button
                 variant="primary"
@@ -162,31 +146,14 @@ export function HeroSection() {
               <Button
                 variant="outline"
                 size="lg"
-                className="!border-cream-200/45 !text-cream-100 hover:!border-turmeric-400 hover:!bg-turmeric-400 hover:!text-earth-950"
+                className="!border-cream-200/35 !text-cream-100 hover:!border-turmeric-400 hover:!bg-turmeric-400 hover:!text-earth-950"
               >
                 Explore Our Story
               </Button>
             </Link>
           </motion.div>
 
-          {/* Heritage Highlights Strip */}
-          <motion.div
-            {...stagger(0.5)}
-            className="mt-10 grid max-w-xl grid-cols-3 gap-4 border-t border-cream-200/15 pt-6 text-xs text-cream-200/80 sm:text-sm"
-          >
-            <div>
-              <p className="font-display text-lg font-bold text-turmeric-300 sm:text-xl">6</p>
-              <p>Curated Telugu Categories</p>
-            </div>
-            <div>
-              <p className="font-display text-lg font-bold text-turmeric-300 sm:text-xl">38+</p>
-              <p>Spices, Podis & Pickles</p>
-            </div>
-            <div>
-              <p className="font-display text-lg font-bold text-turmeric-300 sm:text-xl">INR</p>
-              <p>Pack Sizes 100g – 1kg</p>
-            </div>
-          </motion.div>
+
         </div>
       </div>
 
