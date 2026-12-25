@@ -1,0 +1,30 @@
+[
+  {
+    "id": "demo-review-1",
+    "customerName": "Lakshmi Narayana R. (Demo Sample)",
+    "location": "Vijayawada, AP — Sample Preview",
+    "productOrdered": "Mango Avakaya & Karam Podi",
+    "rating": 5,
+    "quote": "Sample development testimonial: Designed to showcase verified customer appreciation for authentic Telugu aroma and warm home-style packaging once real customer reviews are collected.",
+    "teluguQuote": "ఇది డెమో సమీక్ష మాత్రమే — అసలు కస్టమర్ అభిప్రాయాలు త్వరలో జోడించబడతాయి.",
+    "isDemoSample": true
+  },
+  {
+    "id": "demo-review-2",
+    "customerName": "Sravani K. (Demo Sample)",
+    "location": "Hyderabad, TS — Sample Preview",
+    "productOrdered": "Gongura Chicken Pickle",
+    "rating": 5,
+    "quote": "Sample development testimonial: Placeholder review demonstrating how verified customer stories and dish pairing feedback will appear after store launch.",
+    "isDemoSample": true
+  },
+  {
+    "id": "demo-review-3",
+    "customerName": "Prakash V. (Demo Sample)",
+    "location": "Bengaluru, KA — Sample Preview",
+    "productOrdered": "Munagaku Podi & Minapa Vadiyalu",
+    "rating": 5,
+    "quote": "Sample development testimonial: This entire testimonial module automatically hides in production builds until verified customer feedback is enabled in site-config.ts.",
+    "isDemoSample": true
+  }
+]

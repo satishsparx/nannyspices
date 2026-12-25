@@ -1,0 +1,183 @@
+[
+  {
+    "id": "spices",
+    "slug": "spices",
+    "name": "Spices & Masala Powders",
+    "teluguName": "మసాలా పొడులు",
+    "tagline": "Sun-cured chillies, golden turmeric & aromatic everyday essentials",
+    "description": "Foundational Andhra kitchen spices milled in small illustrative batches — vibrant red chilli, warm turmeric, roasted coriander, fragrant garam masala, and tart amla powder.",
+    "image": "/media/images/spices-chilli-turmeric.webp",
+    "imageAlt": "Brass and terracotta bowls filled with red chilli powder, golden turmeric, coriander powder, and garam masala",
+    "accentColor": "#8B251C",
+    "dietaryFocus": "veg",
+    "featuredOrder": 1,
+    "subcategories": [
+      {
+        "id": "everyday-essentials",
+        "slug": "everyday-essentials",
+        "name": "Single-Origin Essentials",
+        "teluguName": "రోజువారీ కారం & పసుపు",
+        "description": "Core kitchen powders including chilli, turmeric, coriander, and amla."
+      },
+      {
+        "id": "signature-blends",
+        "slug": "signature-blends",
+        "name": "Aromatic Masala Blends",
+        "teluguName": "సుగంధ మసాలా",
+        "description": "Warm whole-spice blends crafted for biryanis, curries, and Sunday feasts."
+      }
+    ]
+  },
+  {
+    "id": "traditional-podis",
+    "slug": "traditional-podis",
+    "name": "Traditional Podis",
+    "teluguName": "సాంప్రదాయ పొడులు",
+    "tagline": "Nutty roasted spice & leafy blends made for hot rice and idli",
+    "description": "Coarsely stone-pounded Andhra podis pairing spicy chillies, iron-rich moringa, fragrant curry leaves, roasted flaxseeds, and nutty sesame.",
+    "image": "/media/images/podi-moringa-curryleaf.webp",
+    "imageAlt": "Traditional Andhra podis in stoneware bowls alongside fresh moringa and curry leaves",
+    "accentColor": "#31543B",
+    "dietaryFocus": "veg",
+    "featuredOrder": 2,
+    "subcategories": [
+      {
+        "id": "spicy-karam-podis",
+        "slug": "spicy-karam-podis",
+        "name": "Karam & Tiffin Podis",
+        "teluguName": "కారం పొడులు",
+        "description": "Classic chilli-lentil powders crafted for steaming white rice, idli, and dosa."
+      },
+      {
+        "id": "leafy-wellness-podis",
+        "slug": "leafy-wellness-podis",
+        "name": "Moringa & Curry Leaf Podis",
+        "teluguName": "ఆకుకూర పొడులు",
+        "description": "Shade-dried munagaku and aromatic karivepaku blends."
+      },
+      {
+        "id": "seed-podis",
+        "slug": "seed-podis",
+        "name": "Sesame & Flaxseed Podis",
+        "teluguName": "గింజల పొడులు",
+        "description": "Dry-roasted nuvvulu and avisi blends rich in warm nutty aroma."
+      }
+    ]
+  },
+  {
+    "id": "veg-pickles",
+    "slug": "veg-pickles",
+    "name": "Vegetarian Pickles",
+    "teluguName": "శాకాహార పచ్చళ్ళు",
+    "tagline": "Bold Telugu avakayas & tangy kitchen pickles preserved with spice",
+    "description": "From iconic summer Mango Avakaya and fiery Mirchi Pickle to tangy Tomato, sweet-tart Allam, crisp Dosakaya, Usirikaya, Onion, and Cauliflower pickles.",
+    "image": "/media/images/pickle-mango-avakaya.webp",
+    "imageAlt": "Rich red Andhra Mango Avakaya pickle in glass jar surrounded by mustard seeds and chillies",
+    "accentColor": "#8B251C",
+    "dietaryFocus": "veg",
+    "featuredOrder": 3,
+    "subcategories": [
+      {
+        "id": "classic-avakaya",
+        "slug": "classic-avakaya",
+        "name": "Heritage Avakayas",
+        "teluguName": "ఆవకాయ రకాలు",
+        "description": "Mustard-and-chilli cured mango, amla, onion, cauliflower, and dosakaya pickles."
+      },
+      {
+        "id": "tangy-allam-tomato",
+        "slug": "tangy-allam-tomato",
+        "name": "Tomato, Ginger & Mirchi",
+        "teluguName": "టమాటా & అల్లం పచ్చళ్ళు",
+        "description": "Bold tiffin and rice-ready pickles featuring ripe tomatoes, ginger, and red chillies."
+      }
+    ]
+  },
+  {
+    "id": "non-veg-pickles",
+    "slug": "non-veg-pickles",
+    "name": "Non-Vegetarian Pickles",
+    "teluguName": "మాంసాహార పచ్చళ్ళు",
+    "tagline": "Slow-roasted meat & coastal seafood steeped in fiery Telugu masala",
+    "description": "Rich, deeply aromatic pickles featuring tender boneless and bone-in chicken, tangy Gongura chicken, slow-braised mutton, coastal fish, and spiced prawns.",
+    "image": "/media/images/pickle-chicken-gongura.webp",
+    "imageAlt": "Spicy Andhra chicken and gongura chicken pickle in dark stoneware bowl with roasted chillies",
+    "accentColor": "#4f140e",
+    "dietaryFocus": "non-veg",
+    "featuredOrder": 4,
+    "subcategories": [
+      {
+        "id": "poultry-meat-pickles",
+        "slug": "poultry-meat-pickles",
+        "name": "Chicken & Mutton Pickles",
+        "teluguName": "చికెన్ & మటన్ పచ్చళ్ళు",
+        "description": "Slow-cooked poultry and tender mutton sealed in bold Andhra spices."
+      },
+      {
+        "id": "seafood-pickles",
+        "slug": "seafood-pickles",
+        "name": "Coastal Seafood Pickles",
+        "teluguName": "చేపలు & రొయ్యల పచ్చళ్ళు",
+        "description": "Firm coastal fish and tiger prawns infused with tangy spices and garlic."
+      }
+    ]
+  },
+  {
+    "id": "vadiyalu",
+    "slug": "vadiyalu",
+    "name": "Traditional Vadiyalu",
+    "teluguName": "సాంప్రదాయ వడియాలు",
+    "tagline": "Crisp sun-dried fryums that complete every classic Andhra lunch",
+    "description": "Lacy rice, urad dal, and sago fryums shaped for golden frying — plus additional seasonal demonstration varieties awaiting final menu confirmation.",
+    "image": "/media/images/vadiyalu-varieties.webp",
+    "imageAlt": "Traditional Andhra sun-dried and crispy golden fried vadiyalu served on woven tray",
+    "accentColor": "#E5A329",
+    "dietaryFocus": "veg",
+    "featuredOrder": 5,
+    "subcategories": [
+      {
+        "id": "dal-grain-vadiyalu",
+        "slug": "dal-grain-vadiyalu",
+        "name": "Classic Dal & Grain Vadiyalu",
+        "teluguName": "మినప, బియ్యం & సగ్గుబియ్యం",
+        "description": "Traditional urad dal, rice flour, and sago sun-dried crisps."
+      },
+      {
+        "id": "seasonal-fryums",
+        "slug": "seasonal-fryums",
+        "name": "Additional Demo Varieties",
+        "teluguName": "అదనపు వడియాలు",
+        "description": "Suggested seasonal demo varieties pending final owner confirmation."
+      }
+    ]
+  },
+  {
+    "id": "dry-non-veg",
+    "slug": "dry-non-veg",
+    "name": "Dry Non-Vegetarian Products",
+    "teluguName": "ఎండు చేపలు & రొయ్యలు",
+    "tagline": "Cleaned, sun-dried coastal fish, anchovies & prawns for savory curries",
+    "description": "Traditional dried coastal delicacies — whole and small dry fish, crisp dry anchovies (nethallu), and small to large dry prawns ready for fiery Andhra fries and curries.",
+    "image": "/media/images/dry-prawns-varieties.webp",
+    "imageAlt": "Cleaned sun-dried coastal prawns and dry fish arranged with red chillies and sea salt",
+    "accentColor": "#39251C",
+    "dietaryFocus": "non-veg",
+    "featuredOrder": 6,
+    "subcategories": [
+      {
+        "id": "dried-fish",
+        "slug": "dried-fish",
+        "name": "Dry Fish & Anchovies",
+        "teluguName": "ఎండు చేపలు & నెత్తళ్ళు",
+        "description": "Sun-dried fish fillets, small fish, and coastal anchovies."
+      },
+      {
+        "id": "dried-prawns",
+        "slug": "dried-prawns",
+        "name": "Dry Prawns",
+        "teluguName": "ఎండు రొయ్యలు",
+        "description": "Graded small, standard, and jumbo sun-dried coastal prawns."
+      }
+    ]
+  }
+]

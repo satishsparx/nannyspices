@@ -1,0 +1,163 @@
+@import "tailwindcss";
+
+@theme {
+  --color-chilli-50: #fcf2f1;
+  --color-chilli-100: #f8e1de;
+  --color-chilli-200: #f0c2bc;
+  --color-chilli-300: #e2968d;
+  --color-chilli-400: #cd6356;
+  --color-chilli-500: #8B251C;
+  --color-chilli-600: #781f17;
+  --color-chilli-700: #631912;
+  --color-chilli-800: #4f140e;
+  --color-chilli-900: #3a0f0a;
+
+  --color-turmeric-50: #fef9ec;
+  --color-turmeric-100: #fcf0cb;
+  --color-turmeric-200: #f8de93;
+  --color-turmeric-300: #f3c85b;
+  --color-turmeric-400: #E5A329;
+  --color-turmeric-500: #d18c17;
+  --color-turmeric-600: #aa6c10;
+  --color-turmeric-700: #84500f;
+  --color-turmeric-800: #643c0e;
+  --color-turmeric-900: #4c2d0c;
+
+  --color-curry-50: #f2f7f3;
+  --color-curry-100: #e0ebe2;
+  --color-curry-200: #c2d7c7;
+  --color-curry-300: #96b99f;
+  --color-curry-400: #659372;
+  --color-curry-500: #31543B;
+  --color-curry-600: #284530;
+  --color-curry-700: #213827;
+  --color-curry-800: #1a2d1f;
+  --color-curry-900: #142218;
+
+  --color-cream-50: #FFFFFF;
+  --color-cream-100: #FFFBF5;
+  --color-cream-200: #FFF5E5;
+  --color-cream-300: #F8E8CE;
+  --color-cream-400: #EED5AE;
+  --color-cream-500: #DEC090;
+
+  --color-earth-50: #f7f3f0;
+  --color-earth-100: #ebe1db;
+  --color-earth-200: #d7c4b9;
+  --color-earth-300: #bda090;
+  --color-earth-400: #9e7966;
+  --color-earth-500: #7f5947;
+  --color-earth-600: #654436;
+  --color-earth-700: #513529;
+  --color-earth-800: #432b21;
+  --color-earth-900: #39251C;
+  --color-earth-950: #21140E;
+
+  --font-display: "Playfair Display", Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-telugu: "Noto Sans Telugu", "Plus Jakarta Sans", sans-serif;
+
+  --shadow-warm-xs: 0 2px 8px -2px rgba(57, 37, 28, 0.08);
+  --shadow-warm-sm: 0 6px 18px -4px rgba(57, 37, 28, 0.10);
+  --shadow-warm-md: 0 12px 30px -8px rgba(57, 37, 28, 0.14);
+  --shadow-warm-lg: 0 24px 48px -12px rgba(57, 37, 28, 0.18);
+  --shadow-chilli-glow: 0 10px 28px -6px rgba(139, 37, 28, 0.28);
+
+  --radius-editorial: 1.25rem;
+  --radius-pill: 9999px;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--color-cream-200);
+    color: var(--color-earth-900);
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+    min-height: 100dvh;
+    background-color: var(--color-cream-200);
+    color: var(--color-earth-900);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  h1, h2, h3, h4, .font-editorial {
+    font-family: var(--font-display);
+  }
+
+  .font-telugu {
+    font-family: var(--font-telugu);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-chilli-500);
+    outline-offset: 3px;
+  }
+}
+
+/* Subtle traditional Telugu kolam / textile lattice pattern */
+.pattern-kolam {
+  background-image: radial-gradient(circle at 1px 1px, rgba(139, 37, 28, 0.08) 1px, transparent 0),
+    radial-gradient(circle at 13px 13px, rgba(229, 163, 41, 0.11) 1.2px, transparent 0);
+  background-size: 26px 26px;
+}
+
+.pattern-kolam-dark {
+  background-image: radial-gradient(circle at 1px 1px, rgba(229, 163, 41, 0.11) 1px, transparent 0),
+    radial-gradient(circle at 15px 15px, rgba(255, 245, 229, 0.06) 1.2px, transparent 0);
+  background-size: 30px 30px;
+}
+
+/* Heritage scalloped divider accent */
+.heritage-border-top {
+  border-top: 1px solid rgba(57, 37, 28, 0.12);
+}
+
+/* Custom scrollbar for editorial polish */
+::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f8e8ce;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #8b251c;
+  border-radius: 9999px;
+  border: 2px solid #f8e8ce;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #631912;
+}
+
+/* Respect prefers-reduced-motion everywhere */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Hide scrollbars inside horizontal mobile carousels when needed */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

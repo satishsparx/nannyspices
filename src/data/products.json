@@ -1,0 +1,1602 @@
+[
+  {
+    "id": "red-chilli-powder",
+    "slug": "red-chilli-powder",
+    "name": "Red Chilli Powder",
+    "teluguName": "ఎండు మిర్చి కారం పొడి",
+    "categoryId": "spices",
+    "subcategoryId": "everyday-essentials",
+    "shortDescription": "Vibrant Andhra-style sun-cured red chilli powder crafted for everyday curries, fries, and tadkas.",
+    "detailedDescription": "An illustrative staple in our Spices & Masala collection, this bright crimson chilli powder highlights the bold color and warm lingering heat prized across Telugu home kitchens. Sample description provided until final batch specification is confirmed.",
+    "images": [
+      {
+        "url": "/media/images/spices-chilli-turmeric.webp",
+        "alt": "Vibrant red chilli powder in a hammered brass bowl beside turmeric and whole dried chillies",
+        "isIllustrative": true
+      },
+      {
+        "url": "/media/images/packaging-collection.webp",
+        "alt": "Nanny Spices kraft pouch packaging concept with whole red chillies",
+        "isIllustrative": true
+      }
+    ],
+    "videoUrl": "/media/videos/spice-grinding-loop.webm",
+    "videoPoster": "/media/images/spices-chilli-turmeric.webp",
+    "ingredients": ["Sun-dried Red Chillies (Illustrative sample listing)"],
+    "ingredientsNote": "Sample ingredient listing for demo storefront preview; final verified batch ingredients will be confirmed prior to commercial launch.",
+    "allergenInfo": "Packed in a facility handling sesame, mustard, and tree nuts (sample advisory).",
+    "storageInstructions": "Store in an airtight jar away from moisture, kitchen steam, and direct sunlight.",
+    "shelfLife": "Sample estimate: up to 9 months (unverified; final tested shelf life will be confirmed).",
+    "shelfLifeVerified": false,
+    "spiceLevel": "spicy",
+    "dietaryType": "veg",
+    "variants": [
+      { "id": "rcp-100", "weight": "100g", "weightGrams": 100, "price": 95, "originalPrice": 115, "stock": 42, "sku": "NS-RCP-100" },
+      { "id": "rcp-250", "weight": "250g", "weightGrams": 250, "price": 215, "originalPrice": 250, "stock": 28, "sku": "NS-RCP-250" },
+      { "id": "rcp-500", "weight": "500g", "weightGrams": 500, "price": 399, "originalPrice": 460, "stock": 19, "sku": "NS-RCP-500" },
+      { "id": "rcp-1000", "weight": "1kg", "weightGrams": 1000, "price": 760, "originalPrice": 850, "stock": 10, "sku": "NS-RCP-1000" }
+    ],
+    "stockStatus": "in-stock",
+    "featured": true,
+    "bestseller": true,
+    "newArrival": false,
+    "isProductionVerified": false,
+    "rating": 4.8,
+    "reviewCount": 34,
+    "reviewsVerified": false,
+    "servingSuggestions": ["Everyday dal & sambar tempering", "Spicy Andhra vegetable stir-fries", "Marinades for curries and roasts"],
+    "relatedProductIds": ["turmeric-powder", "coriander-powder", "karam-podi", "mango-avakaya"],
+    "tags": ["chilli", "guntur", "essential", "mirchi", "karam"]
+  },
+  {
+    "id": "turmeric-powder",
+    "slug": "turmeric-powder",
+    "name": "Turmeric Powder",
+    "teluguName": "పసుపు పొడి",
+    "categoryId": "spices",
+    "subcategoryId": "everyday-essentials",
+    "shortDescription": "Earthy golden turmeric powder milled for vibrant colour and warm everyday aroma.",
+    "detailedDescription": "Rich golden-amber turmeric powder formulated for daily tadkas, pappu, pulusu, and festive cooking. Sample storefront listing designed to showcase packaging and variant pricing.",
+    "images": [
+      {
+        "url": "/media/images/spices-chilli-turmeric.webp",
+        "alt": "Golden turmeric powder in a brass bowl beside red chilli and whole spices",
+        "isIllustrative": true
+      },
+      {
+        "url": "/media/images/telugu-kitchen-story.webp",
+        "alt": "Whole golden turmeric rhizomes in woven bamboo tray on rustic kitchen table",
+        "isIllustrative": true
+      }
+    ],
+    "ingredients": ["Dried Turmeric Rhizomes (Illustrative sample listing)"],
+    "ingredientsNote": "Sample ingredient listing pending verified batch documentation.",
+    "allergenInfo": "Free from major allergens; handled in a multi-spice kitchen (sample advisory).",
+    "storageInstructions": "Keep tightly sealed in a cool, dry pantry using a completely dry spoon.",
+    "shelfLife": "Sample estimate: up to 12 months (pending verification).",
+    "shelfLifeVerified": false,
+    "spiceLevel": "mild",
+    "dietaryType": "veg",
+    "variants": [
+      { "id": "trp-100", "weight": "100g", "weightGrams": 100, "price": 75, "originalPrice": 90, "stock": 50, "sku": "NS-TRP-100" },
+      { "id": "trp-250", "weight": "250g", "weightGrams": 250, "price": 175, "originalPrice": 205, "stock": 35, "sku": "NS-TRP-250" },
+      { "id": "trp-500", "weight": "500g", "weightGrams": 500, "price": 330, "stock": 22, "sku": "NS-TRP-500" },
+      { "id": "trp-1000", "weight": "1kg", "weightGrams": 1000, "price": 620, "stock": 14, "sku": "NS-TRP-1000" }
+    ],
+    "stockStatus": "in-stock",
+    "featured": true,
+    "bestseller": true,
+    "newArrival": false,
+    "isProductionVerified": false,
+    "rating": 4.9,
+    "reviewCount": 29,
+    "reviewsVerified": false,
+    "servingSuggestions": ["Daily pappu & rasam", "Golden turmeric milk", "Vegetable & meat marinades"],
+    "relatedProductIds": ["red-chilli-powder", "coriander-powder", "amla-powder"],
+    "tags": ["pasupu", "turmeric", "golden", "everyday"]
+  },
+  {
+    "id": "coriander-powder",
+    "slug": "coriander-powder",
+    "name": "Coriander Powder",
+    "teluguName": "ధనియాల పొడి",
+    "categoryId": "spices",
+    "subcategoryId": "everyday-essentials",
+    "shortDescription": "Warm, citrusy roasted coriander seed powder for rounded Andhra gravies and fries.",
+    "detailedDescription": "Fragrant dhaniya powder evoking roasted whole coriander seeds with light floral sweetness to balance bold red chillies in curries and chutneys. Sample listing.",
+    "images": [
+      {
+        "url": "/media/images/spices-amla-coriander.webp",
+        "alt": "Aromatic coriander powder and whole coriander seeds in terracotta bowls",
+        "isIllustrative": true
+      },
+      {
+        "url": "/media/images/spices-chilli-turmeric.webp",
+        "alt": "Coriander powder paired with red chilli and turmeric",
+        "isIllustrative": true
+      }
+    ],
+    "ingredients": ["Whole Coriander Seeds (Illustrative sample listing)"],
+    "ingredientsNote": "Sample ingredient listing pending final production verification.",
+    "allergenInfo": "Packed in a shared spice environment (sample advisory).",
+    "storageInstructions": "Store sealed in a dry amber jar away from heat.",
+    "shelfLife": "Sample estimate: up to 9 months (pending verification).",
+    "shelfLifeVerified": false,
+    "spiceLevel": "mild",
+    "dietaryType": "veg",
+    "variants": [
+      { "id": "crp-100", "weight": "100g", "weightGrams": 100, "price": 79, "stock": 38, "sku": "NS-CRP-100" },
+      { "id": "crp-250", "weight": "250g", "weightGrams": 250, "price": 180, "stock": 26, "sku": "NS-CRP-250" },
+      { "id": "crp-500", "weight": "500g", "weightGrams": 500, "price": 340, "stock": 18, "sku": "NS-CRP-500" }
+    ],
+    "stockStatus": "in-stock",
+    "featured": false,
+    "bestseller": false,
+    "newArrival": false,
+    "isProductionVerified": false,
+    "rating": 4.7,
+    "reviewCount": 18,
+    "reviewsVerified": false,
+    "servingSuggestions": ["Kura & thick gravy bases", "Masala powders and spice rubs", "Stuffed brinjal gutti vankaya"],
+    "relatedProductIds": ["garam-masala", "red-chilli-powder", "turmeric-powder"],
+    "tags": ["dhaniya", "coriander", "gravy", "mild"]
+  },
+  {
+    "id": "garam-masala",
+    "slug": "garam-masala",
+    "name": "Garam Masala",
+    "teluguName": "గరం మసాలా",
+    "categoryId": "spices",
+    "subcategoryId": "signature-blends",
+    "shortDescription": "Rich roasted blend of cloves, cinnamon, cardamom, and whole spices for festive Telugu dishes.",
+    "detailedDescription": "An expressive aromatic finishing blend designed for Sunday biryanis, rich vegetable kormas, and hearty meat curries. Sample listing showcasing Nanny Spices variant structure.",
+    "images": [
+      {
+        "url": "/media/images/spices-chilli-turmeric.webp",
+        "alt": "Garam masala blend alongside whole cinnamon, star anise, cloves, and cardamom",
+        "isIllustrative": true
+      },
+      {
+        "url": "/media/images/prep-grinding-packing.webp",
+        "alt": "Freshly stone-pounded spice blend in mortar",
+        "isIllustrative": true
+      }
+    ],
+    "ingredients": ["Coriander", "Cumin", "Black Pepper", "Cinnamon", "Cloves", "Green Cardamom", "Bay Leaf (Illustrative blend)"],
+    "ingredientsNote": "Exact blend ratios are illustrative placeholders until confirmed by the kitchen team.",
+    "allergenInfo": "Multi-spice blend (sample advisory).",
+    "storageInstructions": "Keep tightly capped to preserve volatile essential spice oils.",
+    "shelfLife": "Sample estimate: up to 8 months (pending verification).",
+    "shelfLifeVerified": false,
+    "spiceLevel": "medium",
+    "dietaryType": "veg",
+    "variants": [
+      { "id": "gms-100", "weight": "100g", "weightGrams": 100, "price": 135, "originalPrice": 155, "stock": 32, "sku": "NS-GMS-100" },
+      { "id": "gms-250", "weight": "250g", "weightGrams": 250, "price": 310, "originalPrice": 350, "stock": 20, "sku": "NS-GMS-250" },
+      { "id": "gms-500", "weight": "500g", "weightGrams": 500, "price": 590, "stock": 9, "sku": "NS-GMS-500" }
+    ],
+    "stockStatus": "in-stock",
+    "featured": true,
+    "bestseller": false,
+    "newArrival": false,
+    "isProductionVerified": false,
+    "rating": 4.8,
+    "reviewCount": 22,
+    "reviewsVerified": false,
+    "servingSuggestions": ["Biryani & pulao finishing spice", "Paneer & mushroom masala", "Rich meat & coastal curries"],
+    "relatedProductIds": ["coriander-powder", "red-chilli-powder", "chicken-boneless-pickle"],
+    "tags": ["masala", "biryani", "whole spices", "aromatic"]
+  },
+  {
+    "id": "amla-powder",
+    "slug": "amla-powder",
+    "name": "Amla Powder",
+    "teluguName": "ఉసిరికాయ పొడి",
+    "categoryId": "spices",
+    "subcategoryId": "everyday-essentials",
+    "shortDescription": "Tangy dried Indian gooseberry powder crafted for pantry infusions and traditional blends.",
+    "detailedDescription": "Tart and bright sun-dried usirikaya powder presented as part of our traditional kitchen essentials catalogue. Note: No unverified medical or health claims are made.",
+    "images": [
+      {
+        "url": "/media/images/spices-amla-coriander.webp",
+        "alt": "Dried amla powder beside fresh green Indian gooseberries in a terracotta bowl",
+        "isIllustrative": true
+      }
+    ],
+    "ingredients": ["Dried Indian Gooseberry / Amla (Illustrative sample listing)"],
+    "ingredientsNote": "Sample ingredient listing pending final production confirmation.",
+    "allergenInfo": "Single-ingredient plant powder packed in a shared kitchen.",
+    "storageInstructions": "Store in an airtight glass jar away from humidity.",
+    "shelfLife": "Sample estimate: up to 12 months (pending verification).",
+    "shelfLifeVerified": false,
+    "spiceLevel": "mild",
+    "dietaryType": "veg",
+    "variants": [
+      { "id": "amp-100", "weight": "100g", "weightGrams": 100, "price": 110, "stock": 25, "sku": "NS-AMP-100" },
+      { "id": "amp-250", "weight": "250g", "weightGrams": 250, "price": 245, "stock": 18, "sku": "NS-AMP-250" }
+    ],
+    "stockStatus": "in-stock",
+    "featured": false,
+    "bestseller": false,
+    "newArrival": true,
+    "isProductionVerified": false,
+    "rating": 4.6,
+    "reviewCount": 11,
+    "reviewsVerified": false,
+    "servingSuggestions": ["Tangy pantry spice infusions", "Traditional rasam twists", "Everyday pantry chutney blends"],
+    "relatedProductIds": ["usirikaya-pickle", "turmeric-powder", "munagaku-podi"],
+    "tags": ["amla", "usirikaya", "tangy", "gooseberry"]
+  },
+  {
+    "id": "karam-podi",
+    "slug": "karam-podi",
+    "name": "Karam Podi",
+    "teluguName": "కారం పొడి",
+    "categoryId": "traditional-podis",
+    "subcategoryId": "spicy-karam-podis",
+    "shortDescription": "Iconic fiery Andhra roasted chilli-lentil powder made to melt into hot rice and ghee.",
+    "detailedDescription": "Crafted in the spirit of beloved Telugu dining tables, Karam Podi balances roasted lentils, garlic, cumin, and bright red chillies. Pair with piping hot rice or soft idlis.",
+    "images": [
+      {
+        "url": "/media/images/podi-karam-idli.webp",
+        "alt": "Fiery red Karam Podi in ceramic bowl beside steamed idli and roasted chillies",
+        "isIllustrative": true
+      },
+      {
+        "url": "/media/images/meal-rice-karampodi-ghee.webp",
+        "alt": "Hot white rice served with Karam Podi and melting ghee",
+        "isIllustrative": true
+      }
+    ],
+    "videoUrl": "/media/videos/meal-serving-loop.webm",
+    "videoPoster": "/media/images/meal-rice-karampodi-ghee.webp",
+    "ingredients": ["Red Chillies", "Roasted Bengal Gram", "Urad Dal", "Garlic", "Cumin", "Salt", "Curry Leaves (Illustrative blend)"],
+    "ingredientsNote": "Sample recipe composition; verified kitchen recipe confirmed prior to commercial batching.",
+    "allergenInfo": "Contains legumes; processed in a kitchen handling sesame and mustard.",
+    "storageInstructions": "Keep sealed cleanly; use dry spoon for best aroma retention.",
+    "shelfLife": "Sample estimate: up to 6 months (pending verification).",
+    "shelfLifeVerified": false,
+    "spiceLevel": "extra-spicy",
+    "dietaryType": "veg",
+    "variants": [
+      { "id": "kmp-100", "weight": "100g", "weightGrams": 100, "price": 115, "originalPrice": 135, "stock": 48, "sku": "NS-KMP-100" },
+      { "id": "kmp-250", "weight": "250g", "weightGrams": 250, "price": 249, "originalPrice": 289, "stock": 31, "sku": "NS-KMP-250" },
+      { "id": "kmp-500", "weight": "500g", "weightGrams": 500, "price": 465, "originalPrice": 520, "stock": 14, "sku": "NS-KMP-500" }
+    ],
+    "stockStatus": "in-stock",
+    "featured": true,
+    "bestseller": true,
+    "newArrival": false,
+    "isProductionVerified": false,
+    "rating": 4.9,
+    "reviewCount": 52,
+    "reviewsVerified": false,
+    "servingSuggestions": ["Steaming rice with melted cow ghee", "Soft idlis & crisp uttapam with sesame oil", "Quick dosa spread"],
+    "relatedProductIds": ["karivepaku-podi", "munagaku-podi", "nuvvulu-podi", "minapa-vadiyalu"],
+    "tags": ["podi", "karam", "idli", "rice", "ghee"]
+  },
+  {
+    "id": "munagaku-podi",
+    "slug": "munagaku-podi",
+    "name": "Munagaku Podi — Moringa Leaf Powder",
+    "teluguName": "మునగాకు పొడి",
+    "categoryId": "traditional-podis",
+    "subcategoryId": "leafy-wellness-podis",
+    "shortDescription": "Earthy, deeply savoury moringa leaf podi roasted gently with dals, cumin, and mild spice.",
+    "detailedDescription": "Prepared with shade-dried moringa leaves and comforting toasted lentils for everyday rice bowls and tiffins. Sample storefront listing.",
+    "images": [
+      {
+        "url": "/media/images/podi-moringa-curryleaf.webp",
+        "alt": "Deep green Munagaku moringa podi in stoneware bowl surrounded by fresh moringa leaves",
+        "isIllustrative": true
+      }
+    ],
+    "ingredients": ["Moringa Leaves", "Urad Dal", "Chana Dal", "Red Chillies", "Garlic", "Cumin", "Tamarind", "Salt (Illustrative blend)"],
+    "ingredientsNote": "Sample ingredients listed for demonstration; final ratios verified before production.",
+    "allergenInfo": "Contains dals; processed in a kitchen handling sesame and nuts.",
+    "storageInstructions": "Store sealed away from sunlight to maintain natural deep green colour.",
+    "shelfLife": "Sample estimate: up to 5 months (pending verification).",
+    "shelfLifeVerified": false,
+    "spiceLevel": "medium",
+    "dietaryType": "veg",
+    "variants": [
+      { "id": "mnp-100", "weight": "100g", "weightGrams": 100, "price": 125, "originalPrice": 145, "stock": 36, "sku": "NS-MNP-100" },
+      { "id": "mnp-250", "weight": "250g", "weightGrams": 250, "price": 275, "originalPrice": 310, "stock": 21, "sku": "NS-MNP-250" },
+      { "id": "mnp-500", "weight": "500g", "weightGrams": 500, "price": 510, "stock": 10, "sku": "NS-MNP-500" }
+    ],
+    "stockStatus": "in-stock",
+    "featured": true,
+    "bestseller": true,
+    "newArrival": false,
+    "isProductionVerified": false,
+    "rating": 4.8,
+    "reviewCount": 27,
+    "reviewsVerified": false,
+    "servingSuggestions": ["Hot rice with warm ghee", "Sprinkled over roasted vegetables", "Idli & pesara dosa accompaniment"],
+    "relatedProductIds": ["munagaku-avisi-podi", "munagaku-nuvvulu-podi", "munagaku-karivepaku-podi-blend"],
+    "tags": ["munagaku", "moringa", "leafy", "podi"]
+  },
+  {
+    "id": "munagaku-avisi-podi",
+    "slug": "munagaku-avisi-podi",
+    "name": "Munagaku Avisi Podi — Moringa & Flaxseed Blend",
+    "teluguName": "మునగాకు అవిసె పొడి",
+    "categoryId": "traditional-podis",
+    "subcategoryId": "leafy-wellness-podis",
+    "shortDescription": "Savory moringa leaves stone-blended with nutty dry-roasted flaxseeds and gentle garlic spice.",
+    "detailedDescription": "A hearty nutty fusion combining leafy munagaku with toasted brown flaxseeds and warm kitchen spices. Illustrative sample product listing.",
+    "images": [
+      {
+        "url": "/media/images/podi-moringa-curryleaf.webp",
+        "alt": "Moringa and flaxseed podi blend with fresh moringa leaves and golden seeds",
+        "isIllustrative": true
+      },
+      {
+        "url": "/media/images/podi-sesame-flaxseed.webp",
+        "alt": "Roasted flaxseed and moringa podi texture close-up",
+        "isIllustrative": true
+      }
+    ],
+    "ingredients": ["Moringa Leaves", "Roasted Flaxseeds", "Urad Dal", "Red Chillies", "Cumin", "Garlic", "Salt (Illustrative blend)"],
+    "ingredientsNote": "Sample recipe listing pending final commercial batch specifications.",
+    "allergenInfo": "Contains legumes and flaxseeds; processed alongside sesame.",
+    "storageInstructions": "Keep sealed in a cool dark cupboard or refrigerate for extended freshness.",
+    "shelfLife": "Sample estimate: up to 4 months (pending verification).",
+    "shelfLifeVerified": false,
+    "spiceLevel": "medium",
+    "dietaryType": "veg",
+    "variants": [
+      { "id": "map-100", "weight": "100g", "weightGrams": 100, "price": 135, "stock": 24, "sku": "NS-MAP-100" },
+      { "id": "map-250", "weight": "250g", "weightGrams": 250, "price": 295, "stock": 15, "sku": "NS-MAP-250" },
+      { "id": "map-500", "weight": "500g", "weightGrams": 500, "price": 545, "stock": 8, "sku": "NS-MAP-500" }
+    ],
+    "stockStatus": "in-stock",
+    "featured": false,
+    "bestseller": false,
+    "newArrival": true,
+    "isProductionVerified": false,
+    "rating": 4.7,
+    "reviewCount": 14,
+    "reviewsVerified": false,
+    "servingSuggestions": ["Warm steamed rice with ghee", "Ragi sankati or millet bowls", "Morning idli dip"],
+    "relatedProductIds": ["munagaku-podi", "avisi-podi", "munagaku-nuvvulu-podi"],
+    "tags": ["munagaku", "avisi", "flaxseed", "moringa"]
+  },
+  {
+    "id": "munagaku-nuvvulu-podi",
+    "slug": "munagaku-nuvvulu-podi",
+    "name": "Munagaku Nuvvulu Podi — Moringa & Sesame Blend",
+    "teluguName": "మునగాకు నువ్వుల పొడి",
+    "categoryId": "traditional-podis",
+    "subcategoryId": "leafy-wellness-podis",
+    "shortDescription": "Rich toasted sesame meets aromatic moringa leaves for a silky, nutty everyday rice podi.",
+    "detailedDescription": "Dry-roasted sesame seeds lend a creamy depth that softens the brisk herbal aroma of shade-dried moringa leaves. Sample catalogue product.",
+    "images": [
+      {
+        "url": "/media/images/podi-sesame-flaxseed.webp",
+        "alt": "Toasted sesame and moringa podi in ceramic bowl with sesame seeds",
+        "isIllustrative": true
+      },
+      {
+        "url": "/media/images/podi-moringa-curryleaf.webp",
+        "alt": "Leafy green moringa podi beside fresh leaves",
+        "isIllustrative": true
+      }
+    ],
+    "ingredients": ["Moringa Leaves", "Roasted Sesame Seeds", "Red Chillies", "Cumin", "Tamarind", "Salt (Illustrative blend)"],
+    "ingredientsNote": "Sample recipe listing pending final verification.",
+    "allergenInfo": "Contains sesame seeds.",
+    "storageInstructions": "Store sealed away from moisture.",
+    "shelfLife": "Sample estimate: up to 4 months (pending verification).",
+    "shelfLifeVerified": false,
+    "spiceLevel": "mild",
+    "dietaryType": "veg",
+    "variants": [
+      { "id": "mnp2-100", "weight": "100g", "weightGrams": 100, "price": 135, "stock": 28, "sku": "NS-MNV-100" },
+      { "id": "mnp2-250", "weight": "250g", "weightGrams": 250, "price": 295, "stock": 18, "sku": "NS-MNV-250" }
+    ],
+    "stockStatus": "in-stock",
+    "featured": false,
+    "bestseller": false,
+    "newArrival": true,
+    "isProductionVerified": false,
+    "rating": 4.8,
+    "reviewCount": 16,
+    "reviewsVerified": false,
+    "servingSuggestions": ["Hot rice & sesame oil", "Crisp ragi dosa", "Tossed with boiled baby potatoes"],
+    "relatedProductIds": ["nuvvulu-podi", "munagaku-podi", "karivepaku-podi"],
+    "tags": ["munagaku", "nuvvulu", "sesame", "mild"]
+  },
+  {
+    "id": "avisi-podi",
+    "slug": "avisi-podi",
+    "name": "Avisi Podi — Flaxseed Powder",
+    "teluguName": "అవిసె గింజల పొడి",
+    "categoryId": "traditional-podis",
+    "subcategoryId": "seed-podis",
+    "shortDescription": "Slow-roasted Telugu flaxseed spice powder bursting with nutty aroma and garlic warmth.",
+    "detailedDescription": "A beloved Andhra pantry classic where plump roasted flaxseeds are pounded with dry red chillies, garlic cloves, and cumin. Sample catalogue item.",
+    "images": [
+      {
+        "url": "/media/images/podi-sesame-flaxseed.webp",
+        "alt": "Roasted Avisi flaxseed podi surrounded by shiny brown flaxseeds and dried chillies",
+        "isIllustrative": true
+      }
+    ],
+    "ingredients": ["Roasted Flaxseeds", "Dry Red Chillies", "Garlic", "Cumin", "Curry Leaves", "Salt (Illustrative blend)"],
+    "ingredientsNote": "Sample recipe listing pending final confirmation.",
+    "allergenInfo": "Contains flaxseeds; packed in a multi-seed facility.",
+    "storageInstructions": "Keep tightly sealed in a cool dry place.",
+    "shelfLife": "Sample estimate: up to 4 months (pending verification).",
+    "shelfLifeVerified": false,
+    "spiceLevel": "medium",
+    "dietaryType": "veg",
+    "variants": [
+      { "id": "avp-100", "weight": "100g", "weightGrams": 100, "price": 120, "stock": 30, "sku": "NS-AVP-100" },
+      { "id": "avp-250", "weight": "250g", "weightGrams": 250, "price": 265, "stock": 19, "sku": "NS-AVP-250" },
+      { "id": "avp-500", "weight": "500g", "weightGrams": 500, "price": 490, "stock": 9, "sku": "NS-AVP-500" }
+    ],
+    "stockStatus": "in-stock",
+    "featured": false,
+    "bestseller": false,
+    "newArrival": false,
+    "isProductionVerified": false,
+    "rating": 4.7,
+    "reviewCount": 21,
+    "reviewsVerified": false,
+    "servingSuggestions": ["Steaming rice with ghee", "Jowar & bajra rotis", "Morning idlis"],
+    "relatedProductIds": ["nuvvulu-podi", "munagaku-avisi-podi", "karam-podi"],
+    "tags": ["avisi", "flaxseed", "nutty", "podi"]
+  },
+  {
+    "id": "nuvvulu-podi",
+    "slug": "nuvvulu-podi",
+    "name": "Nuvvulu Podi — Sesame Powder",
+    "teluguName": "నువ్వుల పొడి",
+    "categoryId": "traditional-podis",
+    "subcategoryId": "seed-podis",
+    "shortDescription": "Comforting roasted white sesame spice powder for hot rice, curries, and gutti vankaya.",
+    "detailedDescription": "Creamy toasted sesame seeds milled coarsely with red chillies and cumin for an unmistakable nutty finish on rice or stuffed vegetable curries. Sample listing.",
+    "images": [
+      {
+        "url": "/media/images/podi-sesame-flaxseed.webp",
+        "alt": "Nuvvulu sesame podi in stoneware bowl alongside roasted white sesame seeds",
+        "isIllustrative": true
+      }
+    ],
+    "ingredients": ["Roasted White Sesame Seeds", "Red Chillies", "Cumin", "Tamarind", "Salt (Illustrative blend)"],
+    "ingredientsNote": "Sample recipe listing pending final confirmation.",
+    "allergenInfo": "Contains sesame seeds.",
+    "storageInstructions": "Keep sealed cleanly away from humidity.",
+    "shelfLife": "Sample estimate: up to 4 months (pending verification).",
+    "shelfLifeVerified": false,
+    "spiceLevel": "mild",
+    "dietaryType": "veg",
+    "variants": [
+      { "id": "nvp-100", "weight": "100g", "weightGrams": 100, "price": 120, "stock": 35, "sku": "NS-NVP-100" },
+      { "id": "nvp-250", "weight": "250g", "weightGrams": 250, "price": 265, "stock": 22, "sku": "NS-NVP-250" },
+      { "id": "nvp-500", "weight": "500g", "weightGrams": 500, "price": 495, "stock": 11, "sku": "NS-NVP-500" }
+    ],
+    "stockStatus": "in-stock",
+    "featured": false,
+    "bestseller": true,
+    "newArrival": false,
+    "isProductionVerified": false,
+    "rating": 4.8,
+    "reviewCount": 26,
+    "reviewsVerified": false,
+    "servingSuggestions": ["Hot rice with ghee", "Finishing sprinkle for brinjal fry", "Idli & pongal accompaniment"],
+    "relatedProductIds": ["avisi-podi", "munagaku-nuvvulu-podi", "karam-podi"],
+    "tags": ["nuvvulu", "sesame", "podi", "mild"]
+  },
+  {
+    "id": "karivepaku-podi",
+    "slug": "karivepaku-podi",
+    "name": "Karivepaku Podi — Curry Leaf Powder",
+    "teluguName": "కరివేపాకు పొడి",
+    "categoryId": "traditional-podis",
+    "subcategoryId": "leafy-wellness-podis",
+    "shortDescription": "Intensely fragrant roasted curry leaf podi balanced with urad dal, tamarind, and red chilli.",
+    "detailedDescription": "Freshly crisp-roasted curry leaves create an irresistible green-spiced aroma when tossed with hot white rice, ghee, or crisp dosa. Illustrative sample product.",
+    "images": [
+      {
+        "url": "/media/images/podi-moringa-curryleaf.webp",
+        "alt": "Dark aromatic Karivepaku curry leaf podi beside fresh curry leaf sprigs",
+        "isIllustrative": true
+      }
+    ],
+    "ingredients": ["Curry Leaves", "Urad Dal", "Chana Dal", "Red Chillies", "Tamarind", "Cumin", "Garlic", "Salt (Illustrative blend)"],
+    "ingredientsNote": "Sample recipe listing pending final confirmation.",
+    "allergenInfo": "Contains dals; packed in a kitchen handling sesame and mustard.",
+    "storageInstructions": "Store sealed away from light and kitchen heat.",
+    "shelfLife": "Sample estimate: up to 5 months (pending verification).",
+    "shelfLifeVerified": false,
+    "spiceLevel": "medium",
+    "dietaryType": "veg",
+    "variants": [
+      { "id": "kvp-100", "weight": "100g", "weightGrams": 100, "price": 115, "originalPrice": 135, "stock": 40, "sku": "NS-KVP-100" },
+      { "id": "kvp-250", "weight": "250g", "weightGrams": 250, "price": 255, "originalPrice": 290, "stock": 27, "sku": "NS-KVP-250" },
+      { "id": "kvp-500", "weight": "500g", "weightGrams": 500, "price": 470, "stock": 14, "sku": "NS-KVP-500" }
+    ],
+    "stockStatus": "in-stock",
+    "featured": true,
+    "bestseller": true,
+    "newArrival": false,
+    "isProductionVerified": false,
+    "rating": 4.9,
+    "reviewCount": 39,
+    "reviewsVerified": false,
+    "servingSuggestions": ["Steaming rice with ghee", "Karivepaku rice quick lunchbox", "Tossed with crisp fried potatoes or okra"],
+    "relatedProductIds": ["munagaku-karivepaku-podi-blend", "karam-podi", "munagaku-podi"],
+    "tags": ["karivepaku", "curry leaf", "aromatic", "rice"]
+  },
+  {
+    "id": "munagaku-karivepaku-podi-blend",
+    "slug": "munagaku-karivepaku-podi-blend",
+    "name": "Munagaku & Karivepaku Podi Blend",
+    "teluguName": "మునగాకు కరివేపాకు పొడి",
+    "categoryId": "traditional-podis",
+    "subcategoryId": "leafy-wellness-podis",
+    "shortDescription": "Dual-leaf culinary blend uniting nutty moringa leaves with fragrant curry leaves.",
+    "detailedDescription": "Crafted for lovers of leafy Andhra podis, bringing together both shade-dried munagaku and aromatic karivepaku with roasted dals and mild chilli heat. Sample listing.",
+    "images": [
+      {
+        "url": "/media/images/podi-moringa-curryleaf.webp",
+        "alt": "Moringa and curry leaf podi blend with fresh green leaves on teakwood",
+        "isIllustrative": true
+      }
+    ],
+    "ingredients": ["Moringa Leaves", "Curry Leaves", "Urad Dal", "Coriander Seeds", "Red Chillies", "Tamarind", "Garlic", "Salt (Illustrative blend)"],
+    "ingredientsNote": "Sample recipe listing pending final confirmation.",
+    "allergenInfo": "Contains legumes; processed in a kitchen handling sesame.",
+    "storageInstructions": "Store tightly capped in a cool dark cupboard.",
+    "shelfLife": "Sample estimate: up to 5 months (pending verification).",
+    "shelfLifeVerified": false,
+    "spiceLevel": "medium",
+    "dietaryType": "veg",
+    "variants": [
+      { "id": "mkb-100", "weight": "100g", "weightGrams": 100, "price": 135, "stock": 26, "sku": "NS-MKB-100" },
+      { "id": "mkb-250", "weight": "250g", "weightGrams": 250, "price": 295, "stock": 17, "sku": "NS-MKB-250" }
+    ],
+    "stockStatus": "in-stock",
+    "featured": false,
+    "bestseller": false,
+    "newArrival": true,
+    "isProductionVerified": false,
+    "rating": 4.8,
+    "reviewCount": 13,
+    "reviewsVerified": false,
+    "servingSuggestions": ["Hot rice & cow ghee", "Soft idlis & millet dosa", "Seasoning over steamed greens"],
+    "relatedProductIds": ["munagaku-podi", "karivepaku-podi", "munagaku-avisi-podi"],
+    "tags": ["munagaku", "karivepaku", "blend", "leafy"]
+  },
+  {
+    "id": "usirikaya-pickle",
+    "slug": "usirikaya-pickle",
+    "name": "Usirikaya Pickle — Amla",
+    "teluguName": "ఉసిరికాయ ఆవకాయ",
+    "categoryId": "veg-pickles",
+    "subcategoryId": "classic-avakaya",
+    "shortDescription": "Tangy, mustard-spiced Indian gooseberry pickle prepared in classic Andhra avakaya style.",
+    "detailedDescription": "Whole or halved seasonal amla cured with red chilli, ground mustard, fenugreek, and aromatic oil for a vibrant tart-and-spicy accompaniment. Sample storefront listing.",
+    "images": [
+      {
+        "url": "/media/images/pickle-tomato-ginger-amla.webp",
+        "alt": "Usirikaya amla pickle in artisanal bowl surrounded by spices",
+        "isIllustrative": true
+      }
+    ],
+    "ingredients": ["Indian Gooseberry (Amla)", "Red Chilli Powder", "Mustard Powder", "Fenugreek", "Turmeric", "Edible Oil", "Salt (Illustrative recipe)"],
+    "ingredientsNote": "Sample pickle recipe listing pending final batch confirmation.",
+    "allergenInfo": "Contains mustard.",
+    "storageInstructions": "Always use a clean, dry spoon; keep oil layer covering pickle pieces.",
+    "shelfLife": "Sample estimate: up to 9 months (pending verification).",
+    "shelfLifeVerified": false,
+    "spiceLevel": "spicy",
+    "dietaryType": "veg",
+    "variants": [
+      { "id": "usk-250", "weight": "250g", "weightGrams": 250, "price": 210, "stock": 24, "sku": "NS-USK-250" },
+      { "id": "usk-500", "weight": "500g", "weightGrams": 500, "price": 395, "stock": 18, "sku": "NS-USK-500" },
+      { "id": "usk-1000", "weight": "1kg", "weightGrams": 1000, "price": 750, "stock": 9, "sku": "NS-USK-1000" }
+    ],
+    "stockStatus": "in-stock",
+    "featured": false,
+    "bestseller": false,
+    "newArrival": false,
+    "isProductionVerified": false,
+    "rating": 4.8,
+    "reviewCount": 19,
+    "reviewsVerified": false,
+    "servingSuggestions": ["Steamed white rice & ghee", "Silky curd rice", "Jowar roti lunches"],
+    "relatedProductIds": ["mango-avakaya", "dosakaya-pickle", "amla-powder"],
+    "tags": ["usirikaya", "amla", "pickle", "avakaya"]
+  },
+  {
+    "id": "tomato-pickle",
+    "slug": "tomato-pickle",
+    "name": "Tomato Pickle",
+    "teluguName": "టమాటా నిల్వ పచ్చడి",
+    "categoryId": "veg-pickles",
+    "subcategoryId": "tangy-allam-tomato",
+    "shortDescription": "Rich, slow-simmered ripe Andhra tomato pickle tempered with garlic, fenugreek, and chillies.",
+    "detailedDescription": "Velvety sun-ripened tomato pickle simmered with tangy tamarind, roasted mustard, curry leaves, and garlic. Beloved across rice, chapati, and breakfast tiffins. Sample listing.",
+    "images": [
+      {
+        "url": "/media/images/pickle-tomato-ginger-amla.webp",
+        "alt": "Rich glossy red Andhra tomato pickle in stoneware bowl",
+        "isIllustrative": true
+      }
+    ],
+    "ingredients": ["Ripe Tomatoes", "Tamarind", "Red Chilli Powder", "Garlic", "Mustard Seeds", "Fenugreek", "Curry Leaves", "Oil", "Salt (Illustrative recipe)"],
+    "ingredientsNote": "Sample recipe listing pending final confirmation.",
+    "allergenInfo": "Contains mustard.",
+    "storageInstructions": "Keep refrigerated after opening or store cool with dry spoon usage.",
+    "shelfLife": "Sample estimate: up to 6 months (pending verification).",
+    "shelfLifeVerified": false,
+    "spiceLevel": "medium",
+    "dietaryType": "veg",
+    "variants": [
+      { "id": "tmp-250", "weight": "250g", "weightGrams": 250, "price": 185, "originalPrice": 215, "stock": 39, "sku": "NS-TMP-250" },
+      { "id": "tmp-500", "weight": "500g", "weightGrams": 500, "price": 345, "originalPrice": 390, "stock": 24, "sku": "NS-TMP-500" },
+      { "id": "tmp-1000", "weight": "1kg", "weightGrams": 1000, "price": 650, "stock": 12, "sku": "NS-TMP-1000" }
+    ],
+    "stockStatus": "in-stock",
+    "featured": true,
+    "bestseller": true,
+    "newArrival": false,
+    "isProductionVerified": false,
+    "rating": 4.9,
+    "reviewCount": 41,
+    "reviewsVerified": false,
+    "servingSuggestions": ["Hot rice & melted ghee", "Breakfast idli, dosa & upma", "Paratha or chapati roll"],
+    "relatedProductIds": ["allam-pickle", "mango-avakaya", "mirchi-pickle"],
+    "tags": ["tomato", "pachadi", "tiffin", "tangy"]
+  },
+  {
+    "id": "allam-pickle",
+    "slug": "allam-pickle",
+    "name": "Allam Pickle — Ginger",
+    "teluguName": "అల్లం పచ్చడి",
+    "categoryId": "veg-pickles",
+    "subcategoryId": "tangy-allam-tomato",
+    "shortDescription": "Sweet-tangy and zesty Andhra ginger pickle crafted especially for crisp dosa, pesarattu, and idli.",
+    "detailedDescription": "Fragrant fresh ginger balanced harmoniously with jaggery, tamarind, red chillies, and aromatic lentil-garlic tempering. Sample catalogue item.",
+    "images": [
+      {
+        "url": "/media/images/pickle-tomato-ginger-amla.webp",
+        "alt": "Amber-red Allam ginger pickle served beside fresh ginger root",
+        "isIllustrative": true
+      },
+      {
+        "url": "/media/images/meal-idli-dosa-podi-allam.webp",
+        "alt": "Crispy dosa paired with Allam ginger pickle",
+        "isIllustrative": true
+      }
+    ],
+    "ingredients": ["Fresh Ginger", "Tamarind", "Jaggery", "Red Chillies", "Urad Dal", "Chana Dal", "Fenugreek", "Oil", "Salt (Illustrative recipe)"],
+    "ingredientsNote": "Sample recipe listing pending final confirmation.",
+    "allergenInfo": "Contains dals and mustard.",
+    "storageInstructions": "Store tightly closed in refrigerator or cool pantry.",
+    "shelfLife": "Sample estimate: up to 5 months (pending verification).",
+    "shelfLifeVerified": false,
+    "spiceLevel": "medium",
+    "dietaryType": "veg",
+    "variants": [
+      { "id": "alp-250", "weight": "250g", "weightGrams": 250, "price": 195, "originalPrice": 225, "stock": 33, "sku": "NS-ALP-250" },
+      { "id": "alp-500", "weight": "500g", "weightGrams": 500, "price": 365, "stock": 20, "sku": "NS-ALP-500" }
+    ],
+    "stockStatus": "in-stock",
+    "featured": true,
+    "bestseller": true,
+    "newArrival": false,
+    "isProductionVerified": false,
+    "rating": 4.9,
+    "reviewCount": 36,
+    "reviewsVerified": false,
+    "servingSuggestions": ["Crispy pesarattu & ghee dosa", "Steamed idli & pongal", "Punugulu street-style snack dip"],
+    "relatedProductIds": ["tomato-pickle", "karam-podi", "mango-avakaya"],
+    "tags": ["allam", "ginger", "dosa", "pesarattu"]
+  },
+  {
+    "id": "mango-avakaya",
+    "slug": "mango-avakaya",
+    "name": "Mango Avakaya",
+    "teluguName": "మామిడికాయ ఆవకాయ",
+    "categoryId": "veg-pickles",
+    "subcategoryId": "classic-avakaya",
+    "shortDescription": "Signature raw green mango avakaya coated in vibrant red chilli, freshly pounded mustard, and garlic.",
+    "detailedDescription": "The pride of Andhra kitchens — tart raw mangoes marinated with vibrant red chilli powder, pungent mustard, whole garlic pods, and golden oil. Sample listing.",
+    "images": [
+      {
+        "url": "/media/images/pickle-mango-avakaya.webp",
+        "alt": "Authentic red Mango Avakaya in glass jar with raw mango and mustard spices",
+        "isIllustrative": true
+      },
+      {
+        "url": "/media/images/packaging-collection.webp",
+        "alt": "Nanny Spices Mango Avakaya jar mockup",
+        "isIllustrative": true
+      }
+    ],
+    "videoUrl": "/media/videos/pickle-showcase-loop.webm",
+    "videoPoster": "/media/images/pickle-mango-avakaya.webp",
+    "ingredients": ["Raw Green Mango", "Red Chilli Powder", "Mustard Seed Powder", "Garlic Cloves", "Fenugreek", "Turmeric", "Oil", "Salt (Illustrative recipe)"],
+    "ingredientsNote": "Sample recipe listing pending final confirmation.",
+    "allergenInfo": "Contains mustard.",
+    "storageInstructions": "Keep tightly sealed in glass or ceramic jar; use dry spoon always.",
+    "shelfLife": "Sample estimate: up to 12 months (pending verification).",
+    "shelfLifeVerified": false,
+    "spiceLevel": "extra-spicy",
+    "dietaryType": "veg",
+    "variants": [
+      { "id": "mav-250", "weight": "250g", "weightGrams": 250, "price": 235, "originalPrice": 270, "stock": 44, "sku": "NS-MAV-250" },
+      { "id": "mav-500", "weight": "500g", "weightGrams": 500, "price": 440, "originalPrice": 495, "stock": 29, "sku": "NS-MAV-500" },
+      { "id": "mav-1000", "weight": "1kg", "weightGrams": 1000, "price": 840, "originalPrice": 950, "stock": 15, "sku": "NS-MAV-1000" }
+    ],
+    "stockStatus": "in-stock",
+    "featured": true,
+    "bestseller": true,
+    "newArrival": false,
+    "isProductionVerified": false,
+    "rating": 5.0,
+    "reviewCount": 68,
+    "reviewsVerified": false,
+    "servingSuggestions": ["Steaming rice with mudda pappu & ghee", "Silky curd rice", "Crisp ragi or wheat chapatis"],
+    "relatedProductIds": ["ulli-avakaya", "dosakaya-pickle", "mirchi-pickle", "minapa-vadiyalu"],
+    "tags": ["avakaya", "mango", "andhra", "signature", "spicy"]
+  },
+  {
+    "id": "mirchi-pickle",
+    "slug": "mirchi-pickle",
+    "name": "Mirchi Pickle",
+    "teluguName": "పండు మిర్చి పచ్చడి",
+    "categoryId": "veg-pickles",
+    "subcategoryId": "tangy-allam-tomato",
+    "shortDescription": "Fiery ripe red chilli pickle balanced with tangy tamarind, garlic, and tempered mustard oil.",
+    "detailedDescription": "Crafted for spice enthusiasts, ripe red pandu mirchi is blended into a thick crimson pickle with warm tamarind and aromatic garlic tempering. Sample catalogue product.",
+    "images": [
+      {
+        "url": "/media/images/pickle-mirchi-ulli-cauli-dosa.webp",
+        "alt": "Crimson pandu mirchi pickle in glass jar beside fresh red chillies",
+        "isIllustrative": true
+      }
+    ],
+    "ingredients": ["Ripe Red Chillies", "Tamarind", "Garlic", "Mustard", "Fenugreek", "Turmeric", "Oil", "Salt (Illustrative recipe)"],
+    "ingredientsNote": "Sample recipe listing pending final confirmation.",
+    "allergenInfo": "Contains mustard.",
+    "storageInstructions": "Store sealed in a cool dry pantry; keep oil topped up cleanly.",
+    "shelfLife": "Sample estimate: up to 8 months (pending verification).",
+    "shelfLifeVerified": false,
+    "spiceLevel": "extra-spicy",
+    "dietaryType": "veg",
+    "variants": [
+      { "id": "mrp-250", "weight": "250g", "weightGrams": 250, "price": 205, "stock": 22, "sku": "NS-MRP-250" },
+      { "id": "mrp-500", "weight": "500g", "weightGrams": 500, "price": 385, "stock": 14, "sku": "NS-MRP-500" }
+    ],
+    "stockStatus": "in-stock",
+    "featured": false,
+    "bestseller": false,
+    "newArrival": false,
+    "isProductionVerified": false,
+    "rating": 4.8,
+    "reviewCount": 24,
+    "reviewsVerified": false,
+    "servingSuggestions": ["Hot rice & curd rice", "Spice boost for dals & khichdi", "Warm parathas"],
+    "relatedProductIds": ["mango-avakaya", "tomato-pickle", "karam-podi"],
+    "tags": ["mirchi", "pandu mirchi", "extra spicy", "chilli"]
+  },
+  {
+    "id": "ulli-avakaya",
+    "slug": "ulli-avakaya",
+    "name": "Ulli Avakaya — Onion",
+    "teluguName": "ఉల్లి ఆవకాయ",
+    "categoryId": "veg-pickles",
+    "subcategoryId": "classic-avakaya",
+    "shortDescription": "Savory pearl-onion avakaya steeped in robust mustard, red chilli, and golden seasoning oil.",
+    "detailedDescription": "Juicy shallots cured in traditional Andhra avakaya spice masala so every bite bursts with savoury onion sweetness and punchy mustard heat. Sample listing.",
+    "images": [
+      {
+        "url": "/media/images/pickle-mirchi-ulli-cauli-dosa.webp",
+        "alt": "Ulli Avakaya onion pickle in rustic jar with shallots and spices",
+        "isIllustrative": true
+      }
+    ],
+    "ingredients": ["Pearl Onions (Shallots)", "Red Chilli Powder", "Mustard Powder", "Fenugreek", "Turmeric", "Oil", "Salt (Illustrative recipe)"],
+    "ingredientsNote": "Sample recipe listing pending final confirmation.",
+    "allergenInfo": "Contains mustard.",
+    "storageInstructions": "Refrigerate for extended crunch; always spoon cleanly.",
+    "shelfLife": "Sample estimate: up to 4 months (pending verification).",
+    "shelfLifeVerified": false,
+    "spiceLevel": "spicy",
+    "dietaryType": "veg",
+    "variants": [
+      { "id": "ula-250", "weight": "250g", "weightGrams": 250, "price": 215, "stock": 19, "sku": "NS-ULA-250" },
+      { "id": "ula-500", "weight": "500g", "weightGrams": 500, "price": 405, "stock": 11, "sku": "NS-ULA-500" }
+    ],
+    "stockStatus": "in-stock",
+    "featured": false,
+    "bestseller": false,
+    "newArrival": true,
+    "isProductionVerified": false,
+    "rating": 4.7,
+    "reviewCount": 15,
+    "reviewsVerified": false,
+    "servingSuggestions": ["Pappu & hot rice", "Curd rice & millet khichdi", "Warm rotis"],
+    "relatedProductIds": ["mango-avakaya", "cauliflower-pickle", "dosakaya-pickle"],
+    "tags": ["ulli", "onion", "avakaya", "shallots"]
+  },
+  {
+    "id": "cauliflower-pickle",
+    "slug": "cauliflower-pickle",
+    "name": "Cauliflower Pickle",
+    "teluguName": "కాలీఫ్లవర్ ఆవకాయ",
+    "categoryId": "veg-pickles",
+    "subcategoryId": "classic-avakaya",
+    "shortDescription": "Crunchy sun-dried cauliflower florets marinated in tangy lemon, mustard, and red chilli masala.",
+    "detailedDescription": "A seasonal household favorite offering crisp cauliflower bite infused with punchy avakaya spices and bright citrus tang. Sample storefront item.",
+    "images": [
+      {
+        "url": "/media/images/pickle-mirchi-ulli-cauli-dosa.webp",
+        "alt": "Crunchy cauliflower avakaya pickle with bright red spice oil",
+        "isIllustrative": true
+      }
+    ],
+    "ingredients": ["Cauliflower Florets", "Red Chilli Powder", "Mustard Powder", "Lemon Juice", "Garlic", "Turmeric", "Oil", "Salt (Illustrative recipe)"],
+    "ingredientsNote": "Sample recipe listing pending final confirmation.",
+    "allergenInfo": "Contains mustard.",
+    "storageInstructions": "Keep refrigerated after opening for longest crispness.",
+    "shelfLife": "Sample estimate: up to 3 months (pending verification).",
+    "shelfLifeVerified": false,
+    "spiceLevel": "spicy",
+    "dietaryType": "veg",
+    "variants": [
+      { "id": "cfp-250", "weight": "250g", "weightGrams": 250, "price": 205, "stock": 18, "sku": "NS-CFP-250" },
+      { "id": "cfp-500", "weight": "500g", "weightGrams": 500, "price": 385, "stock": 9, "sku": "NS-CFP-500" }
+    ],
+    "stockStatus": "in-stock",
+    "featured": false,
+    "bestseller": false,
+    "newArrival": false,
+    "isProductionVerified": false,
+    "rating": 4.7,
+    "reviewCount": 14,
+    "reviewsVerified": false,
+    "servingSuggestions": ["Hot rice & dal", "Sambar rice accompaniment", "Travel tiffin"],
+    "relatedProductIds": ["dosakaya-pickle", "mango-avakaya", "ulli-avakaya"],
+    "tags": ["cauliflower", "gobi", "avakaya", "crunchy"]
+  },
+  {
+    "id": "dosakaya-pickle",
+    "slug": "dosakaya-pickle",
+    "name": "Dosakaya Pickle",
+    "teluguName": "దోసకాయ ఆవకాయ",
+    "categoryId": "veg-pickles",
+    "subcategoryId": "classic-avakaya",
+    "shortDescription": "Refreshing crisp yellow cucumber avakaya cured in pungent mustard, red chilli, and turmeric.",
+    "detailedDescription": "Juicy Andhra yellow cucumber diced with crisp skin and marinated in authentic avakaya spice oil — instant home comfort beside mudda pappu and rice. Sample listing.",
+    "images": [
+      {
+        "url": "/media/images/pickle-mirchi-ulli-cauli-dosa.webp",
+        "alt": "Dosakaya yellow cucumber pickle glowing in red spiced oil",
+        "isIllustrative": true
+      }
+    ],
+    "ingredients": ["Yellow Dosakaya Cucumber", "Red Chilli Powder", "Mustard Powder", "Fenugreek", "Turmeric", "Oil", "Salt (Illustrative recipe)"],
+    "ingredientsNote": "Sample recipe listing pending final confirmation.",
+    "allergenInfo": "Contains mustard.",
+    "storageInstructions": "Refrigerate cleanly and enjoy within recommended batch period.",
+    "shelfLife": "Sample estimate: up to 3 months refrigerated (pending verification).",
+    "shelfLifeVerified": false,
+    "spiceLevel": "medium",
+    "dietaryType": "veg",
+    "variants": [
+      { "id": "dsp-250", "weight": "250g", "weightGrams": 250, "price": 195, "stock": 25, "sku": "NS-DSP-250" },
+      { "id": "dsp-500", "weight": "500g", "weightGrams": 500, "price": 365, "stock": 14, "sku": "NS-DSP-500" }
+    ],
+    "stockStatus": "in-stock",
+    "featured": false,
+    "bestseller": false,
+    "newArrival": false,
+    "isProductionVerified": false,
+    "rating": 4.8,
+    "reviewCount": 20,
+    "reviewsVerified": false,
+    "servingSuggestions": ["Mudda pappu & steaming rice", "Curd rice & upma", "Pesarattu accompaniment"],
+    "relatedProductIds": ["mango-avakaya", "usirikaya-pickle", "cauliflower-pickle"],
+    "tags": ["dosakaya", "cucumber", "avakaya", "crisp"]
+  },
+  {
+    "id": "chicken-boneless-pickle",
+    "slug": "chicken-boneless-pickle",
+    "name": "Chicken Boneless Pickle",
+    "teluguName": "బోన్‌లెస్ చికెన్ పచ్చడి",
+    "categoryId": "non-veg-pickles",
+    "subcategoryId": "poultry-meat-pickles",
+    "shortDescription": "Tender boneless chicken morsels slow-fried and steeped in fiery Andhra red masala and garlic.",
+    "detailedDescription": "Bite-sized boneless chicken pieces seared until aromatic and coated in freshly roasted cloves, cardamom, ginger-garlic, and vibrant red chillies. Sample storefront product.",
+    "images": [
+      {
+        "url": "/media/images/pickle-chicken-gongura.webp",
+        "alt": "Spicy boneless Andhra chicken pickle in dark stoneware bowl with roasted chillies",
+        "isIllustrative": true
+      },
+      {
+        "url": "/media/images/meal-rice-chicken-pickle.webp",
+        "alt": "Steamed rice served with boneless chicken pickle",
+        "isIllustrative": true
+      }
+    ],
+    "videoUrl": "/media/videos/pickle-showcase-loop.webm",
+    "videoPoster": "/media/images/pickle-chicken-gongura.webp",
+    "ingredients": ["Boneless Chicken", "Red Chilli Powder", "Ginger-Garlic Paste", "Whole Garam Masala", "Lemon Juice", "Curry Leaves", "Oil", "Salt (Illustrative recipe)"],
+    "ingredientsNote": "Sample recipe listing pending final kitchen batch verification.",
+    "allergenInfo": "Non-vegetarian poultry product; packed in a kitchen handling mustard and seafood.",
+    "storageInstructions": "Keep oil covering pieces cleanly; refrigerate after opening.",
+    "shelfLife": "Sample estimate: up to 4 months (pending verification).",
+    "shelfLifeVerified": false,
+    "spiceLevel": "spicy",
+    "dietaryType": "non-veg",
+    "variants": [
+      { "id": "cbp-250", "weight": "250g", "weightGrams": 250, "price": 349, "originalPrice": 399, "stock": 32, "sku": "NS-CBP-250" },
+      { "id": "cbp-500", "weight": "500g", "weightGrams": 500, "price": 665, "originalPrice": 749, "stock": 18, "sku": "NS-CBP-500" },
+      { "id": "cbp-1000", "weight": "1kg", "weightGrams": 1000, "price": 1275, "originalPrice": 1420, "stock": 9, "sku": "NS-CBP-1000" }
+    ],
+    "stockStatus": "in-stock",
+    "featured": true,
+    "bestseller": true,
+    "newArrival": false,
+    "isProductionVerified": false,
+    "rating": 4.9,
+    "reviewCount": 57,
+    "reviewsVerified": false,
+    "servingSuggestions": ["Steaming white rice & sliced onions", "Ghee rice or plain biryani", "Quick hostel or travel meal"],
+    "relatedProductIds": ["gongura-chicken-pickle", "chicken-bone-in-pickle", "mutton-pickle", "royya-pickle"],
+    "tags": ["chicken", "boneless", "non-veg", "andhra pickle"]
+  },
+  {
+    "id": "chicken-bone-in-pickle",
+    "slug": "chicken-bone-in-pickle",
+    "name": "Chicken Bone-in Pickle",
+    "teluguName": "ఎముకలతో చికెన్ పచ్చడి",
+    "categoryId": "non-veg-pickles",
+    "subcategoryId": "poultry-meat-pickles",
+    "shortDescription": "Traditional bone-in country-style chicken pickle bursting with rich marrow depth and spicy gravy.",
+    "detailedDescription": "Prepared in classic coastal-Andhra style with bone-in cuts that infuse deep rich flavour into every spoonful of spicy masala oil. Sample storefront listing.",
+    "images": [
+      {
+        "url": "/media/images/pickle-chicken-gongura.webp",
+        "alt": "Traditional Andhra bone-in chicken pickle with fried garlic and curry leaves",
+        "isIllustrative": true
+      }
+    ],
+    "ingredients": ["Bone-in Chicken Cuts", "Red Chilli Powder", "Ginger-Garlic", "Spices", "Lemon Juice", "Oil", "Salt (Illustrative recipe)"],
+    "ingredientsNote": "Sample recipe listing pending final confirmation.",
+    "allergenInfo": "Non-vegetarian poultry product; contains bones.",
+    "storageInstructions": "Store tightly capped and refrigerate after unsealing.",
+    "shelfLife": "Sample estimate: up to 4 months (pending verification).",
+    "shelfLifeVerified": false,
+    "spiceLevel": "spicy",
+    "dietaryType": "non-veg",
+    "variants": [
+      { "id": "cbi-250", "weight": "250g", "weightGrams": 250, "price": 295, "originalPrice": 340, "stock": 24, "sku": "NS-CBI-250" },
+      { "id": "cbi-500", "weight": "500g", "weightGrams": 500, "price": 560, "stock": 14, "sku": "NS-CBI-500" },
+      { "id": "cbi-1000", "weight": "1kg", "weightGrams": 1000, "price": 1080, "stock": 7, "sku": "NS-CBI-1000" }
+    ],
+    "stockStatus": "in-stock",
+    "featured": false,
+    "bestseller": false,
+    "newArrival": false,
+    "isProductionVerified": false,
+    "rating": 4.8,
+    "reviewCount": 25,
+    "reviewsVerified": false,
+    "servingSuggestions": ["Piping hot rice & lemon juice", "Bagara rice pairing", "Evening roti meal"],
+    "relatedProductIds": ["chicken-boneless-pickle", "gongura-chicken-pickle", "mutton-pickle"],
+    "tags": ["chicken", "bone-in", "non-veg", "spicy"]
+  },
+  {
+    "id": "gongura-chicken-pickle",
+    "slug": "gongura-chicken-pickle",
+    "name": "Gongura Chicken Pickle",
+    "teluguName": "గోంగూర చికెన్ పచ్చడి",
+    "categoryId": "non-veg-pickles",
+    "subcategoryId": "poultry-meat-pickles",
+    "shortDescription": "Tangy Andhra red sorrel leaves (gongura) slow-cooked with succulent chicken and fiery spices.",
+    "detailedDescription": "An unmistakable Telugu delicacy marrying bold tangy gongura paste with tender roasted chicken pieces, roasted garlic, and fragrant curry leaves. Sample listing.",
+    "images": [
+      {
+        "url": "/media/images/pickle-chicken-gongura.webp",
+        "alt": "Dark rich Gongura Chicken pickle garnished with crisp curry leaves and chillies",
+        "isIllustrative": true
+      }
+    ],
+    "ingredients": ["Boneless Chicken", "Red Gongura (Sorrel) Leaves", "Red Chillies", "Garlic", "Coriander", "Cumin", "Oil", "Salt (Illustrative recipe)"],
+    "ingredientsNote": "Sample recipe listing pending final batch confirmation.",
+    "allergenInfo": "Non-vegetarian poultry product.",
+    "storageInstructions": "Refrigerate cleanly after opening and use a dry spoon.",
+    "shelfLife": "Sample estimate: up to 3 months refrigerated (pending verification).",
+    "shelfLifeVerified": false,
+    "spiceLevel": "extra-spicy",
+    "dietaryType": "non-veg",
+    "variants": [
+      { "id": "gcp-250", "weight": "250g", "weightGrams": 250, "price": 379, "originalPrice": 425, "stock": 29, "sku": "NS-GCP-250" },
+      { "id": "gcp-500", "weight": "500g", "weightGrams": 500, "price": 725, "originalPrice": 799, "stock": 16, "sku": "NS-GCP-500" },
+      { "id": "gcp-1000", "weight": "1kg", "weightGrams": 1000, "price": 1390, "stock": 6, "sku": "NS-GCP-1000" }
+    ],
+    "stockStatus": "in-stock",
+    "featured": true,
+    "bestseller": true,
+    "newArrival": false,
+    "isProductionVerified": false,
+    "rating": 5.0,
+    "reviewCount": 48,
+    "reviewsVerified": false,
+    "servingSuggestions": ["Steaming rice with ghee & onion rings", "Ragi sangati", "Plain khichdi upgrade"],
+    "relatedProductIds": ["chicken-boneless-pickle", "mutton-pickle", "royya-pickle"],
+    "tags": ["gongura", "chicken", "sorrel", "andhra specialty"]
+  },
+  {
+    "id": "mutton-pickle",
+    "slug": "mutton-pickle",
+    "name": "Mutton Pickle",
+    "teluguName": "మటన్ పచ్చడి",
+    "categoryId": "non-veg-pickles",
+    "subcategoryId": "poultry-meat-pickles",
+    "shortDescription": "Slow-braised tender mutton pieces infused with toasted garam masala, garlic, and red chilli.",
+    "detailedDescription": "Deep, velvety meat pickle crafted for special meals — slow-cooked boneless mutton sealed in richly spiced Andhra oil and aromatic whole spices. Sample storefront listing.",
+    "images": [
+      {
+        "url": "/media/images/pickle-mutton.webp",
+        "alt": "Dark spiced Andhra Mutton Pickle in ceramic dish with crispy curry leaves and garlic",
+        "isIllustrative": true
+      }
+    ],
+    "ingredients": ["Tender Boneless Mutton", "Red Chilli Powder", "Ginger-Garlic", "Cloves", "Cinnamon", "Cardamom", "Lemon Juice", "Oil", "Salt (Illustrative recipe)"],
+    "ingredientsNote": "Sample recipe listing pending final confirmation.",
+    "allergenInfo": "Non-vegetarian meat product.",
+    "storageInstructions": "Keep meat submerged in seasoned oil; refrigerate after opening.",
+    "shelfLife": "Sample estimate: up to 4 months (pending verification).",
+    "shelfLifeVerified": false,
+    "spiceLevel": "extra-spicy",
+    "dietaryType": "non-veg",
+    "variants": [
+      { "id": "mtp-250", "weight": "250g", "weightGrams": 250, "price": 460, "originalPrice": 520, "stock": 18, "sku": "NS-MTP-250" },
+      { "id": "mtp-500", "weight": "500g", "weightGrams": 500, "price": 890, "originalPrice": 990, "stock": 10, "sku": "NS-MTP-500" },
+      { "id": "mtp-1000", "weight": "1kg", "weightGrams": 1000, "price": 1720, "stock": 4, "sku": "NS-MTP-1000" }
+    ],
+    "stockStatus": "low-stock",
+    "featured": true,
+    "bestseller": true,
+    "newArrival": false,
+    "isProductionVerified": false,
+    "rating": 4.9,
+    "reviewCount": 31,
+    "reviewsVerified": false,
+    "servingSuggestions": ["Warm ghee rice with sliced onions", "Festive Sunday lunch spread", "Paired with jeera pulao"],
+    "relatedProductIds": ["gongura-chicken-pickle", "royya-pickle", "fish-pickle"],
+    "tags": ["mutton", "goat", "non-veg", "rich"]
+  },
+  {
+    "id": "fish-pickle",
+    "slug": "fish-pickle",
+    "name": "Fish Pickle",
+    "teluguName": "చేపల పచ్చడి",
+    "categoryId": "non-veg-pickles",
+    "subcategoryId": "seafood-pickles",
+    "shortDescription": "Firm boneless coastal fish cubes pan-seared and pickled in mustard, fenugreek, and red chilli.",
+    "detailedDescription": "Coastal Andhra inspired fish pickle featuring crisply fried firm white fish cubes marinated in tangy garlic-fenugreek spice oil. Sample catalogue item.",
+    "images": [
+      {
+        "url": "/media/images/pickle-fish-prawn.webp",
+        "alt": "Coastal Andhra fish pickle in clay bowl with curry leaves and mustard oil",
+        "isIllustrative": true
+      }
+    ],
+    "ingredients": ["Boneless Coastal Fish", "Red Chilli Powder", "Mustard", "Fenugreek", "Turmeric", "Garlic", "Lemon Juice", "Oil", "Salt (Illustrative recipe)"],
+    "ingredientsNote": "Sample recipe listing pending final confirmation.",
+    "allergenInfo": "Contains fish and mustard.",
+    "storageInstructions": "Store refrigerated after unsealing; always use a dry spoon.",
+    "shelfLife": "Sample estimate: up to 3 months (pending verification).",
+    "shelfLifeVerified": false,
+    "spiceLevel": "spicy",
+    "dietaryType": "non-veg",
+    "variants": [
+      { "id": "fsp-250", "weight": "250g", "weightGrams": 250, "price": 389, "stock": 20, "sku": "NS-FSP-250" },
+      { "id": "fsp-500", "weight": "500g", "weightGrams": 500, "price": 745, "stock": 11, "sku": "NS-FSP-500" }
+    ],
+    "stockStatus": "in-stock",
+    "featured": false,
+    "bestseller": false,
+    "newArrival": false,
+    "isProductionVerified": false,
+    "rating": 4.8,
+    "reviewCount": 22,
+    "reviewsVerified": false,
+    "servingSuggestions": ["Hot rice & rasam lunch", "Lemon-tossed steamed rice", "Savory coastal accompaniment"],
+    "relatedProductIds": ["royya-pickle", "dry-fish", "gongura-chicken-pickle"],
+    "tags": ["fish", "coastal", "seafood", "non-veg"]
+  },
+  {
+    "id": "royya-pickle",
+    "slug": "royya-pickle",
+    "name": "Royya Pickle — Prawn Pickle",
+    "teluguName": "రొయ్యల పచ్చడి",
+    "categoryId": "non-veg-pickles",
+    "subcategoryId": "seafood-pickles",
+    "shortDescription": "Succulent cleaned coastal prawns tossed in bold Godavari spices, garlic, and tangy lemon.",
+    "detailedDescription": "Plump prawns slow-seared with aromatic turmeric, ginger-garlic, roasted masala, and crisp curry leaves for an unforgettable coastal pickle. Sample storefront product.",
+    "images": [
+      {
+        "url": "/media/images/pickle-fish-prawn.webp",
+        "alt": "Spiced Andhra Royya prawn pickle glowing in red oil with garlic and curry leaves",
+        "isIllustrative": true
+      }
+    ],
+    "ingredients": ["Cleaned Coastal Prawns", "Red Chilli Powder", "Ginger-Garlic", "Garam Masala", "Lemon Juice", "Curry Leaves", "Oil", "Salt (Illustrative recipe)"],
+    "ingredientsNote": "Sample recipe listing pending final confirmation.",
+    "allergenInfo": "Contains shellfish (crustacean prawns).",
+    "storageInstructions": "Refrigerate after opening and ensure dry spoon handling.",
+    "shelfLife": "Sample estimate: up to 3 months (pending verification).",
+    "shelfLifeVerified": false,
+    "spiceLevel": "spicy",
+    "dietaryType": "non-veg",
+    "variants": [
+      { "id": "ryp-250", "weight": "250g", "weightGrams": 250, "price": 430, "originalPrice": 480, "stock": 23, "sku": "NS-RYP-250" },
+      { "id": "ryp-500", "weight": "500g", "weightGrams": 500, "price": 825, "originalPrice": 910, "stock": 13, "sku": "NS-RYP-500" },
+      { "id": "ryp-1000", "weight": "1kg", "weightGrams": 1000, "price": 1590, "stock": 5, "sku": "NS-RYP-1000" }
+    ],
+    "stockStatus": "in-stock",
+    "featured": true,
+    "bestseller": true,
+    "newArrival": false,
+    "isProductionVerified": false,
+    "rating": 4.9,
+    "reviewCount": 43,
+    "reviewsVerified": false,
+    "servingSuggestions": ["Steaming rice with ghee", "Coastal pulav or coconut rice", "Weekend family feast"],
+    "relatedProductIds": ["fish-pickle", "dry-prawns", "gongura-chicken-pickle", "mutton-pickle"],
+    "tags": ["royya", "prawn", "godavari", "seafood"]
+  },
+  {
+    "id": "minapa-vadiyalu",
+    "slug": "minapa-vadiyalu",
+    "name": "Minapa Vadiyalu",
+    "teluguName": "మినప వడియాలు",
+    "categoryId": "vadiyalu",
+    "subcategoryId": "dal-grain-vadiyalu",
+    "shortDescription": "Airy, sun-dried urad dal puffs seasoned with green chilli, cumin, and asafoetida for crisp frying.",
+    "detailedDescription": "Hand-piped traditional black gram batter puffs dried for golden frying alongside pappu, pulusu, and festive Andhra meals. Sample catalogue item.",
+    "images": [
+      {
+        "url": "/media/images/vadiyalu-varieties.webp",
+        "alt": "Crisp Minapa Vadiyalu sun-dried and golden fried on brass platter",
+        "isIllustrative": true
+      }
+    ],
+    "ingredients": ["Urad Dal (Black Gram)", "Green Chillies", "Cumin", "Hing (Asafoetida)", "Salt (Illustrative recipe)"],
+    "ingredientsNote": "Sample recipe listing pending final confirmation.",
+    "allergenInfo": "Contains urad dal; trace hing (wheat carrier possible in standard hing).",
+    "storageInstructions": "Store in a tightly sealed airtight tin away from moisture.",
+    "shelfLife": "Sample estimate: up to 10 months uncooked (pending verification).",
+    "shelfLifeVerified": false,
+    "spiceLevel": "mild",
+    "dietaryType": "veg",
+    "variants": [
+      { "id": "mnv-250", "weight": "250g", "weightGrams": 250, "price": 145, "originalPrice": 170, "stock": 38, "sku": "NS-MNV-250" },
+      { "id": "mnv-500", "weight": "500g", "weightGrams": 500, "price": 275, "stock": 21, "sku": "NS-MNV-500" }
+    ],
+    "stockStatus": "in-stock",
+    "featured": true,
+    "bestseller": true,
+    "newArrival": false,
+    "isProductionVerified": false,
+    "rating": 4.9,
+    "reviewCount": 31,
+    "reviewsVerified": false,
+    "servingSuggestions": ["Flash-fried beside mudda pappu & rice", "With tomato rasam", "Crunchy afternoon snack"],
+    "relatedProductIds": ["biyyam-vadiyalu", "saggubiyyam-vadiyalu", "mango-avakaya"],
+    "tags": ["minapa", "vadiyalu", "urad dal", "fryums"]
+  },
+  {
+    "id": "biyyam-vadiyalu",
+    "slug": "biyyam-vadiyalu",
+    "name": "Biyyam Vadiyalu",
+    "teluguName": "బియ్యం వడియాలు",
+    "categoryId": "vadiyalu",
+    "subcategoryId": "dal-grain-vadiyalu",
+    "shortDescription": "Delicate sun-dried rice flour ribbons spiced with sesame seeds, cumin, and green chillies.",
+    "detailedDescription": "Feather-light lacy rice vadiyalu that puff dramatically in hot oil, adding irresistible crunch to sambar, dal, and curd rice meals. Sample listing.",
+    "images": [
+      {
+        "url": "/media/images/vadiyalu-varieties.webp",
+        "alt": "Delicate lacy white Biyyam rice vadiyalu beside crispy fried crisps",
+        "isIllustrative": true
+      }
+    ],
+    "ingredients": ["Rice Flour", "White Sesame Seeds", "Cumin", "Green Chillies", "Salt (Illustrative recipe)"],
+    "ingredientsNote": "Sample recipe listing pending final confirmation.",
+    "allergenInfo": "Contains sesame seeds.",
+    "storageInstructions": "Keep in airtight moisture-proof container.",
+    "shelfLife": "Sample estimate: up to 12 months uncooked (pending verification).",
+    "shelfLifeVerified": false,
+    "spiceLevel": "mild",
+    "dietaryType": "veg",
+    "variants": [
+      { "id": "byv-250", "weight": "250g", "weightGrams": 250, "price": 135, "stock": 34, "sku": "NS-BYV-250" },
+      { "id": "byv-500", "weight": "500g", "weightGrams": 500, "price": 250, "stock": 18, "sku": "NS-BYV-500" }
+    ],
+    "stockStatus": "in-stock",
+    "featured": false,
+    "bestseller": false,
+    "newArrival": false,
+    "isProductionVerified": false,
+    "rating": 4.8,
+    "reviewCount": 20,
+    "reviewsVerified": false,
+    "servingSuggestions": ["Classic Andhra banana-leaf lunch", "Crisp side with rasam or sambar", "Tea-time savory crunch"],
+    "relatedProductIds": ["minapa-vadiyalu", "saggubiyyam-vadiyalu", "karam-podi"],
+    "tags": ["biyyam", "rice", "vadiyalu", "crispy"]
+  },
+  {
+    "id": "saggubiyyam-vadiyalu",
+    "slug": "saggubiyyam-vadiyalu",
+    "name": "Saggubiyyam Vadiyalu",
+    "teluguName": "సగ్గుబియ్యం వడియాలు",
+    "categoryId": "vadiyalu",
+    "subcategoryId": "dal-grain-vadiyalu",
+    "shortDescription": "Pearlescent sun-dried sago wafers dotted with cumin and mild chilli that fry light and airy.",
+    "detailedDescription": "Translucent sago pearls transformed into lacy, melt-in-mouth wafers that expand cleanly when dropped into medium-hot oil. Sample catalogue item.",
+    "images": [
+      {
+        "url": "/media/images/vadiyalu-varieties.webp",
+        "alt": "Translucent pearl Saggubiyyam sago vadiyalu",
+        "isIllustrative": true
+      }
+    ],
+    "ingredients": ["Sago Pearls (Sabudana)", "Cumin Seeds", "Green Chilli Paste", "Lemon Juice", "Salt (Illustrative recipe)"],
+    "ingredientsNote": "Sample recipe listing pending final confirmation.",
+    "allergenInfo": "Packed in a shared kitchen handling sesame and dals.",
+    "storageInstructions": "Store dry and tightly sealed.",
+    "shelfLife": "Sample estimate: up to 12 months uncooked (pending verification).",
+    "shelfLifeVerified": false,
+    "spiceLevel": "mild",
+    "dietaryType": "veg",
+    "variants": [
+      { "id": "sgv-250", "weight": "250g", "weightGrams": 250, "price": 140, "stock": 29, "sku": "NS-SGV-250" },
+      { "id": "sgv-500", "weight": "500g", "weightGrams": 500, "price": 265, "stock": 15, "sku": "NS-SGV-500" }
+    ],
+    "stockStatus": "in-stock",
+    "featured": false,
+    "bestseller": true,
+    "newArrival": false,
+    "isProductionVerified": false,
+    "rating": 4.8,
+    "reviewCount": 23,
+    "reviewsVerified": false,
+    "servingSuggestions": ["Festive lunches", "Curd rice & pickle meals", "Evening snacks for kids and family"],
+    "relatedProductIds": ["minapa-vadiyalu", "biyyam-vadiyalu", "tomato-pickle"],
+    "tags": ["saggubiyyam", "sago", "sabudana", "vadiyalu"]
+  },
+  {
+    "id": "gummadikaya-vadiyalu",
+    "slug": "gummadikaya-vadiyalu",
+    "name": "Gummadikaya Vadiyalu (Demo Variety)",
+    "teluguName": "గుమ్మడికాయ వడియాలు",
+    "categoryId": "vadiyalu",
+    "subcategoryId": "seasonal-fryums",
+    "shortDescription": "Suggested seasonal demo variety: airy ash gourd and urad dal vadiyalu awaiting owner confirmation.",
+    "detailedDescription": "Additional suggested traditional Vadiyalu variety included as a configurable demo product until confirmed by the Nanny Spices business owner.",
+    "images": [
+      {
+        "url": "/media/images/vadiyalu-varieties.webp",
+        "alt": "Gummadikaya ash gourd vadiyalu illustrative visual",
+        "isIllustrative": true
+      }
+    ],
+    "ingredients": ["Ash Gourd (Budida Gummadikaya)", "Urad Dal", "Green Chillies", "Cumin", "Salt (Demo suggestion)"],
+    "ingredientsNote": "Demo variety suggestion — pending business owner confirmation.",
+    "allergenInfo": "Contains urad dal.",
+    "storageInstructions": "Store in airtight container away from humidity.",
+    "shelfLife": "Sample estimate: up to 8 months uncooked (unverified demo variety).",
+    "shelfLifeVerified": false,
+    "spiceLevel": "mild",
+    "dietaryType": "veg",
+    "variants": [
+      { "id": "gmv-250", "weight": "250g", "weightGrams": 250, "price": 165, "stock": 14, "sku": "NS-GMV-250" }
+    ],
+    "stockStatus": "in-stock",
+    "featured": false,
+    "bestseller": false,
+    "newArrival": true,
+    "isDemoAddition": true,
+    "isProductionVerified": false,
+    "rating": 4.6,
+    "reviewCount": 6,
+    "reviewsVerified": false,
+    "servingSuggestions": ["Fried side for pappu & pulusu", "Festive lunch accompaniment"],
+    "relatedProductIds": ["minapa-vadiyalu", "biyyam-vadiyalu"],
+    "tags": ["gummadikaya", "ash gourd", "demo variety", "vadiyalu"]
+  },
+  {
+    "id": "tamata-vadiyalu",
+    "slug": "tamata-vadiyalu",
+    "name": "Tamata Vadiyalu (Demo Variety)",
+    "teluguName": "టమాటా వడియాలు",
+    "categoryId": "vadiyalu",
+    "subcategoryId": "seasonal-fryums",
+    "shortDescription": "Suggested seasonal demo variety: tangy tomato-spiced rice vadiyalu pending owner confirmation.",
+    "detailedDescription": "Additional suggested traditional Vadiyalu variety included as a configurable demo product until confirmed by the Nanny Spices business owner.",
+    "images": [
+      {
+        "url": "/media/images/vadiyalu-varieties.webp",
+        "alt": "Tangy red tomato vadiyalu illustrative visual",
+        "isIllustrative": true
+      }
+    ],
+    "ingredients": ["Rice Flour", "Ripe Tomato Puree", "Red Chilli Flakes", "Cumin", "Salt (Demo suggestion)"],
+    "ingredientsNote": "Demo variety suggestion — pending business owner confirmation.",
+    "allergenInfo": "Packed in a facility handling sesame and dals.",
+    "storageInstructions": "Keep sealed cleanly away from dampness.",
+    "shelfLife": "Sample estimate: up to 8 months uncooked (unverified demo variety).",
+    "shelfLifeVerified": false,
+    "spiceLevel": "medium",
+    "dietaryType": "veg",
+    "variants": [
+      { "id": "tmv-250", "weight": "250g", "weightGrams": 250, "price": 155, "stock": 12, "sku": "NS-TMV-250" }
+    ],
+    "stockStatus": "in-stock",
+    "featured": false,
+    "bestseller": false,
+    "newArrival": true,
+    "isDemoAddition": true,
+    "isProductionVerified": false,
+    "rating": 4.7,
+    "reviewCount": 5,
+    "reviewsVerified": false,
+    "servingSuggestions": ["Crispy afternoon snack", "Tangy crunch beside curd rice"],
+    "relatedProductIds": ["biyyam-vadiyalu", "saggubiyyam-vadiyalu"],
+    "tags": ["tomato", "vadiyalu", "demo variety", "tangy"]
+  },
+  {
+    "id": "dry-fish",
+    "slug": "dry-fish",
+    "name": "Dry Fish",
+    "teluguName": "ఎండు చేపలు",
+    "categoryId": "dry-non-veg",
+    "subcategoryId": "dried-fish",
+    "shortDescription": "Cleaned sun-dried coastal fish cuts prepared for savory Andhra roasts and tamarind pulusu.",
+    "detailedDescription": "Classic sun-cured coastal dry fish ready for washing, pan-roasting, or simmering in gongura and brinjal curries. Sample storefront listing.",
+    "images": [
+      {
+        "url": "/media/images/dry-fish-anchovies.webp",
+        "alt": "Cleaned sun-dried coastal dry fish fillets on woven bamboo tray",
+        "isIllustrative": true
+      }
+    ],
+    "ingredients": ["Sun-dried Coastal Fish", "Sea Salt (Illustrative sample listing)"],
+    "ingredientsNote": "Sample ingredient listing pending final coastal sourcing confirmation.",
+    "allergenInfo": "Contains fish.",
+    "storageInstructions": "Store tightly sealed in a cool dry container or refrigerate.",
+    "shelfLife": "Sample estimate: up to 6 months (pending verification).",
+    "shelfLifeVerified": false,
+    "spiceLevel": "mild",
+    "dietaryType": "non-veg",
+    "variants": [
+      { "id": "df-250", "weight": "250g", "weightGrams": 250, "price": 240, "stock": 26, "sku": "NS-DF-250" },
+      { "id": "df-500", "weight": "500g", "weightGrams": 500, "price": 455, "stock": 14, "sku": "NS-DF-500" },
+      { "id": "df-1000", "weight": "1kg", "weightGrams": 1000, "price": 870, "stock": 6, "sku": "NS-DF-1000" }
+    ],
+    "stockStatus": "in-stock",
+    "featured": false,
+    "bestseller": true,
+    "newArrival": false,
+    "isProductionVerified": false,
+    "rating": 4.8,
+    "reviewCount": 19,
+    "reviewsVerified": false,
+    "servingSuggestions": ["Endu chepala vepudu with chilli & garlic", "Brinjal & dry fish pulusu", "Gongura endu chepalu"],
+    "relatedProductIds": ["small-dry-fish", "dry-anchovies", "fish-pickle"],
+    "tags": ["dry fish", "endu chepalu", "coastal", "non-veg"]
+  },
+  {
+    "id": "small-dry-fish",
+    "slug": "small-dry-fish",
+    "name": "Small Dry Fish",
+    "teluguName": "చిన్న ఎండు చేపలు",
+    "categoryId": "dry-non-veg",
+    "subcategoryId": "dried-fish",
+    "shortDescription": "Delicate small sun-dried fish perfect for crispy spiced fries and rustic village curries.",
+    "detailedDescription": "Whole small coastal dried fish packed for quick rinsing and sizzling garlic-chilli pan fries. Sample storefront listing.",
+    "images": [
+      {
+        "url": "/media/images/dry-fish-anchovies.webp",
+        "alt": "Small sun-dried coastal fish arranged cleanly with dried red chillies",
+        "isIllustrative": true
+      }
+    ],
+    "ingredients": ["Small Sun-dried Coastal Fish", "Sea Salt (Illustrative sample listing)"],
+    "ingredientsNote": "Sample ingredient listing pending final confirmation.",
+    "allergenInfo": "Contains fish.",
+    "storageInstructions": "Keep sealed in airtight jar in a cool dry spot.",
+    "shelfLife": "Sample estimate: up to 6 months (pending verification).",
+    "shelfLifeVerified": false,
+    "spiceLevel": "mild",
+    "dietaryType": "non-veg",
+    "variants": [
+      { "id": "sdf-250", "weight": "250g", "weightGrams": 250, "price": 225, "stock": 22, "sku": "NS-SDF-250" },
+      { "id": "sdf-500", "weight": "500g", "weightGrams": 500, "price": 425, "stock": 12, "sku": "NS-SDF-500" }
+    ],
+    "stockStatus": "in-stock",
+    "featured": false,
+    "bestseller": false,
+    "newArrival": false,
+    "isProductionVerified": false,
+    "rating": 4.7,
+    "reviewCount": 14,
+    "reviewsVerified": false,
+    "servingSuggestions": ["Crisp onion-chilli fry with hot rice", "Tamarind drumstick curry"],
+    "relatedProductIds": ["dry-anchovies", "dry-fish", "dry-prawns"],
+    "tags": ["small dry fish", "coastal", "fry", "non-veg"]
+  },
+  {
+    "id": "dry-anchovies",
+    "slug": "dry-anchovies",
+    "name": "Dry Anchovies",
+    "teluguName": "ఎండు నెత్తళ్ళు",
+    "categoryId": "dry-non-veg",
+    "subcategoryId": "dried-fish",
+    "shortDescription": "Silver sun-dried coastal anchovies (nethallu) prized for crispy roasted fries and tangy tomato curry.",
+    "detailedDescription": "Cleanly sorted silvery nethallu anchovies ideal for frying crisp with curry leaves, onions, and Andhra red chilli powder. Sample listing.",
+    "images": [
+      {
+        "url": "/media/images/dry-fish-anchovies.webp",
+        "alt": "Silver sun-dried coastal anchovies (nethallu) in bamboo basket",
+        "isIllustrative": true
+      }
+    ],
+    "ingredients": ["Sun-dried Coastal Anchovies (Nethallu)", "Sea Salt (Illustrative sample listing)"],
+    "ingredientsNote": "Sample ingredient listing pending final confirmation.",
+    "allergenInfo": "Contains fish.",
+    "storageInstructions": "Store tightly sealed in cool dry space or refrigerate.",
+    "shelfLife": "Sample estimate: up to 6 months (pending verification).",
+    "shelfLifeVerified": false,
+    "spiceLevel": "mild",
+    "dietaryType": "non-veg",
+    "variants": [
+      { "id": "dan-250", "weight": "250g", "weightGrams": 250, "price": 265, "originalPrice": 300, "stock": 30, "sku": "NS-DAN-250" },
+      { "id": "dan-500", "weight": "500g", "weightGrams": 500, "price": 495, "stock": 16, "sku": "NS-DAN-500" }
+    ],
+    "stockStatus": "in-stock",
+    "featured": true,
+    "bestseller": true,
+    "newArrival": false,
+    "isProductionVerified": false,
+    "rating": 4.9,
+    "reviewCount": 28,
+    "reviewsVerified": false,
+    "servingSuggestions": ["Endu nethallu tomato iguru", "Crispy garlic-chilli roast beside rasam rice"],
+    "relatedProductIds": ["dry-fish", "small-dry-fish", "dry-prawns"],
+    "tags": ["nethallu", "anchovies", "dry fish", "coastal"]
+  },
+  {
+    "id": "dry-prawns",
+    "slug": "dry-prawns",
+    "name": "Dry Prawns",
+    "teluguName": "ఎండు రొయ్యలు",
+    "categoryId": "dry-non-veg",
+    "subcategoryId": "dried-prawns",
+    "shortDescription": "Cleaned sun-dried medium coastal prawns ready for spicy roasts, brinjal curries, and chutneys.",
+    "detailedDescription": "Aromatic dried prawns cleaned and sorted for traditional Andhra dry prawn fries, gongura dry prawns, and ridge-gourd curries. Sample storefront listing.",
+    "images": [
+      {
+        "url": "/media/images/dry-prawns-varieties.webp",
+        "alt": "Golden-pink sun-dried coastal prawns with whole chillies and curry leaves",
+        "isIllustrative": true
+      }
+    ],
+    "ingredients": ["Sun-dried Coastal Prawns (Illustrative sample listing)"],
+    "ingredientsNote": "Sample ingredient listing pending final confirmation.",
+    "allergenInfo": "Contains crustacean shellfish (prawns).",
+    "storageInstructions": "Keep sealed cleanly away from humidity; refrigeration recommended for long storage.",
+    "shelfLife": "Sample estimate: up to 6 months (pending verification).",
+    "shelfLifeVerified": false,
+    "spiceLevel": "mild",
+    "dietaryType": "non-veg",
+    "variants": [
+      { "id": "dpr-250", "weight": "250g", "weightGrams": 250, "price": 345, "originalPrice": 395, "stock": 25, "sku": "NS-DPR-250" },
+      { "id": "dpr-500", "weight": "500g", "weightGrams": 500, "price": 655, "stock": 14, "sku": "NS-DPR-500" },
+      { "id": "dpr-1000", "weight": "1kg", "weightGrams": 1000, "price": 1240, "stock": 6, "sku": "NS-DPR-1000" }
+    ],
+    "stockStatus": "in-stock",
+    "featured": true,
+    "bestseller": true,
+    "newArrival": false,
+    "isProductionVerified": false,
+    "rating": 4.9,
+    "reviewCount": 33,
+    "reviewsVerified": false,
+    "servingSuggestions": ["Endu royyalu beerakaya curry", "Gongura dry prawn curry", "Spicy garlic onion dry fry"],
+    "relatedProductIds": ["small-dry-prawns", "large-dry-prawns", "royya-pickle"],
+    "tags": ["dry prawns", "endu royyalu", "coastal", "non-veg"]
+  },
+  {
+    "id": "small-dry-prawns",
+    "slug": "small-dry-prawns",
+    "name": "Small Dry Prawns",
+    "teluguName": "చిన్న ఎండు రొయ్యలు",
+    "categoryId": "dry-non-veg",
+    "subcategoryId": "dried-prawns",
+    "shortDescription": "Fine baby sun-dried prawns cherished for spicy prawn podi, chutneys, and crispy onion fries.",
+    "detailedDescription": "Delicate small dried shrimp graded cleanly for making traditional dry-prawn karam podi, pachadis, and savory vegetable curries. Sample storefront listing.",
+    "images": [
+      {
+        "url": "/media/images/dry-prawns-varieties.webp",
+        "alt": "Small sun-dried coastal prawns in clay bowl",
+        "isIllustrative": true
+      }
+    ],
+    "ingredients": ["Small Sun-dried Prawns (Illustrative sample listing)"],
+    "ingredientsNote": "Sample ingredient listing pending final confirmation.",
+    "allergenInfo": "Contains crustacean shellfish (prawns).",
+    "storageInstructions": "Keep sealed tightly in dry cool cupboard or refrigerate.",
+    "shelfLife": "Sample estimate: up to 6 months (pending verification).",
+    "shelfLifeVerified": false,
+    "spiceLevel": "mild",
+    "dietaryType": "non-veg",
+    "variants": [
+      { "id": "sdp-250", "weight": "250g", "weightGrams": 250, "price": 295, "stock": 20, "sku": "NS-SDP-250" },
+      { "id": "sdp-500", "weight": "500g", "weightGrams": 500, "price": 560, "stock": 11, "sku": "NS-SDP-500" }
+    ],
+    "stockStatus": "in-stock",
+    "featured": false,
+    "bestseller": false,
+    "newArrival": false,
+    "isProductionVerified": false,
+    "rating": 4.7,
+    "reviewCount": 12,
+    "reviewsVerified": false,
+    "servingSuggestions": ["Endu royyalu karam podi", "Drumstick & sorrel curries", "Spicy pan roast with ghee & garlic"],
+    "relatedProductIds": ["dry-prawns", "large-dry-prawns", "dry-anchovies"],
+    "tags": ["small dry prawns", "shrimp", "podi", "coastal"]
+  },
+  {
+    "id": "large-dry-prawns",
+    "slug": "large-dry-prawns",
+    "name": "Large Dry Prawns",
+    "teluguName": "పెద్ద ఎండు రొయ్యలు",
+    "categoryId": "dry-non-veg",
+    "subcategoryId": "dried-prawns",
+    "shortDescription": "Plump graded large sun-dried prawns with meaty texture for bold Andhra roasts and festive curries.",
+    "detailedDescription": "Hand-graded large coastal dried prawns offering satisfying meaty bite once soaked and sautéed with shallots, curry leaves, and red chilli. Sample listing.",
+    "images": [
+      {
+        "url": "/media/images/dry-prawns-varieties.webp",
+        "alt": "Large sun-dried coastal prawns styled on dark stone",
+        "isIllustrative": true
+      }
+    ],
+    "ingredients": ["Large Graded Sun-dried Prawns (Illustrative sample listing)"],
+    "ingredientsNote": "Sample ingredient listing pending final confirmation.",
+    "allergenInfo": "Contains crustacean shellfish (prawns).",
+    "storageInstructions": "Store sealed in refrigerator or airtight cool container.",
+    "shelfLife": "Sample estimate: up to 6 months (pending verification).",
+    "shelfLifeVerified": false,
+    "spiceLevel": "mild",
+    "dietaryType": "non-veg",
+    "variants": [
+      { "id": "ldp-250", "weight": "250g", "weightGrams": 250, "price": 415, "originalPrice": 465, "stock": 15, "sku": "NS-LDP-250" },
+      { "id": "ldp-500", "weight": "500g", "weightGrams": 500, "price": 790, "stock": 8, "sku": "NS-LDP-500" }
+    ],
+    "stockStatus": "in-stock",
+    "featured": false,
+    "bestseller": false,
+    "newArrival": true,
+    "isProductionVerified": false,
+    "rating": 4.9,
+    "reviewCount": 16,
+    "reviewsVerified": false,
+    "servingSuggestions": ["Andhra special dry prawn pepper fry", "Whole dry prawn masala curry"],
+    "relatedProductIds": ["dry-prawns", "royya-pickle", "small-dry-prawns"],
+    "tags": ["large dry prawns", "jumbo", "coastal", "non-veg"]
+  }
+]

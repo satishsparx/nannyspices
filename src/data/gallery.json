@@ -1,0 +1,92 @@
+[
+  {
+    "id": "gal-1",
+    "title": "Guntur Chillies & Golden Turmeric",
+    "caption": "Illustrative culinary mood: vibrant spices and glass jars styled in warm natural morning light.",
+    "categoryLabel": "Spices & Kitchen",
+    "mediaType": "image",
+    "src": "/media/images/hero-andhra-spices.webp",
+    "alt": "Brass bowls of red chilli powder and turmeric beside glass pickle jars",
+    "linkedProductSlug": "red-chilli-powder",
+    "isIllustrative": true
+  },
+  {
+    "id": "gal-2",
+    "title": "Nanny Spices Packaging Preview",
+    "caption": "Illustrative packaging design mockup showcasing airtight jars and warm cream pouches.",
+    "categoryLabel": "Packaging Concept",
+    "mediaType": "image",
+    "src": "/media/images/packaging-collection.webp",
+    "alt": "Nanny Spices labelled pickle jar and kraft spice pouch surrounded by whole spices",
+    "linkedProductSlug": "mango-avakaya",
+    "isIllustrative": true
+  },
+  {
+    "id": "gal-3",
+    "title": "Hot Rice, Karam Podi & Ghee",
+    "caption": "Serving idea: the timeless comfort of steaming rice with roasted Karam Podi and melted ghee.",
+    "categoryLabel": "Serving Ideas",
+    "mediaType": "video",
+    "src": "/media/videos/meal-serving-loop.webm",
+    "poster": "/media/images/meal-rice-karampodi-ghee.webp",
+    "alt": "Animated culinary clip of hot Andhra rice served with Karam Podi and ghee",
+    "linkedProductSlug": "karam-podi",
+    "isIllustrative": true
+  },
+  {
+    "id": "gal-4",
+    "title": "Fresh Moringa & Curry Leaf Podis",
+    "caption": "Illustrative preparation highlight: shade-dried moringa and roasted curry leaf podis.",
+    "categoryLabel": "Traditional Podis",
+    "mediaType": "image",
+    "src": "/media/images/podi-moringa-curryleaf.webp",
+    "alt": "Bowls of green moringa and curry leaf podis surrounded by fresh leaves",
+    "linkedProductSlug": "munagaku-podi",
+    "isIllustrative": true
+  },
+  {
+    "id": "gal-5",
+    "title": "Traditional Stone-Ground Kitchen",
+    "caption": "Illustrative heritage kitchen scene featuring carved stone mortar and brass tins.",
+    "categoryLabel": "Spice Preparation",
+    "mediaType": "video",
+    "src": "/media/videos/spice-grinding-loop.webm",
+    "poster": "/media/images/telugu-kitchen-story.webp",
+    "alt": "Animated view of traditional stone mortar, brass tins, and sun-dried chillies",
+    "linkedProductSlug": "garam-masala",
+    "isIllustrative": true
+  },
+  {
+    "id": "gal-6",
+    "title": "Signature Andhra Meals",
+    "caption": "Serving idea: banana-leaf lunch with mango avakaya, podi, and crispy vadiyalu.",
+    "categoryLabel": "Telugu Meals",
+    "mediaType": "image",
+    "src": "/media/images/andhra-meal-serving.webp",
+    "alt": "Traditional Andhra meal with rice, podi, avakaya pickle, and vadiyalu",
+    "linkedProductSlug": "minapa-vadiyalu",
+    "isIllustrative": true
+  },
+  {
+    "id": "gal-7",
+    "title": "Rich Non-Veg Pickle Collection",
+    "caption": "Illustrative visual: fiery Gongura Chicken and spiced meat pickles in stoneware bowls.",
+    "categoryLabel": "Non-Veg Pickles",
+    "mediaType": "image",
+    "src": "/media/images/pickle-chicken-gongura.webp",
+    "alt": "Spicy chicken and gongura chicken pickle garnished with curry leaves",
+    "linkedProductSlug": "gongura-chicken-pickle",
+    "isIllustrative": true
+  },
+  {
+    "id": "gal-8",
+    "title": "Sun-Dried Coastal Delicacies",
+    "caption": "Illustrative coastal dry prawns and anchovies ready for traditional spicy fries.",
+    "categoryLabel": "Dry Seafood",
+    "mediaType": "image",
+    "src": "/media/images/dry-prawns-varieties.webp",
+    "alt": "Cleaned sun-dried coastal prawns alongside sea salt and dried red chillies",
+    "linkedProductSlug": "dry-prawns",
+    "isIllustrative": true
+  }
+]

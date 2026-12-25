@@ -1,0 +1,222 @@
+[
+  {
+    "id": "recipe-rice-karam-podi",
+    "slug": "hot-rice-karam-podi-ghee",
+    "title": "Steaming White Rice with Karam Podi & Melted Ghee",
+    "teluguTitle": "వేడి అన్నం — కారం పొడి & నెయ్యి",
+    "subtitle": "The quintessential first-bite comfort of every Telugu household.",
+    "prepTime": "5 mins",
+    "servings": "1–2 servings",
+    "difficulty": "Quick & Easy",
+    "featuredPairingLabel": "Pairs with Karam Podi",
+    "featuredProductId": "karam-podi",
+    "relatedProductIds": ["karam-podi", "karivepaku-podi", "minapa-vadiyalu"],
+    "image": "/media/images/meal-rice-karampodi-ghee.webp",
+    "imageAlt": "Steaming hot rice served on a banana leaf with red Karam Podi and golden melted ghee",
+    "videoUrl": "/media/videos/meal-serving-loop.webm",
+    "videoPoster": "/media/images/meal-rice-karampodi-ghee.webp",
+    "isIllustrativeMedia": true,
+    "ingredients": [
+      "1.5 cups freshly cooked, piping hot sona masoori rice",
+      "1.5 to 2 teaspoons Nanny Spices Karam Podi (sample pairing)",
+      "1 tablespoon warm melted cow ghee",
+      "Optional side: Crisp fried Minapa Vadiyalu"
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Plate Hot Steaming Rice",
+        "instruction": "Fluff freshly steamed white rice onto a warm plate or banana leaf so the trapped steam helps release spice aromatics."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Spoon Karam Podi at the Center",
+        "instruction": "Create a small well in the middle of the hot rice and spoon in Nanny Spices Karam Podi to taste."
+      },
+      {
+        "stepNumber": 3,
+        "title": "Drizzle Golden Ghee & Mix",
+        "instruction": "Pour warm melted ghee directly over the podi, mix gently with fingertips or a spoon, and enjoy immediately with crispy vadiyalu."
+      }
+    ],
+    "servingTip": "Always enjoy podi with the first two mouthfuls of hot rice before moving on to sambar or rasam — the Telugu way."
+  },
+  {
+    "id": "recipe-idli-traditional-podi",
+    "slug": "soft-idli-with-traditional-podi",
+    "title": "Pillowy Idlis with Traditional Moringa & Curry Leaf Podi",
+    "teluguTitle": "మెత్తని ఇడ్లీ — సాంప్రదాయ పొడి",
+    "subtitle": "Nutty, aromatic morning tiffin elevated with roasted podis and sesame oil.",
+    "prepTime": "10 mins",
+    "servings": "2 servings",
+    "difficulty": "Quick & Easy",
+    "featuredPairingLabel": "Pairs with Munagaku & Karivepaku Podis",
+    "featuredProductId": "karivepaku-podi",
+    "relatedProductIds": ["karivepaku-podi", "munagaku-podi", "nuvvulu-podi"],
+    "image": "/media/images/meal-idli-dosa-podi-allam.webp",
+    "imageAlt": "Soft steamed idlis and crisp dosa served alongside vibrant Andhra podi and ginger pickle",
+    "videoUrl": "/media/videos/meal-serving-loop.webm",
+    "videoPoster": "/media/images/meal-idli-dosa-podi-allam.webp",
+    "isIllustrativeMedia": true,
+    "ingredients": [
+      "4–6 freshly steamed hot idlis",
+      "2 tablespoons Nanny Spices Karivepaku Podi or Munagaku Podi",
+      "1.5 tablespoons cold-pressed sesame oil (gingelly oil) or warm ghee"
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Bloom the Podi in Warm Oil",
+        "instruction": "Place your chosen traditional podi in a small dipping bowl and drizzle sesame oil or melted ghee over it until it forms a glossy, fragrant paste."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Serve Beside Steaming Idlis",
+        "instruction": "Plate piping hot idlis straight from the steamer and swirl each morsel through the aromatic podi oil."
+      }
+    ],
+    "servingTip": "Try blending one spoon of Nuvvulu Podi with Karam Podi for a balanced sweet-nutty and spicy morning dip."
+  },
+  {
+    "id": "recipe-dosa-allam-pickle",
+    "slug": "crispy-dosa-with-allam-pickle",
+    "title": "Golden Ghee Roast Dosa with Allam (Ginger) Pickle",
+    "teluguTitle": "క్రిస్పీ దోసె — అల్లం పచ్చడి",
+    "subtitle": "Sweet-spicy tangy ginger pickle paired with crackling hot dosa.",
+    "prepTime": "8 mins",
+    "servings": "2 servings",
+    "difficulty": "Quick & Easy",
+    "featuredPairingLabel": "Pairs with Allam Pickle",
+    "featuredProductId": "allam-pickle",
+    "relatedProductIds": ["allam-pickle", "tomato-pickle", "karam-podi"],
+    "image": "/media/images/meal-idli-dosa-podi-allam.webp",
+    "imageAlt": "Golden crisp dosa served with tangy Andhra Allam ginger pickle",
+    "isIllustrativeMedia": true,
+    "ingredients": [
+      "2 hot crispy fermented dosa or pesarattu",
+      "2 tablespoons Nanny Spices Allam Pickle (Ginger)",
+      "Optional: 1 teaspoon ghee drizzled while roasting the dosa"
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Roast Crisp Golden Dosa",
+        "instruction": "Spread batter thinly on a cast-iron tawa, dot with a few drops of oil or ghee, and roast until deeply crisp."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Pair with Ginger Pickle",
+        "instruction": "Spread a thin smear inside the dosa or serve a generous spoonful of Allam Pickle alongside while still crackling hot."
+      }
+    ],
+    "servingTip": "Allam Pickle also pairs wonderfully with pesara punugulu, upma, and hot pongal."
+  },
+  {
+    "id": "recipe-curd-rice-avakaya",
+    "slug": "curd-rice-with-mango-avakaya",
+    "title": "Silky Curd Rice with Classic Mango Avakaya",
+    "teluguTitle": "పెరుగు అన్నం — మామిడి ఆవకాయ",
+    "subtitle": "Cool velvety yogurt tempered gently to balance fiery summer mango avakaya.",
+    "prepTime": "10 mins",
+    "servings": "2 servings",
+    "difficulty": "Traditional Favorite",
+    "featuredPairingLabel": "Pairs with Mango Avakaya",
+    "featuredProductId": "mango-avakaya",
+    "relatedProductIds": ["mango-avakaya", "usirikaya-pickle", "dosakaya-pickle"],
+    "image": "/media/images/meal-curdrice-avakaya-vadiyalu.webp",
+    "imageAlt": "Creamy curd rice in clay bowl topped with bright red mango avakaya pickle and vadiyalu",
+    "isIllustrativeMedia": true,
+    "ingredients": [
+      "1.5 cups soft-cooked cooled rice",
+      "1 cup thick fresh curd + splash of milk",
+      "Salt to taste & tempered mustard seeds, curry leaves",
+      "1 generous spoonful Nanny Spices Mango Avakaya with masala oil"
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Whisk Soft Rice with Curd",
+        "instruction": "Mash warm-to-room-temperature rice lightly, fold in fresh curd and a splash of milk until silky and smooth."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Top with Avakaya Masala",
+        "instruction": "Place a tender tangy mango piece and spicy mustard-coated oil from your Avakaya jar right alongside the curd rice."
+      }
+    ],
+    "servingTip": "Let the bright red Avakaya oil swirl gently into the cool white curd rice — nothing beats this cooling-and-fiery contrast."
+  },
+  {
+    "id": "recipe-rice-chicken-pickle",
+    "slug": "steamed-rice-with-chicken-pickle",
+    "title": "Hot Rice with Fiery Andhra Chicken Pickle",
+    "teluguTitle": "వేడి అన్నం — చికెన్ పచ్చడి",
+    "subtitle": "Effortless protein-rich comfort meal packed with roasted spices and garlic.",
+    "prepTime": "5 mins",
+    "servings": "1–2 servings",
+    "difficulty": "Traditional Favorite",
+    "featuredPairingLabel": "Pairs with Chicken & Gongura Chicken Pickle",
+    "featuredProductId": "chicken-boneless-pickle",
+    "relatedProductIds": ["chicken-boneless-pickle", "gongura-chicken-pickle", "mutton-pickle"],
+    "image": "/media/images/meal-rice-chicken-pickle.webp",
+    "imageAlt": "Steamed white rice paired with dark spiced Andhra chicken pickle and crispy papad",
+    "isIllustrativeMedia": true,
+    "ingredients": [
+      "1.5 cups hot steamed rice",
+      "2–3 tablespoons Nanny Spices Chicken Boneless Pickle or Gongura Chicken Pickle",
+      "Optional: Thinly sliced raw red onions and a wedge of lemon"
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Stir the Pickle Jar Thoroughly",
+        "instruction": "Use a completely dry spoon to blend the rich spiced oil and tender roasted chicken pieces before scooping."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Toss into Steaming Rice",
+        "instruction": "Mix the spiced pickle oil into piping hot rice and garnish with crisp raw onions and a squeeze of fresh lime."
+      }
+    ],
+    "servingTip": "For rainy evenings or busy hostel and travel meals, pairing Chicken Pickle with warm ghee rice feels like a festive Sunday lunch."
+  },
+  {
+    "id": "recipe-traditional-meal-vadiyalu",
+    "slug": "traditional-andhra-meal-with-vadiyalu",
+    "title": "Classic Andhra Feast with Crispy Sun-Dried Vadiyalu",
+    "teluguTitle": "సాంప్రదాయ భోజనం — వడియాలు",
+    "subtitle": "Crunchy, airy Minapa, Biyyam & Saggubiyyam vadiyalu beside pappu and pulusu.",
+    "prepTime": "12 mins",
+    "servings": "4 servings",
+    "difficulty": "Traditional Favorite",
+    "featuredPairingLabel": "Pairs with Traditional Vadiyalu",
+    "featuredProductId": "minapa-vadiyalu",
+    "relatedProductIds": ["minapa-vadiyalu", "biyyam-vadiyalu", "saggubiyyam-vadiyalu"],
+    "image": "/media/images/andhra-meal-serving.webp",
+    "imageAlt": "Complete traditional Andhra meal served on banana leaf with crispy fried vadiyalu, rice, podi, and pickle",
+    "isIllustrativeMedia": true,
+    "ingredients": [
+      "1 pack Nanny Spices Minapa, Biyyam or Saggubiyyam Vadiyalu",
+      "Neutral frying oil heated to medium-hot",
+      "Accompaniments: Steaming rice, mudda pappu, rasam or sambar, and Mango Avakaya"
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Heat Oil Evenly",
+        "instruction": "Bring fresh frying oil to medium-high heat so the vadiyalu puff evenly within seconds without absorbing excess oil."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Flash-Fry & Drain",
+        "instruction": "Drop small batches into hot oil for 6–10 seconds until pale golden and crisp, then drain on absorbent paper."
+      },
+      {
+        "stepNumber": 3,
+        "title": "Serve Beside Dal & Pickles",
+        "instruction": "Plate alongside hot rice, dal, ghee, and your favorite Andhra pickle for unmistakable crunch in every bite."
+      }
+    ],
+    "servingTip": "Store uncooked dried vadiyalu in a completely airtight tin away from kitchen steam so they always fry crisp and light."
+  }
+]
