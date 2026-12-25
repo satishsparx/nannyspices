@@ -6,7 +6,6 @@ import {
   Share2,
   ShieldAlert,
   ShoppingBag,
-  Sparkles,
   Star,
   Zap,
 } from 'lucide-react';
@@ -368,6 +367,15 @@ export default function ProductDetailPage() {
                 />
               </div>
 
+              <div className="space-y-2 rounded-xl bg-cream-100 p-3 text-sm text-earth-800">
+                <p><strong>Allergen information</strong> · {product.allergenInfo}</p>
+                {!product.isProductionVerified && (
+                  <p className="text-xs leading-relaxed text-earth-700">
+                    <strong>Preview only.</strong> Product details, prices and stock are pending production verification.
+                  </p>
+                )}
+              </div>
+
               <div className="flex flex-wrap items-center gap-3 pt-1">
                 <QuantitySelector
                   quantity={quantity}
@@ -431,14 +439,7 @@ export default function ProductDetailPage() {
               <p className="text-sm leading-relaxed text-earth-700 sm:text-base">
                 {product.detailedDescription}
               </p>
-              {!product.isProductionVerified && (
-                <div className="flex items-start gap-2.5 rounded-2xl border border-turmeric-400/35 bg-turmeric-50 p-3.5 text-xs text-earth-800">
-                  <Sparkles className="mt-0.5 h-4 w-4 shrink-0 text-turmeric-600" aria-hidden="true" />
-                  <p>
-                    <strong>Storefront Preview Notice:</strong> Prices, stock counts, sample ratings, and illustrative descriptions shown here are configurable placeholders until Nanny Spices batch details are verified for production.
-                  </p>
-                </div>
-              )}
+
             </div>
 
             <Accordion items={accordionItems} defaultOpenId="ingredients" />

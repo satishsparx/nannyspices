@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useRef, useState } from 'react';
 import { Link, NavLink } from 'react-router-dom';
 import { AnimatePresence, motion } from 'motion/react';
 import {
@@ -14,12 +14,9 @@ import { AccountModal } from '@/components/common/AccountModal';
 import { BrandLogo } from '@/components/common/BrandLogo';
 import { Drawer } from '@/components/ui/Drawer';
 import { useReducedMotionPreference } from '@/hooks/useReducedMotionPreference';
-import { productService } from '@/services/product.service';
 import { useAppDispatch, useAppSelector } from '@/store';
 import { openCartDrawer } from '@/store/cartSlice';
 import { setMobileMenuOpen, setSearchModalOpen } from '@/store/uiSlice';
-import type { Category, Product } from '@/types/domain';
-import { formatPrice, getStartingPrice } from '@/utils/formatters';
 
 interface NavCategoryLink {
   label: string;
@@ -48,26 +45,14 @@ export function Header() {
   const isMobileMenuOpen = useAppSelector((s) => s.ui.isMobileMenuOpen);
   const reducedMotion = useReducedMotionPreference();
 
-  const [categories, setCategories] = useState<Category[]>([]);
-  const [products, setProducts] = useState<Product[]>([]);
-  const [activeMegaSlug, setActiveMegaSlug] = useState<string | null>(null);
+  const [shopOpen, setShopOpen] = useState(false);
+  const shopButtonRef = useRef<HTMLButtonElement>(null);
   const [isAccountOpen, setIsAccountOpen] = useState(false);
-
-  useEffect(() => {
-    productService.getCategories().then(setCategories);
-    productService.getAllProducts().then(setProducts);
-  }, []);
-
-  const activeCategory = categories.find((c) => c.slug === activeMegaSlug) ?? null;
-  const activeFeaturedProducts = activeCategory
-    ? products.filter((p) => p.categoryId === activeCategory.id).slice(0, 3)
-    : [];
 
   return (
     <>
       <header
         className="sticky top-0 z-40 border-b border-earth-900/10 bg-cream-100/95 backdrop-blur-md"
-        onMouseLeave={() => setActiveMegaSlug(null)}
       >
         <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-3 px-4 sm:h-[74px] sm:px-6 lg:px-8">
           {/* Mobile menu button + Brand */}
@@ -83,39 +68,51 @@ export function Header() {
             <BrandLogo />
           </div>
 
-          {/* Desktop Navigation */}
-          <nav aria-label="Main navigation" className="hidden xl:flex xl:items-center xl:gap-0.5">
-            {PRIMARY_NAV.map((item) => (
-              <div
-                key={item.to}
-                className="relative"
-                onMouseEnter={() =>
-                  setActiveMegaSlug(item.categorySlug ?? null)
+          {/* Desktop navigation */}
+          <nav aria-label="Main navigation" className="hidden xl:flex xl:items-center xl:gap-1">
+            <NavLink to="/" end className={({ isActive }) => `rounded-full px-3 py-2 text-sm font-semibold ${isActive ? 'bg-chilli-500/10 text-chilli-600' : 'text-earth-800 hover:text-chilli-600'}`}>
+              Home
+            </NavLink>
+            <div
+              className="relative"
+              onBlur={(event) => {
+                if (!event.currentTarget.contains(event.relatedTarget)) setShopOpen(false);
+              }}
+              onKeyDown={(event) => {
+                if (event.key === 'Escape') {
+                  setShopOpen(false);
+                  shopButtonRef.current?.focus();
                 }
+              }}
+            >
+              <button
+                ref={shopButtonRef}
+                type="button"
+                aria-expanded={shopOpen}
+                aria-controls="shop-navigation"
+                onClick={() => setShopOpen(!shopOpen)}
+                className={`inline-flex cursor-pointer items-center gap-1 rounded-full px-3 py-2 text-sm font-semibold ${shopOpen ? 'bg-chilli-500/10 text-chilli-600' : 'text-earth-800 hover:text-chilli-600'}`}
               >
-                <NavLink
-                  to={item.to}
-                  onFocus={() => setActiveMegaSlug(item.categorySlug ?? null)}
-                  className={({ isActive }) =>
-                    `inline-flex items-center gap-1 rounded-full px-3 py-2 text-[13px] font-semibold transition-colors whitespace-nowrap ${
-                      isActive
-                        ? 'bg-chilli-500/10 text-chilli-600'
-                        : 'text-earth-800 hover:bg-earth-900/5 hover:text-chilli-600'
-                    }`
-                  }
-                >
-                  <span>{item.label}</span>
-                  {item.categorySlug && (
-                    <ChevronDown
-                      className={`h-3 w-3 opacity-60 transition-transform ${
-                        activeMegaSlug === item.categorySlug ? 'rotate-180 text-chilli-500' : ''
-                      }`}
-                      aria-hidden="true"
-                    />
-                  )}
-                </NavLink>
-              </div>
-            ))}
+                Shop <ChevronDown className={`h-4 w-4 transition-transform ${shopOpen ? 'rotate-180' : ''}`} aria-hidden="true" />
+              </button>
+              {shopOpen && (
+                <div id="shop-navigation" className="absolute left-0 top-full z-50 mt-2 w-56 rounded-2xl border border-earth-900/15 bg-cream-100 p-2 shadow-warm-md">
+                  {[PRIMARY_NAV[1], ...PRIMARY_NAV.filter((item) => item.categorySlug)].map((item) => (
+                    <NavLink
+                      key={item.to}
+                      to={item.to}
+                      onClick={() => setShopOpen(false)}
+                      className={({ isActive }) => `block rounded-lg px-3 py-2.5 text-sm font-semibold ${isActive ? 'bg-chilli-500/10 text-chilli-600' : 'text-earth-800 hover:bg-cream-300'}`}
+                    >
+                      {item.to === '/shop' ? 'Shop all products' : item.label}
+                    </NavLink>
+                  ))}
+                </div>
+              )}
+            </div>
+            <NavLink to="/our-story" className={({ isActive }) => `rounded-full px-3 py-2 text-sm font-semibold ${isActive ? 'bg-chilli-500/10 text-chilli-600' : 'text-earth-800 hover:text-chilli-600'}`}>
+              Our Story
+            </NavLink>
           </nav>
 
           {/* Right Action Icons */}
@@ -173,109 +170,7 @@ export function Header() {
           </div>
         </div>
 
-        {/* Rich Category Mega Menu */}
-        <AnimatePresence>
-          {activeCategory && (
-            <motion.div
-              initial={reducedMotion ? { opacity: 1 } : { opacity: 0, y: -6 }}
-              animate={{ opacity: 1, y: 0 }}
-              exit={reducedMotion ? { opacity: 0 } : { opacity: 0, y: -6 }}
-              transition={{ duration: reducedMotion ? 0 : 0.18 }}
-              className="hidden border-t border-earth-900/10 bg-cream-100 shadow-warm-lg xl:block"
-            >
-              <div className="mx-auto grid max-w-7xl grid-cols-12 gap-6 px-8 py-6">
-                {/* Category Hero Card */}
-                <div className="col-span-4 overflow-hidden rounded-2xl border border-earth-900/10 bg-white">
-                  <div className="relative aspect-[16/9] overflow-hidden">
-                    <img
-                      src={activeCategory.image}
-                      alt={activeCategory.imageAlt}
-                      className="h-full w-full object-cover"
-                    />
-                    <div className="absolute inset-0 bg-gradient-to-t from-earth-950/75 to-transparent" />
-                    <div className="absolute bottom-3 left-3.5 right-3.5 text-white">
-                      <p lang="te" className="font-telugu text-xs text-turmeric-300">
-                        {activeCategory.teluguName}
-                      </p>
-                      <p className="font-display text-lg font-bold">{activeCategory.name}</p>
-                    </div>
-                  </div>
-                  <div className="p-4">
-                    <p className="text-xs leading-relaxed text-earth-600">
-                      {activeCategory.description}
-                    </p>
-                    <Link
-                      to={`/category/${activeCategory.slug}`}
-                      onClick={() => setActiveMegaSlug(null)}
-                      className="mt-3 inline-flex items-center gap-1.5 text-xs font-bold text-chilli-600 hover:underline"
-                    >
-                      <span>View all {activeCategory.name}</span>
-                      <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
-                    </Link>
-                  </div>
-                </div>
 
-                {/* Subcategories */}
-                <div className="col-span-3 space-y-2.5">
-                  <p className="text-xs font-bold uppercase tracking-wider text-earth-500">
-                    Subcategories
-                  </p>
-                  <ul className="space-y-2">
-                    {activeCategory.subcategories.map((sub) => (
-                      <li key={sub.id}>
-                        <Link
-                          to={`/category/${activeCategory.slug}?sub=${sub.id}`}
-                          onClick={() => setActiveMegaSlug(null)}
-                          className="block rounded-xl border border-transparent bg-white p-3 transition hover:border-chilli-500/30 hover:shadow-warm-xs"
-                        >
-                          <p className="text-sm font-bold text-earth-900">{sub.name}</p>
-                          <p lang="te" className="font-telugu text-[11px] text-chilli-600">
-                            {sub.teluguName}
-                          </p>
-                          <p className="mt-0.5 text-xs text-earth-500">{sub.description}</p>
-                        </Link>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-
-                {/* Featured Products in Category */}
-                <div className="col-span-5 space-y-2.5">
-                  <p className="text-xs font-bold uppercase tracking-wider text-earth-500">
-                    Signature Varieties
-                  </p>
-                  <div className="grid grid-cols-3 gap-3">
-                    {activeFeaturedProducts.map((product) => (
-                      <Link
-                        key={product.id}
-                        to={`/products/${product.slug}`}
-                        onClick={() => setActiveMegaSlug(null)}
-                        className="group rounded-2xl border border-earth-900/10 bg-white p-2.5 transition hover:border-chilli-500/40 hover:shadow-warm-xs"
-                      >
-                        <div className="aspect-[4/3] overflow-hidden rounded-xl bg-cream-200">
-                          <img
-                            src={product.images[0]?.url}
-                            alt={product.name}
-                            className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
-                          />
-                        </div>
-                        <p className="mt-2 truncate text-xs font-bold text-earth-900 group-hover:text-chilli-600">
-                          {product.name}
-                        </p>
-                        <p lang="te" className="font-telugu truncate text-[10px] text-earth-500">
-                          {product.teluguName}
-                        </p>
-                        <p className="mt-1 text-xs font-bold text-chilli-600">
-                          From {formatPrice(getStartingPrice(product))}
-                        </p>
-                      </Link>
-                    ))}
-                  </div>
-                </div>
-              </div>
-            </motion.div>
-          )}
-        </AnimatePresence>
       </header>
 
       {/* Mobile Animated Navigation Drawer */}

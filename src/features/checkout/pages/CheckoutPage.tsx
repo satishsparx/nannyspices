@@ -211,7 +211,7 @@ export default function CheckoutPage() {
               Delivery Information
             </h1>
             <p className="mt-1 text-xs text-earth-500">
-              Validated locally with React Hook Form & Zod. Available locations include{' '}
+              Enter your delivery address and PIN code. Available locations include{' '}
               {siteConfig.delivery.availableLocations.slice(0, 4).join(', ')} and configurable PIN codes.
             </p>
 
