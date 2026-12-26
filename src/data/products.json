@@ -1598,5 +1598,211 @@
     "servingSuggestions": ["Andhra special dry prawn pepper fry", "Whole dry prawn masala curry"],
     "relatedProductIds": ["dry-prawns", "royya-pickle", "small-dry-prawns"],
     "tags": ["large dry prawns", "jumbo", "coastal", "non-veg"]
+  },
+  {
+    "id": "andhra-podi-combination",
+    "slug": "andhra-podi-combination",
+    "name": "Andhra Podi Combination — 4 Pack",
+    "teluguName": "ఆంధ్ర పొడుల సమాహారం",
+    "categoryId": "traditional-podis",
+    "subcategoryId": "seed-podis",
+    "shortDescription": "Four separate podis in one pack — Munagaku, Karivepaku, Nuvvulu and Avisi Ginjalu.",
+    "detailedDescription": "A four-pack assortment with 100g each of Munagaku (moringa leaf), Karivepaku (curry leaf), Nuvvulu (sesame) and Avisi Ginjalu (flaxseed) podi. Serve each variety separately with rice, idli or dosa. Sample pack configuration pending confirmation.",
+    "images": [
+      {
+        "url": "/media/images/podi-moringa-curryleaf.webp",
+        "alt": "Illustrative moringa and curry leaf podi with fresh leaves",
+        "isIllustrative": true
+      },
+      {
+        "url": "/media/images/podi-sesame-flaxseed.webp",
+        "alt": "Illustrative sesame and flaxseed podi with seeds",
+        "isIllustrative": true
+      }
+    ],
+    "ingredients": [
+      "Munagaku Podi",
+      "Karivepaku Podi",
+      "Nuvvulu Podi",
+      "Avisi Ginjalu Podi"
+    ],
+    "ingredientsNote": "Four separate varieties. Final ingredient lists and batch details require verification.",
+    "allergenInfo": "Includes sesame, flaxseed and lentils in the sample recipes. Check each pack label for verified allergen information.",
+    "storageInstructions": "Keep each pack sealed in a cool, dry place away from direct sunlight.",
+    "shelfLife": "Pending batch verification. Follow the date on each pack.",
+    "shelfLifeVerified": false,
+    "spiceLevel": "medium",
+    "dietaryType": "veg",
+    "variants": [
+      {
+        "id": "apc-4x100",
+        "weight": "4 × 100g",
+        "weightGrams": 400,
+        "price": 480,
+        "stock": 30,
+        "sku": "NS-APC-4X100"
+      }
+    ],
+    "stockStatus": "in-stock",
+    "featured": true,
+    "bestseller": false,
+    "newArrival": true,
+    "isProductionVerified": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "reviewsVerified": false,
+    "servingSuggestions": [
+      "Serve with hot rice and ghee",
+      "Pair with idli or dosa"
+    ],
+    "relatedProductIds": [
+      "karam-podi",
+      "munagaku-karivepaku-podi-blend"
+    ],
+    "tags": [
+      "podi combination",
+      "four pack",
+      "munagaku",
+      "karivepaku",
+      "nuvvulu",
+      "avisi",
+      "flaxseed",
+      "sesame"
+    ]
+  },
+  {
+    "id": "ulli-cauliflower-pickle-combination",
+    "slug": "ulli-cauliflower-pickle-combination",
+    "name": "Ulli Avakaya & Cauliflower Pickle Combination",
+    "teluguName": "ఉల్లి ఆవకాయ & కాలీఫ్లవర్ ఆవకాయ",
+    "categoryId": "veg-pickles",
+    "subcategoryId": "classic-avakaya",
+    "shortDescription": "A two-pack of pearl-onion Ulli Avakaya and crunchy Cauliflower Pickle.",
+    "detailedDescription": "Two separate Andhra pickles in one pack. Enjoy savoury pearl-onion Ulli Avakaya and tangy, mustard-spiced Cauliflower Pickle with rice, dal or rotis. Sample pack configuration pending confirmation.",
+    "images": [
+      {
+        "url": "/media/images/pickle-mirchi-ulli-cauli-dosa.webp",
+        "alt": "Illustrative assortment of Andhra pickles including onion and cauliflower",
+        "isIllustrative": true
+      }
+    ],
+    "ingredients": [
+      "Ulli Avakaya (pearl onions, chilli, mustard, fenugreek, turmeric, oil and salt)",
+      "Cauliflower Pickle (cauliflower, chilli, mustard, lemon, garlic, turmeric, oil and salt)"
+    ],
+    "ingredientsNote": "Sample recipes. Confirm final ingredients on each pack label.",
+    "allergenInfo": "Contains mustard in the sample recipes. Check each pack label for verified allergen information.",
+    "storageInstructions": "Keep each pack sealed and use a clean, dry spoon. Refrigerate after opening.",
+    "shelfLife": "Pending batch verification. Follow the date on each pack.",
+    "shelfLifeVerified": false,
+    "spiceLevel": "spicy",
+    "dietaryType": "veg",
+    "variants": [
+      {
+        "id": "ucpc-250",
+        "weight": "2 × 250g",
+        "weightGrams": 500,
+        "price": 420,
+        "stock": 18,
+        "sku": "NS-UCPC-500"
+      },
+      {
+        "id": "ucpc-500",
+        "weight": "2 × 500g",
+        "weightGrams": 1000,
+        "price": 790,
+        "stock": 9,
+        "sku": "NS-UCPC-1000"
+      }
+    ],
+    "stockStatus": "in-stock",
+    "featured": false,
+    "bestseller": false,
+    "newArrival": true,
+    "isProductionVerified": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "reviewsVerified": false,
+    "servingSuggestions": [
+      "Hot rice and dal",
+      "Curd rice",
+      "Warm rotis"
+    ],
+    "relatedProductIds": [
+      "mango-avakaya"
+    ],
+    "tags": [
+      "ulli",
+      "onion",
+      "cauliflower",
+      "gobi",
+      "avakaya",
+      "pickle combination"
+    ]
+  },
+  {
+    "id": "pesara-vadiyalu",
+    "slug": "pesara-vadiyalu",
+    "name": "Pesara Vadiyalu",
+    "teluguName": "పెసర వడియాలు",
+    "categoryId": "vadiyalu",
+    "subcategoryId": "dal-grain-vadiyalu",
+    "shortDescription": "Traditional sun-dried green gram vadiyalu for a crisp accompaniment to rice and dal.",
+    "detailedDescription": "Pesara Vadiyalu are green gram based sun-dried snacks, served crisp after frying. Sample product details pending confirmation.",
+    "images": [
+      {
+        "url": "/media/images/vadiyalu-varieties.webp",
+        "alt": "Illustrative assortment of traditional sun-dried vadiyalu",
+        "isIllustrative": true
+      }
+    ],
+    "ingredients": [
+      "Green gram",
+      "Cumin",
+      "Green chilli",
+      "Salt"
+    ],
+    "ingredientsNote": "Sample ingredients pending final recipe verification.",
+    "allergenInfo": "Check the final pack label for verified allergen information.",
+    "storageInstructions": "Store sealed in a cool, dry place. Fry before serving.",
+    "shelfLife": "Pending batch verification. Follow the date on the pack.",
+    "shelfLifeVerified": false,
+    "spiceLevel": "mild",
+    "dietaryType": "veg",
+    "variants": [
+      {
+        "id": "pva-250",
+        "weight": "250g",
+        "weightGrams": 250,
+        "price": 145,
+        "stock": 20,
+        "sku": "NS-PVA-250"
+      },
+      {
+        "id": "pva-500",
+        "weight": "500g",
+        "weightGrams": 500,
+        "price": 275,
+        "stock": 10,
+        "sku": "NS-PVA-500"
+      }
+    ],
+    "stockStatus": "in-stock",
+    "featured": true,
+    "bestseller": false,
+    "newArrival": true,
+    "isProductionVerified": false,
+    "rating": 0,
+    "reviewCount": 0,
+    "reviewsVerified": false,
+    "servingSuggestions": [
+      "Serve fried with hot rice and dal"
+    ],
+    "relatedProductIds": [],
+    "tags": [
+      "pesara",
+      "green gram",
+      "vadiyalu"
+    ]
   }
 ]

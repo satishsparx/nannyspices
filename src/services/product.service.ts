@@ -8,7 +8,11 @@ const categoriesData = categoriesRaw as Category[];
 
 // Temporarily excluded from public catalogue discovery.
 const hiddenCategoryIds = new Set(['dry-non-veg']);
-const isCatalogueProduct = (product: Product) => !hiddenCategoryIds.has(product.categoryId);
+const hiddenProductIds = new Set(['munagaku-podi', 'karivepaku-podi', 'nuvvulu-podi', 'avisi-podi', 'dosakaya-pickle', 'mirchi-pickle', 'ulli-avakaya', 'cauliflower-pickle', 'minapa-vadiyalu']);
+const isCatalogueProduct = (product: Product) =>
+  !hiddenCategoryIds.has(product.categoryId) &&
+  !hiddenProductIds.has(product.id) &&
+  (product.categoryId !== 'vadiyalu' || product.id === 'pesara-vadiyalu');
 
 function normalizeSearch(value: string): string {
   return value.trim().toLowerCase();
@@ -129,7 +133,10 @@ export const productService = {
   },
 
   async getProductBySlug(slug: string): Promise<Product | null> {
-    return productsData.find((p) => p.slug === slug) ?? null;
+    return productsData.find((p) =>
+      p.slug === slug && !hiddenProductIds.has(p.id) &&
+      (p.categoryId !== 'vadiyalu' || p.id === 'pesara-vadiyalu'),
+    ) ?? null;
   },
 
   async getProductById(id: string): Promise<Product | null> {
