@@ -11,7 +11,6 @@ export function RecipesSection({ recipes }: { recipes: Recipe[] }) {
     >
       <div id="recipes-heading">
         <SectionHeading
-          eyebrow="Serving Suggestions"
           title="Ways to Savour Andhra Traditions"
           teluguSubtitle="వంటకాల సూచనలు & తెలుగు భోజన జతలు"
           description="Simple, comforting ways to bring Nanny Spices powders, pickles, and vadiyalu to your everyday table."
@@ -25,7 +24,7 @@ export function RecipesSection({ recipes }: { recipes: Recipe[] }) {
           <Link
             key={recipe.id}
             to={`/recipes/${recipe.slug}`}
-            className="group flex flex-col overflow-hidden rounded-3xl border border-earth-900/10 bg-white shadow-warm-xs transition-all duration-300 hover:-translate-y-1 hover:shadow-warm-md"
+            className="group flex flex-col overflow-hidden border-b border-earth-900/20 transition-colors hover:border-chilli-500"
           >
             <div className="relative aspect-[4/3] overflow-hidden bg-cream-300">
               <img
@@ -39,7 +38,7 @@ export function RecipesSection({ recipes }: { recipes: Recipe[] }) {
               </span>
             </div>
 
-            <div className="flex flex-1 flex-col justify-between p-5">
+            <div className="flex flex-1 flex-col justify-between py-4">
               <div>
                 <p lang="te" className="font-telugu text-xs font-medium text-chilli-600">
                   {recipe.teluguTitle}
@@ -47,7 +46,7 @@ export function RecipesSection({ recipes }: { recipes: Recipe[] }) {
                 <h3 className="mt-1 font-display text-lg font-bold leading-snug text-earth-900 group-hover:text-chilli-600">
                   {recipe.title}
                 </h3>
-                <p className="mt-2 line-clamp-2 text-xs leading-relaxed text-earth-600">
+                <p className="mt-2 line-clamp-2 text-sm leading-relaxed text-earth-600">
                   {recipe.subtitle}
                 </p>
               </div>

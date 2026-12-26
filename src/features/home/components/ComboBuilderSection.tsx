@@ -1,9 +1,8 @@
 import { useState } from 'react';
-import { Check, Plus, ShoppingBag, Sparkles, Trash2 } from 'lucide-react';
+import { Check, Plus, ShoppingBag, Trash2 } from 'lucide-react';
 import { DietaryIndicator } from '@/components/ui/Badge';
 import { Button } from '@/components/ui/Button';
 import { SectionHeading } from '@/components/ui/SectionHeading';
-import { siteConfig } from '@/data/site-config';
 import { useAppDispatch } from '@/store';
 import { addMultipleToCart } from '@/store/cartSlice';
 import { pushToast } from '@/store/uiSlice';
@@ -26,20 +25,11 @@ export function ComboBuilderSection({
   const dispatch = useAppDispatch();
   const [activeCategoryFilter, setActiveCategoryFilter] = useState<string>('all');
 
-  // Pre-seed a warm starter selection of 2 iconic pairings so customers see live totals immediately
-  const [selectedItems, setSelectedItems] = useState<ComboSelectionItem[]>(() => {
-    const starterIds = ['karam-podi', 'mango-avakaya'];
-    return starterIds
-      .map((id) => products.find((p) => p.id === id))
-      .filter((p): p is Product => Boolean(p))
-      .map((product) => ({
-        product,
-        variantId: getDefaultVariant(product).id,
-        quantity: 1,
-      }));
-  });
+  const [selectedItems, setSelectedItems] = useState<ComboSelectionItem[]>([]);
 
+  // Keep dry non-vegetarian products out of the homepage combo builder for now.
   const visibleProducts = products
+    .filter((product) => product.categoryId !== 'dry-non-veg')
     .filter((p) => activeCategoryFilter === 'all' || p.categoryId === activeCategoryFilter)
     .slice(0, 8);
 
@@ -100,13 +90,7 @@ export function ComboBuilderSection({
   }, 0);
 
   const totalUnits = selectedItems.reduce((sum, entry) => sum + entry.quantity, 0);
-  const comboRule = siteConfig.comboDiscount;
-  const qualifiesForComboDiscount =
-    comboRule.enabled && selectedItems.length >= comboRule.minItems;
-  const discountAmount = qualifiesForComboDiscount
-    ? Math.round((rawTotal * comboRule.discountPercentage) / 100)
-    : 0;
-  const finalTotal = Math.max(0, rawTotal - discountAmount);
+  const finalTotal = rawTotal;
 
   const handleAddEntireComboToCart = () => {
     if (selectedItems.length === 0) return;
@@ -148,15 +132,25 @@ export function ComboBuilderSection({
     >
       <div id="combo-builder-heading">
         <SectionHeading
-          eyebrow="Curate Your Kitchen Box"
           title="Build Your Own Combo"
           teluguSubtitle="మీకు నచ్చిన రకాలతో స్వంత కాంబో బాక్స్ తయారు చేయండి"
           description="Pick your favorite spices, podis, pickles, vadiyalu, or dry seafood, choose individual pack weights, and add the complete bundle to your basket in one click."
         />
       </div>
 
-      {/* Category Filter Pills */}
-      <div className="mt-7 flex flex-wrap gap-2">
+      <div className="mt-6 sm:hidden">
+        <label htmlFor="combo-category" className="mb-2 block text-sm font-semibold">Category</label>
+        <select id="combo-category" value={activeCategoryFilter} onChange={(event) => setActiveCategoryFilter(event.target.value)}
+          className="h-11 w-full rounded-xl border border-earth-900/20 bg-white px-3 text-sm">
+          <option value="all">Popular Picks</option>
+          {categories.filter((cat) => cat.slug !== 'dry-non-veg').map((cat) => <option key={cat.id} value={cat.id}>{cat.name}</option>)}
+        </select>
+        <a href="#combo-summary" className="mt-3 inline-block text-sm font-semibold text-chilli-600 underline">
+          View your combo ({totalUnits} packs)
+        </a>
+      </div>
+      {/* Category filters */}
+      <div className="mt-7 hidden flex-wrap gap-2 sm:flex">
         <button
           type="button"
           onClick={() => setActiveCategoryFilter('all')}
@@ -168,7 +162,7 @@ export function ComboBuilderSection({
         >
           Popular Picks
         </button>
-        {categories.map((cat) => (
+        {categories.filter((cat) => cat.slug !== 'dry-non-veg').map((cat) => (
           <button
             key={cat.id}
             type="button"
@@ -222,7 +216,7 @@ export function ComboBuilderSection({
                   type="button"
                   onClick={() => addComboItem(product)}
                   aria-label={isAdded ? `Add one more ${product.name}` : `Add ${product.name} to combo`}
-                  className={`flex h-9 w-9 shrink-0 cursor-pointer items-center justify-center rounded-full border transition ${
+                  className={`flex h-11 w-11 shrink-0 cursor-pointer items-center justify-center rounded-full border transition ${
                     isAdded
                       ? 'border-curry-500 bg-curry-500 text-white hover:bg-curry-600'
                       : 'border-earth-900/15 bg-cream-100 text-earth-900 hover:border-chilli-500 hover:bg-chilli-500 hover:text-white'
@@ -240,19 +234,14 @@ export function ComboBuilderSection({
         </div>
 
         {/* Right: Dynamic Combo Summary Card */}
-        <div className="lg:col-span-5">
-          <div className="sticky top-24 rounded-3xl border border-earth-900/12 bg-white p-5 shadow-warm-md sm:p-6">
+        <div id="combo-summary" className="scroll-mt-24 lg:col-span-5">
+          <div className="rounded-2xl lg:sticky lg:top-24 border border-earth-900/12 bg-white p-5 shadow-warm-md sm:p-6">
             <div className="flex items-start justify-between gap-3 border-b border-earth-900/10 pb-4">
               <div>
                 <h3 className="font-display text-xl font-bold text-earth-900">
                   Your Custom Combo ({selectedItems.length} items)
                 </h3>
-                {comboRule.enabled && (
-                  <p className="mt-1 flex items-center gap-1.5 text-xs font-medium text-curry-600">
-                    <Sparkles className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-                    <span>{comboRule.label}</span>
-                  </p>
-                )}
+
               </div>
               {selectedItems.length > 0 && (
                 <button
@@ -267,7 +256,7 @@ export function ComboBuilderSection({
 
             {selectedItems.length === 0 ? (
               <div className="py-10 text-center text-sm text-earth-600">
-                Select products on the left to start building your custom pantry box.
+                Select products to start building your pantry box.
               </div>
             ) : (
               <ul className="mt-4 max-h-80 space-y-3 overflow-y-auto pr-1">
@@ -296,7 +285,7 @@ export function ComboBuilderSection({
                           type="button"
                           onClick={() => removeComboItem(entry.product.id)}
                           aria-label={`Remove ${entry.product.name} from combo`}
-                          className="cursor-pointer rounded-full p-1 text-earth-400 hover:bg-chilli-50 hover:text-chilli-600"
+                          className="cursor-pointer flex h-10 w-10 items-center justify-center rounded-full text-earth-600 hover:bg-chilli-50 hover:text-chilli-600"
                         >
                           <Trash2 className="h-3.5 w-3.5" aria-hidden="true" />
                         </button>
@@ -310,7 +299,7 @@ export function ComboBuilderSection({
                               type="button"
                               disabled={v.stock <= 0}
                               onClick={() => updateItemVariant(entry.product.id, v.id)}
-                              className={`cursor-pointer rounded-full border px-2.5 py-0.5 text-[11px] font-semibold transition ${
+                              className={`cursor-pointer rounded-full border min-h-9 px-3 py-1.5 text-sm font-semibold transition ${
                                 v.id === activeVariant.id
                                   ? 'border-chilli-500 bg-chilli-500 text-white'
                                   : 'border-earth-900/15 bg-white text-earth-700 hover:border-chilli-500'
@@ -334,7 +323,7 @@ export function ComboBuilderSection({
                               )
                             }
                             aria-label={`Decrease ${entry.product.name} combo quantity`}
-                            className="cursor-pointer px-1 text-earth-700 hover:text-chilli-500"
+                            className="flex h-9 w-9 cursor-pointer items-center justify-center text-earth-700 hover:text-chilli-500"
                           >
                             −
                           </button>
@@ -354,7 +343,7 @@ export function ComboBuilderSection({
                               )
                             }
                             aria-label={`Increase ${entry.product.name} combo quantity`}
-                            className="cursor-pointer px-1 text-earth-700 hover:text-chilli-500"
+                            className="flex h-9 w-9 cursor-pointer items-center justify-center text-earth-700 hover:text-chilli-500"
                           >
                             +
                           </button>
@@ -371,19 +360,11 @@ export function ComboBuilderSection({
                 <span>Items Total ({totalUnits} packs)</span>
                 <span className="font-semibold text-earth-900">{formatPrice(rawTotal)}</span>
               </div>
-              {comboRule.enabled && discountAmount > 0 && (
-                <div className="flex justify-between text-curry-600">
-                  <span>Configured Combo Savings ({comboRule.discountPercentage}%)</span>
-                  <span>−{formatPrice(discountAmount)}</span>
-                </div>
-              )}
               <div className="flex justify-between text-base font-bold text-earth-900">
                 <span>Estimated Combo Value</span>
                 <span className="text-xl text-chilli-600">{formatPrice(finalTotal)}</span>
               </div>
-              <p className="text-[11px] text-earth-500">
-                Note: Cart discounts apply configurable coupon rules; combo preview illustrates configurable bundle savings.
-              </p>
+
             </div>
 
             <div className="mt-5">

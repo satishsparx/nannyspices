@@ -31,7 +31,6 @@ const PRIMARY_NAV: NavCategoryLink[] = [
   { label: 'Podis', to: '/category/traditional-podis', categorySlug: 'traditional-podis' },
   { label: 'Pickles', to: '/category/veg-pickles', categorySlug: 'veg-pickles' },
   { label: 'Non-Veg Pickles', to: '/category/non-veg-pickles', categorySlug: 'non-veg-pickles' },
-  { label: 'Dry Non-Veg', to: '/category/dry-non-veg', categorySlug: 'dry-non-veg' },
   { label: 'Vadiyalu', to: '/category/vadiyalu', categorySlug: 'vadiyalu' },
   { label: 'Our Story', to: '/our-story' },
 ];
@@ -61,7 +60,7 @@ export function Header() {
               type="button"
               onClick={() => dispatch(setMobileMenuOpen(true))}
               aria-label="Open navigation menu"
-              className="flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border border-earth-900/15 bg-white text-earth-900 transition hover:border-chilli-500 hover:text-chilli-500 xl:hidden"
+              className="flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border border-earth-900/15 bg-white text-earth-900 transition hover:border-chilli-500 hover:text-chilli-500 lg:hidden"
             >
               <Menu className="h-5 w-5" aria-hidden="true" />
             </button>
@@ -69,7 +68,7 @@ export function Header() {
           </div>
 
           {/* Desktop navigation */}
-          <nav aria-label="Main navigation" className="hidden xl:flex xl:items-center xl:gap-1">
+          <nav aria-label="Main navigation" className="hidden lg:flex lg:items-center lg:gap-1">
             <NavLink to="/" end className={({ isActive }) => `rounded-full px-3 py-2 text-sm font-semibold ${isActive ? 'bg-chilli-500/10 text-chilli-600' : 'text-earth-800 hover:text-chilli-600'}`}>
               Home
             </NavLink>

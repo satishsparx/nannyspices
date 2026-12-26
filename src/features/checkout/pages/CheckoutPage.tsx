@@ -8,7 +8,6 @@ import {
   Check,
   Copy,
   ExternalLink,
-  Lock,
   MessageCircle,
   ShoppingBag,
   Truck,
@@ -461,7 +460,8 @@ export default function CheckoutPage() {
                 </div>
               </label>
 
-              {/* Online Payment — Clearly Marked Unavailable */}
+              {/* Online payment is hidden until the gateway is integrated. */}
+              {/*
               <div
                 aria-disabled="true"
                 className="flex cursor-not-allowed items-start gap-3 rounded-2xl border border-dashed border-earth-900/20 bg-cream-100 p-4 opacity-70"
@@ -481,6 +481,7 @@ export default function CheckoutPage() {
                   </p>
                 </div>
               </div>
+              */}
             </div>
 
             {/* WhatsApp Review & Consent Box */}

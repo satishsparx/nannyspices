@@ -1,16 +1,16 @@
 @import "tailwindcss";
 
 @theme {
-  --color-chilli-50: #fcf2f1;
-  --color-chilli-100: #f8e1de;
-  --color-chilli-200: #f0c2bc;
-  --color-chilli-300: #e2968d;
-  --color-chilli-400: #cd6356;
-  --color-chilli-500: #8B251C;
-  --color-chilli-600: #781f17;
-  --color-chilli-700: #631912;
-  --color-chilli-800: #4f140e;
-  --color-chilli-900: #3a0f0a;
+  --color-chilli-50: #fcf1ee;
+  --color-chilli-100: #f8e0da;
+  --color-chilli-200: #efc2b7;
+  --color-chilli-300: #df9382;
+  --color-chilli-400: #c45d49;
+  --color-chilli-500: #A33225;
+  --color-chilli-600: #88291e;
+  --color-chilli-700: #702218;
+  --color-chilli-800: #591b14;
+  --color-chilli-900: #40140f;
 
   --color-turmeric-50: #fef9ec;
   --color-turmeric-100: #fcf0cb;
@@ -35,33 +35,33 @@
   --color-curry-900: #142218;
 
   --color-cream-50: #FFFFFF;
-  --color-cream-100: #FFFBF5;
-  --color-cream-200: #FFF5E5;
-  --color-cream-300: #F8E8CE;
-  --color-cream-400: #EED5AE;
-  --color-cream-500: #DEC090;
+  --color-cream-100: #FDFCF8;
+  --color-cream-200: #FAF9F5;
+  --color-cream-300: #EFF1EB;
+  --color-cream-400: #E5E9E1;
+  --color-cream-500: #D7DDD5;
 
-  --color-earth-50: #f7f3f0;
-  --color-earth-100: #ebe1db;
-  --color-earth-200: #d7c4b9;
-  --color-earth-300: #bda090;
-  --color-earth-400: #9e7966;
-  --color-earth-500: #7f5947;
-  --color-earth-600: #654436;
-  --color-earth-700: #513529;
-  --color-earth-800: #432b21;
-  --color-earth-900: #39251C;
-  --color-earth-950: #21140E;
+  --color-earth-50: #f3f5f1;
+  --color-earth-100: #e7ebe5;
+  --color-earth-200: #d5dcd4;
+  --color-earth-300: #b8c3b9;
+  --color-earth-400: #87968b;
+  --color-earth-500: #4B554E;
+  --color-earth-600: #424b44;
+  --color-earth-700: #39453d;
+  --color-earth-800: #303a33;
+  --color-earth-900: #252B26;
+  --color-earth-950: #293C32;
 
   --font-display: "Playfair Display", Georgia, Cambria, "Times New Roman", serif;
   --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
   --font-telugu: "Noto Sans Telugu", "Plus Jakarta Sans", sans-serif;
 
-  --shadow-warm-xs: 0 2px 8px -2px rgba(57, 37, 28, 0.08);
-  --shadow-warm-sm: 0 6px 18px -4px rgba(57, 37, 28, 0.10);
-  --shadow-warm-md: 0 12px 30px -8px rgba(57, 37, 28, 0.14);
-  --shadow-warm-lg: 0 24px 48px -12px rgba(57, 37, 28, 0.18);
-  --shadow-chilli-glow: 0 10px 28px -6px rgba(139, 37, 28, 0.28);
+  --shadow-warm-xs: 0 2px 8px -2px rgba(37, 43, 38, 0.08);
+  --shadow-warm-sm: 0 6px 18px -4px rgba(37, 43, 38, 0.10);
+  --shadow-warm-md: 0 12px 30px -8px rgba(37, 43, 38, 0.14);
+  --shadow-warm-lg: 0 24px 48px -12px rgba(37, 43, 38, 0.18);
+  --shadow-chilli-glow: 0 10px 28px -6px rgba(163, 50, 37, 0.28);
 
   --radius-editorial: 1.25rem;
   --radius-pill: 9999px;
@@ -100,20 +100,20 @@
 
 /* Subtle traditional Telugu kolam / textile lattice pattern */
 .pattern-kolam {
-  background-image: radial-gradient(circle at 1px 1px, rgba(139, 37, 28, 0.08) 1px, transparent 0),
-    radial-gradient(circle at 13px 13px, rgba(229, 163, 41, 0.11) 1.2px, transparent 0);
+  background-image: radial-gradient(circle at 1px 1px, rgba(163, 50, 37, 0.08) 1px, transparent 0),
+    radial-gradient(circle at 13px 13px, rgba(49, 84, 59, 0.035) 1.2px, transparent 0);
   background-size: 26px 26px;
 }
 
 .pattern-kolam-dark {
-  background-image: radial-gradient(circle at 1px 1px, rgba(229, 163, 41, 0.11) 1px, transparent 0),
+  background-image: radial-gradient(circle at 1px 1px, rgba(49, 84, 59, 0.035) 1px, transparent 0),
     radial-gradient(circle at 15px 15px, rgba(255, 245, 229, 0.06) 1.2px, transparent 0);
   background-size: 30px 30px;
 }
 
 /* Heritage scalloped divider accent */
 .heritage-border-top {
-  border-top: 1px solid rgba(57, 37, 28, 0.12);
+  border-top: 1px solid rgba(37, 43, 38, 0.12);
 }
 
 /* Custom scrollbar for editorial polish */
@@ -123,17 +123,17 @@
 }
 
 ::-webkit-scrollbar-track {
-  background: #f8e8ce;
+  background: #eff1eb;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #8b251c;
+  background: #a33225;
   border-radius: 9999px;
-  border: 2px solid #f8e8ce;
+  border: 2px solid #eff1eb;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #631912;
+  background: #702218;
 }
 
 /* Respect prefers-reduced-motion everywhere */
@@ -160,4 +160,23 @@
 .no-scrollbar {
   -ms-overflow-style: none;
   scrollbar-width: none;
+}
+
+/* Keep focus visible on dark surfaces as well as on cream. */
+@layer base {
+  :focus-visible {
+    outline: 2px solid #a33225;
+    outline-offset: 3px;
+    box-shadow: 0 0 0 3px #faf9f5;
+  }
+  ::selection {
+    background: #a33225;
+    color: #ffffff;
+  }
+  input, textarea, select {
+    caret-color: #a33225;
+  }
+  a {
+    text-underline-offset: 0.18em;
+  }
 }

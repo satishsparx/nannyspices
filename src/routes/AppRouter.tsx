@@ -1,5 +1,5 @@
 import { lazy, Suspense } from 'react';
-import { createBrowserRouter, RouterProvider } from 'react-router-dom';
+import { createBrowserRouter, Navigate, RouterProvider } from 'react-router-dom';
 import { Skeleton } from '@/components/ui/Skeleton';
 import { MainLayout } from '@/layouts/MainLayout';
 
@@ -45,6 +45,7 @@ const router = createBrowserRouter([
     children: [
       { index: true, element: withSuspense(<HomePage />) },
       { path: 'shop', element: withSuspense(<CatalogPage mode="shop" />) },
+      { path: 'category/dry-non-veg', element: <Navigate to="/shop" replace /> },
       { path: 'category/:slug', element: withSuspense(<CatalogPage mode="category" />) },
       { path: 'search', element: withSuspense(<CatalogPage mode="search" />) },
       { path: 'products/:slug', element: withSuspense(<ProductDetailPage />) },

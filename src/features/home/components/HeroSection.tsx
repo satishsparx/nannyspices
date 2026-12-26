@@ -1,8 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
-import { Link } from 'react-router-dom';
 import { motion, useScroll, useTransform } from 'motion/react';
 import { ArrowRight, Pause, Play, Sparkles } from 'lucide-react';
-import { Button } from '@/components/ui/Button';
+import { ButtonLink } from '@/components/ui/ButtonLink';
 import { siteConfig } from '@/data/site-config';
 import { useReducedMotionPreference } from '@/hooks/useReducedMotionPreference';
 
@@ -59,7 +58,7 @@ export function HeroSection() {
     <section
       ref={containerRef}
       aria-label="Hero showcase"
-      className="relative isolate flex min-h-[72dvh] items-center overflow-hidden bg-earth-950 text-cream-100"
+      className="relative isolate flex min-h-[58dvh] sm:min-h-[72dvh] items-center overflow-hidden bg-neutral-950 text-cream-100"
     >
       {/* Background Video or Fallback Hero Image with Subtle Parallax */}
       <motion.div
@@ -92,20 +91,20 @@ export function HeroSection() {
 
       {/* Atmospheric Vignette Gradient */}
       <div
-        className="absolute inset-0 -z-10 bg-gradient-to-r from-earth-950/90 via-earth-950/70 to-earth-950/35"
+        className="absolute inset-0 -z-10 bg-gradient-to-r from-black/75 via-black/40 to-black/10"
         aria-hidden="true"
       />
       <div
-        className="absolute inset-0 -z-10 bg-gradient-to-t from-earth-950/85 via-transparent to-earth-950/30"
+        className="absolute inset-0 -z-10 bg-gradient-to-t from-black/55 via-transparent to-black/15"
         aria-hidden="true"
       />
 
       {/* Hero Foreground Content */}
-      <div className="mx-auto w-full max-w-7xl px-4 py-16 sm:px-6 sm:py-24 lg:px-8">
+      <div className="mx-auto w-full max-w-7xl px-4 py-12 sm:px-6 sm:py-24 lg:px-8">
         <div className="max-w-2xl">
           <motion.div {...stagger(0.05)} className="inline-flex items-center gap-2 rounded-full border border-turmeric-400/40 bg-earth-950/60 px-4 py-1.5 backdrop-blur-xs">
             <Sparkles className="h-3.5 w-3.5 text-turmeric-400" aria-hidden="true" />
-            <span className="text-[11px] font-bold uppercase tracking-[0.22em] text-turmeric-300">
+            <span className="text-sm font-bold uppercase tracking-[0.12em] text-turmeric-300">
               {siteConfig.heroLabel}
             </span>
           </motion.div>
@@ -133,24 +132,20 @@ export function HeroSection() {
           </motion.p>
 
           <motion.div {...stagger(0.4)} className="mt-8 flex flex-wrap items-center gap-3">
-            <Link to="/shop">
-              <Button
+            <ButtonLink to="/shop"
                 variant="primary"
                 size="lg"
                 rightIcon={<ArrowRight className="h-4 w-4" aria-hidden="true" />}
               >
                 Shop Our Collection
-              </Button>
-            </Link>
-            <Link to="/our-story">
-              <Button
+              </ButtonLink>
+            <ButtonLink to="/our-story"
                 variant="outline"
                 size="lg"
-                className="!border-cream-200/35 !text-cream-100 hover:!border-turmeric-400 hover:!bg-turmeric-400 hover:!text-earth-950"
+                className="!border-cream-200/35 !text-cream-100 !shadow-none hover:!border-turmeric-400 hover:!bg-turmeric-400 hover:!text-earth-950"
               >
                 Explore Our Story
-              </Button>
-            </Link>
+              </ButtonLink>
           </motion.div>
 
 

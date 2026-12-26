@@ -1,6 +1,5 @@
-import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
-import { Button } from '@/components/ui/Button';
+import { ButtonLink } from '@/components/ui/ButtonLink';
 import { siteConfig } from '@/data/site-config';
 
 export function BrandStorySection() {
@@ -20,7 +19,7 @@ export function BrandStorySection() {
               className="aspect-[16/10] w-full rounded-2xl object-cover"
             />
           </div>
-          <div className="mt-4 overflow-hidden rounded-3xl border border-earth-900/12 bg-white p-2 shadow-warm-md sm:absolute sm:-bottom-8 sm:right-6 sm:mt-0 sm:w-64">
+          <div className="mt-4 overflow-hidden rounded-3xl border border-earth-900/12 bg-white p-2 shadow-warm-md lg:absolute lg:-bottom-8 lg:right-6 lg:mt-0 lg:w-64">
             <img
               src="/media/images/packaging-collection.webp"
               alt="Nanny Spices airtight pickle jar and spice pouch packaging preview"
@@ -66,17 +65,10 @@ export function BrandStorySection() {
           </div>
 
           <div className="mt-7 flex flex-wrap gap-3">
-            <Link to="/our-story">
-              <Button
-                variant="primary"
-                rightIcon={<ArrowRight className="h-4 w-4" aria-hidden="true" />}
-              >
-                Read Our Story
-              </Button>
-            </Link>
-            <Link to="/contact">
-              <Button variant="outline">Get in Touch</Button>
-            </Link>
+            <ButtonLink to="/our-story" rightIcon={<ArrowRight className="h-4 w-4" aria-hidden="true" />}>
+              Read Our Story
+            </ButtonLink>
+            <ButtonLink to="/contact" variant="outline">Get in Touch</ButtonLink>
           </div>
         </div>
       </div>

@@ -41,7 +41,7 @@ export function SectionHeading({
               aria-hidden="true"
             />
             <span
-              className={`text-xs font-bold uppercase tracking-[0.2em] ${
+              className={`text-sm font-semibold uppercase tracking-[0.1em] ${
                 darkSurface ? 'text-turmeric-300' : 'text-chilli-500'
               }`}
             >

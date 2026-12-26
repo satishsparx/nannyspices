@@ -1,7 +1,6 @@
 import { Outlet, ScrollRestoration } from 'react-router-dom';
 import { BackToTopButton } from '@/components/common/BackToTopButton';
 import { SearchModal } from '@/components/common/SearchModal';
-import { AnnouncementBar } from '@/components/layout/AnnouncementBar';
 import { Footer } from '@/components/layout/Footer';
 import { Header } from '@/components/layout/Header';
 import { MobileBottomBar } from '@/components/layout/MobileBottomBar';
@@ -18,7 +17,6 @@ export function MainLayout() {
         Skip to main content
       </a>
 
-      <AnnouncementBar />
       <Header />
 
       <main id="main-content" className="flex-1">

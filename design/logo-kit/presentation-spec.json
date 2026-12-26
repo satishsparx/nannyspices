@@ -1,0 +1,39 @@
+{
+  "brand": "Nanny Spices",
+  "tagline": "Traditional Taste. Timeless Love.",
+  "brief": "Andhra pantry spices, podis and pickles. Kitchen Mark uses a mortar and pestle with an N cut into the bowl.",
+  "adjectives": [
+    "culinary",
+    "traditional",
+    "fresh",
+    "clear"
+  ],
+  "industry": "food",
+  "mockups": [
+    "bag",
+    "card",
+    "website",
+    "label",
+    "box",
+    "social"
+  ],
+  "brand_color": "#A33225",
+  "tile_color": "#293C32",
+  "greyscale": false,
+  "final": true,
+  "concepts": [
+    {
+      "name": "Kitchen Mark",
+      "symbol": "masters/kitchen-symbol.svg",
+      "lockup": "masters/kitchen-horizontal.svg",
+      "stacked": "masters/kitchen-stacked.svg",
+      "idea": "A mortar and pestle with an N cut into the bowl.",
+      "rationale": [
+        "Recognisable kitchen silhouette",
+        "The N ties the symbol to Nanny Spices",
+        "Chilli red and curry green reflect the storefront"
+      ]
+    }
+  ],
+  "recommendation": "Use the horizontal lockup on the storefront and the stacked version on packaging."
+}

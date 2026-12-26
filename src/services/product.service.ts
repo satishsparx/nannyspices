@@ -6,21 +6,25 @@ import { getStartingPrice } from '@/utils/formatters';
 const productsData = productsRaw as Product[];
 const categoriesData = categoriesRaw as Category[];
 
+// Temporarily excluded from public catalogue discovery.
+const hiddenCategoryIds = new Set(['dry-non-veg']);
+const isCatalogueProduct = (product: Product) => !hiddenCategoryIds.has(product.categoryId);
+
 function normalizeSearch(value: string): string {
   return value.trim().toLowerCase();
 }
 
 export const productService = {
   async getCategories(): Promise<Category[]> {
-    return [...categoriesData].sort((a, b) => a.featuredOrder - b.featuredOrder);
+    return categoriesData.filter((category) => !hiddenCategoryIds.has(category.id)).sort((a, b) => a.featuredOrder - b.featuredOrder);
   },
 
   async getCategoryBySlug(slug: string): Promise<Category | null> {
-    return categoriesData.find((c) => c.slug === slug || c.id === slug) ?? null;
+    return categoriesData.find((c) => !hiddenCategoryIds.has(c.id) && (c.slug === slug || c.id === slug)) ?? null;
   },
 
   async getAllProducts(params: ProductQueryParams = {}): Promise<Product[]> {
-    let filtered = [...productsData];
+    let filtered = productsData.filter(isCatalogueProduct);
 
     if (params.categoryId && params.categoryId !== 'all') {
       filtered = filtered.filter((p) => p.categoryId === params.categoryId);
@@ -134,7 +138,7 @@ export const productService = {
 
   async getProductsByIds(ids: string[]): Promise<Product[]> {
     const lookup = new Map(productsData.map((p) => [p.id, p]));
-    return ids.map((id) => lookup.get(id)).filter((item): item is Product => Boolean(item));
+    return ids.map((id) => lookup.get(id)).filter((item): item is Product => Boolean(item && isCatalogueProduct(item)));
   },
 
   async getProductsByCategory(categorySlug: string): Promise<Product[]> {
@@ -156,6 +160,7 @@ export const productService = {
 
     const sameCategory = productsData.filter(
       (p) =>
+        isCatalogueProduct(p) &&
         p.categoryId === product.categoryId &&
         p.id !== product.id &&
         !explicit.some((e) => e.id === p.id),
@@ -174,7 +179,7 @@ export const productService = {
   },
 
   getPriceBounds(): { min: number; max: number } {
-    const prices = productsData.flatMap((p) => p.variants.map((v) => v.price));
+    const prices = productsData.filter(isCatalogueProduct).flatMap((p) => p.variants.map((v) => v.price));
     return {
       min: Math.min(...prices),
       max: Math.max(...prices),
@@ -183,7 +188,7 @@ export const productService = {
 
   getAllAvailableWeights(): string[] {
     const order = ['100g', '250g', '500g', '1kg'];
-    const found = new Set(productsData.flatMap((p) => p.variants.map((v) => v.weight)));
+    const found = new Set(productsData.filter(isCatalogueProduct).flatMap((p) => p.variants.map((v) => v.weight)));
     return order.filter((w) => found.has(w));
   },
 };

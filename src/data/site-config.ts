@@ -80,16 +80,15 @@ export const siteConfig: SiteConfig = {
     'Discover the authentic taste of Andhra.',
     'Traditional recipes, unforgettable flavours.',
     'Explore our signature pickle collection.',
-    'Demo Storefront Preview — Sample pricing & catalogue configurable in static data.',
   ],
   contact: {
-    email: import.meta.env.VITE_CONTACT_EMAIL || 'Configure business email in site-config.ts',
-    phone: import.meta.env.VITE_CONTACT_PHONE || 'Business phone number pending configuration',
+    email: import.meta.env.VITE_CONTACT_EMAIL || '',
+    phone: import.meta.env.VITE_CONTACT_PHONE || '',
     whatsappNumber: rawWhatsapp,
     whatsappConfigured: rawWhatsapp.length >= 10,
-    addressLine: 'Kitchen & Dispatch Center (Address configurable before launch)',
+    addressLine: import.meta.env.VITE_BUSINESS_ADDRESS || '',
     cityRegion: import.meta.env.VITE_BUSINESS_LOCATION || 'Andhra Pradesh, India',
-    workingHours: 'Monday – Saturday · 9:30 AM – 6:30 PM IST (Configurable)',
+    workingHours: import.meta.env.VITE_BUSINESS_HOURS || '',
     fssaiNumber: import.meta.env.VITE_FSSAI_NUMBER || null,
   },
   delivery: {
@@ -154,6 +153,5 @@ export const siteConfig: SiteConfig = {
   brandStoryParagraphs: [
     'Rooted in the culinary traditions of Andhra and Telugu kitchens, Nanny Spices celebrates the everyday aromas that turn simple home-cooked rice, steaming idlis, and family meals into lasting memories.',
     'From sun-cured red chillies and fragrant curry leaves to slow-seasoned pickles, crisp sun-dried vadiyalu, and coastal dried seafood staples, every recipe in our catalogue is thoughtfully organized for kitchens near and far.',
-    'Note: This brand narrative and the accompanying culinary visuals are configurable editorial placeholders. Verified production methods, sourcing locations, batch records, and registration details can be updated directly from our centralized static configuration.',
   ],
 };

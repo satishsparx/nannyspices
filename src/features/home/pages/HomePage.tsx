@@ -34,25 +34,36 @@ export default function HomePage() {
   const [testimonials, setTestimonials] = useState<Testimonial[]>([]);
   const [quickViewProduct, setQuickViewProduct] = useState<Product | null>(null);
 
+  const [loadFailed, setLoadFailed] = useState(false);
+  const [loadAttempt, setLoadAttempt] = useState(0);
+
   useEffect(() => {
-    Promise.all([
-      productService.getCategories(),
-      productService.getAllProducts(),
-      productService.getBestsellers(10),
-      contentService.getRecipes(),
-      contentService.getTestimonials(),
-    ]).then(([cats, prods, best, recs, revs]) => {
-      setCategories(cats);
-      setProducts(prods);
-      setBestsellers(best);
-      setRecipes(recs);
-      setTestimonials(revs);
-    });
-  }, []);
+    let active = true;
+    const load = async () => {
+      const results = await Promise.allSettled([
+        productService.getCategories().then((value) => { if (active) setCategories(value); }),
+        productService.getAllProducts().then((value) => { if (active) setProducts(value); }),
+        productService.getBestsellers(100).then((value) => { if (active) setBestsellers(value.filter((product) => product.categoryId !== 'dry-non-veg').slice(0, 10)); }),
+        contentService.getRecipes().then((value) => { if (active) setRecipes(value); }),
+        contentService.getTestimonials().then((value) => { if (active) setTestimonials(value); }),
+      ]);
+      if (active) setLoadFailed(results.some((result) => result.status === 'rejected'));
+    };
+    void load();
+    return () => { active = false; };
+  }, [loadAttempt]);
 
   return (
     <div>
       <HeroSection />
+      {loadFailed && (
+        <div role="alert" className="mx-auto max-w-7xl px-4 py-4 text-sm text-earth-800">
+          Some collections could not be loaded.{' '}
+          <button type="button" className="font-semibold text-chilli-600 underline" onClick={() => { setLoadFailed(false); setLoadAttempt((n) => n + 1); }}>
+            Try again
+          </button>
+        </div>
+      )}
       <CategoryShowcaseSection categories={categories} products={products} />
       <BestsellersSection
         products={bestsellers}

@@ -1,7 +1,3 @@
-import { Pagination } from 'swiper/modules';
-import { Swiper, SwiperSlide } from 'swiper/react';
-import 'swiper/css';
-import 'swiper/css/pagination';
 import { CategoryCard } from '@/components/common/CategoryCard';
 import { SectionHeading } from '@/components/ui/SectionHeading';
 import type { Category, Product } from '@/types/domain';
@@ -33,29 +29,9 @@ export function CategoryShowcaseSection({
         />
       </div>
 
-      {/* Mobile Swipeable Carousel */}
-      <div className="mt-8 md:hidden">
-        <Swiper
-          modules={[Pagination]}
-          spaceBetween={16}
-          slidesPerView={1.18}
-          pagination={{ clickable: true }}
-          className="pb-10!"
-        >
-          {categories.map((category) => (
-            <SwiperSlide key={category.id}>
-              <CategoryCard
-                category={category}
-                productCount={countMap.get(category.id)}
-              />
-            </SwiperSlide>
-          ))}
-        </Swiper>
-      </div>
-
-      {/* Desktop Balanced Editorial Grid */}
-      <div className="mt-10 hidden gap-6 md:grid md:grid-cols-2 lg:grid-cols-3">
-        {categories.map((category) => (
+      <div className="mt-8 grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-3 lg:gap-6">
+        {/* Dry Non-Vegetarian Products is temporarily hidden from the homepage. */}
+        {categories.filter((category) => category.slug !== 'dry-non-veg').map((category) => (
           <CategoryCard
             key={category.id}
             category={category}

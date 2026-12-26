@@ -12,10 +12,7 @@ export function TestimonialsSection({
 }: {
   testimonials: Testimonial[];
 }) {
-  const shouldRender =
-    siteConfig.features.hasVerifiedTestimonials ||
-    (import.meta.env.DEV && siteConfig.features.showDemoTestimonialsInDev);
-
+  const shouldRender = siteConfig.features.hasVerifiedTestimonials;
   if (!shouldRender || testimonials.length === 0) {
     return null;
   }
