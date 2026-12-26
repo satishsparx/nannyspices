@@ -10,18 +10,13 @@
     "detailedDescription": "An illustrative staple in our Spices & Masala collection, this bright crimson chilli powder highlights the bold color and warm lingering heat prized across Telugu home kitchens. Sample description provided until final batch specification is confirmed.",
     "images": [
       {
-        "url": "/media/images/spices-chilli-turmeric.webp",
-        "alt": "Vibrant red chilli powder in a hammered brass bowl beside turmeric and whole dried chillies",
-        "isIllustrative": true
-      },
-      {
-        "url": "/media/images/packaging-collection.webp",
-        "alt": "Nanny Spices kraft pouch packaging concept with whole red chillies",
+        "url": "/media/images/catalogue/red-chilli-powder.jpg",
+        "alt": "Illustrative food photograph of Red Chilli Powder",
         "isIllustrative": true
       }
     ],
     "videoUrl": "/media/videos/spice-grinding-loop.webm",
-    "videoPoster": "/media/images/spices-chilli-turmeric.webp",
+    "videoPoster": "/media/images/catalogue/red-chilli-powder.jpg",
     "ingredients": ["Sun-dried Red Chillies (Illustrative sample listing)"],
     "ingredientsNote": "Sample ingredient listing for demo storefront preview; final verified batch ingredients will be confirmed prior to commercial launch.",
     "allergenInfo": "Packed in a facility handling sesame, mustard, and tree nuts (sample advisory).",
@@ -59,13 +54,8 @@
     "detailedDescription": "Rich golden-amber turmeric powder formulated for daily tadkas, pappu, pulusu, and festive cooking. Sample storefront listing designed to showcase packaging and variant pricing.",
     "images": [
       {
-        "url": "/media/images/spices-chilli-turmeric.webp",
-        "alt": "Golden turmeric powder in a brass bowl beside red chilli and whole spices",
-        "isIllustrative": true
-      },
-      {
-        "url": "/media/images/telugu-kitchen-story.webp",
-        "alt": "Whole golden turmeric rhizomes in woven bamboo tray on rustic kitchen table",
+        "url": "/media/images/catalogue/turmeric-powder.jpg",
+        "alt": "Illustrative food photograph of Turmeric Powder",
         "isIllustrative": true
       }
     ],
@@ -106,13 +96,8 @@
     "detailedDescription": "Fragrant dhaniya powder evoking roasted whole coriander seeds with light floral sweetness to balance bold red chillies in curries and chutneys. Sample listing.",
     "images": [
       {
-        "url": "/media/images/spices-amla-coriander.webp",
-        "alt": "Aromatic coriander powder and whole coriander seeds in terracotta bowls",
-        "isIllustrative": true
-      },
-      {
-        "url": "/media/images/spices-chilli-turmeric.webp",
-        "alt": "Coriander powder paired with red chilli and turmeric",
+        "url": "/media/images/catalogue/coriander-powder.jpg",
+        "alt": "Illustrative food photograph of Coriander Powder",
         "isIllustrative": true
       }
     ],
@@ -152,13 +137,8 @@
     "detailedDescription": "An expressive aromatic finishing blend designed for Sunday biryanis, rich vegetable kormas, and hearty meat curries. Sample listing showcasing Nanny Spices variant structure.",
     "images": [
       {
-        "url": "/media/images/spices-chilli-turmeric.webp",
-        "alt": "Garam masala blend alongside whole cinnamon, star anise, cloves, and cardamom",
-        "isIllustrative": true
-      },
-      {
-        "url": "/media/images/prep-grinding-packing.webp",
-        "alt": "Freshly stone-pounded spice blend in mortar",
+        "url": "/media/images/catalogue/garam-masala.jpg",
+        "alt": "Illustrative food photograph of Garam Masala",
         "isIllustrative": true
       }
     ],
@@ -198,8 +178,8 @@
     "detailedDescription": "Tart and bright sun-dried usirikaya powder presented as part of our traditional kitchen essentials catalogue. Note: No unverified medical or health claims are made.",
     "images": [
       {
-        "url": "/media/images/spices-amla-coriander.webp",
-        "alt": "Dried amla powder beside fresh green Indian gooseberries in a terracotta bowl",
+        "url": "/media/images/catalogue/amla-powder.jpg",
+        "alt": "Illustrative food photograph of Amla Powder",
         "isIllustrative": true
       }
     ],
@@ -238,18 +218,13 @@
     "detailedDescription": "Crafted in the spirit of beloved Telugu dining tables, Karam Podi balances roasted lentils, garlic, cumin, and bright red chillies. Pair with piping hot rice or soft idlis.",
     "images": [
       {
-        "url": "/media/images/podi-karam-idli.webp",
-        "alt": "Fiery red Karam Podi in ceramic bowl beside steamed idli and roasted chillies",
-        "isIllustrative": true
-      },
-      {
-        "url": "/media/images/meal-rice-karampodi-ghee.webp",
-        "alt": "Hot white rice served with Karam Podi and melting ghee",
+        "url": "/media/images/catalogue/karam-podi.jpg",
+        "alt": "Illustrative food photograph of Karam Podi",
         "isIllustrative": true
       }
     ],
     "videoUrl": "/media/videos/meal-serving-loop.webm",
-    "videoPoster": "/media/images/meal-rice-karampodi-ghee.webp",
+    "videoPoster": "/media/images/catalogue/karam-podi.jpg",
     "ingredients": ["Red Chillies", "Roasted Bengal Gram", "Urad Dal", "Garlic", "Cumin", "Salt", "Curry Leaves (Illustrative blend)"],
     "ingredientsNote": "Sample recipe composition; verified kitchen recipe confirmed prior to commercial batching.",
     "allergenInfo": "Contains legumes; processed in a kitchen handling sesame and mustard.",
@@ -327,13 +302,8 @@
     "detailedDescription": "A hearty nutty fusion combining leafy munagaku with toasted brown flaxseeds and warm kitchen spices. Illustrative sample product listing.",
     "images": [
       {
-        "url": "/media/images/podi-moringa-curryleaf.webp",
-        "alt": "Moringa and flaxseed podi blend with fresh moringa leaves and golden seeds",
-        "isIllustrative": true
-      },
-      {
-        "url": "/media/images/podi-sesame-flaxseed.webp",
-        "alt": "Roasted flaxseed and moringa podi texture close-up",
+        "url": "/media/images/catalogue/munagaku-avisi-podi.jpg",
+        "alt": "Illustrative food photograph of Munagaku Avisi Podi — Moringa & Flaxseed Blend",
         "isIllustrative": true
       }
     ],
@@ -373,13 +343,8 @@
     "detailedDescription": "Dry-roasted sesame seeds lend a creamy depth that softens the brisk herbal aroma of shade-dried moringa leaves. Sample catalogue product.",
     "images": [
       {
-        "url": "/media/images/podi-sesame-flaxseed.webp",
-        "alt": "Toasted sesame and moringa podi in ceramic bowl with sesame seeds",
-        "isIllustrative": true
-      },
-      {
-        "url": "/media/images/podi-moringa-curryleaf.webp",
-        "alt": "Leafy green moringa podi beside fresh leaves",
+        "url": "/media/images/catalogue/munagaku-nuvvulu-podi.jpg",
+        "alt": "Illustrative food photograph of Munagaku Nuvvulu Podi — Moringa & Sesame Blend",
         "isIllustrative": true
       }
     ],
@@ -541,8 +506,8 @@
     "detailedDescription": "Crafted for lovers of leafy Andhra podis, bringing together both shade-dried munagaku and aromatic karivepaku with roasted dals and mild chilli heat. Sample listing.",
     "images": [
       {
-        "url": "/media/images/podi-moringa-curryleaf.webp",
-        "alt": "Moringa and curry leaf podi blend with fresh green leaves on teakwood",
+        "url": "/media/images/catalogue/munagaku-karivepaku-podi-blend.jpg",
+        "alt": "Illustrative food photograph of Munagaku & Karivepaku Podi Blend",
         "isIllustrative": true
       }
     ],
@@ -581,8 +546,8 @@
     "detailedDescription": "Whole or halved seasonal amla cured with red chilli, ground mustard, fenugreek, and aromatic oil for a vibrant tart-and-spicy accompaniment. Sample storefront listing.",
     "images": [
       {
-        "url": "/media/images/pickle-tomato-ginger-amla.webp",
-        "alt": "Usirikaya amla pickle in artisanal bowl surrounded by spices",
+        "url": "/media/images/catalogue/usirikaya-pickle.jpg",
+        "alt": "Illustrative food photograph of Usirikaya Pickle — Amla",
         "isIllustrative": true
       }
     ],
@@ -622,8 +587,8 @@
     "detailedDescription": "Velvety sun-ripened tomato pickle simmered with tangy tamarind, roasted mustard, curry leaves, and garlic. Beloved across rice, chapati, and breakfast tiffins. Sample listing.",
     "images": [
       {
-        "url": "/media/images/pickle-tomato-ginger-amla.webp",
-        "alt": "Rich glossy red Andhra tomato pickle in stoneware bowl",
+        "url": "/media/images/catalogue/tomato-pickle.jpg",
+        "alt": "Illustrative food photograph of Tomato Pickle",
         "isIllustrative": true
       }
     ],
@@ -663,13 +628,8 @@
     "detailedDescription": "Fragrant fresh ginger balanced harmoniously with jaggery, tamarind, red chillies, and aromatic lentil-garlic tempering. Sample catalogue item.",
     "images": [
       {
-        "url": "/media/images/pickle-tomato-ginger-amla.webp",
-        "alt": "Amber-red Allam ginger pickle served beside fresh ginger root",
-        "isIllustrative": true
-      },
-      {
-        "url": "/media/images/meal-idli-dosa-podi-allam.webp",
-        "alt": "Crispy dosa paired with Allam ginger pickle",
+        "url": "/media/images/catalogue/allam-pickle.jpg",
+        "alt": "Illustrative food photograph of Allam Pickle — Ginger",
         "isIllustrative": true
       }
     ],
@@ -708,18 +668,13 @@
     "detailedDescription": "The pride of Andhra kitchens — tart raw mangoes marinated with vibrant red chilli powder, pungent mustard, whole garlic pods, and golden oil. Sample listing.",
     "images": [
       {
-        "url": "/media/images/pickle-mango-avakaya.webp",
-        "alt": "Authentic red Mango Avakaya in glass jar with raw mango and mustard spices",
-        "isIllustrative": true
-      },
-      {
-        "url": "/media/images/packaging-collection.webp",
-        "alt": "Nanny Spices Mango Avakaya jar mockup",
+        "url": "/media/images/catalogue/mango-avakaya.jpg",
+        "alt": "Illustrative food photograph of Mango Avakaya",
         "isIllustrative": true
       }
     ],
     "videoUrl": "/media/videos/pickle-showcase-loop.webm",
-    "videoPoster": "/media/images/pickle-mango-avakaya.webp",
+    "videoPoster": "/media/images/catalogue/mango-avakaya.jpg",
     "ingredients": ["Raw Green Mango", "Red Chilli Powder", "Mustard Seed Powder", "Garlic Cloves", "Fenugreek", "Turmeric", "Oil", "Salt (Illustrative recipe)"],
     "ingredientsNote": "Sample recipe listing pending final confirmation.",
     "allergenInfo": "Contains mustard.",
@@ -916,18 +871,13 @@
     "detailedDescription": "Bite-sized boneless chicken pieces seared until aromatic and coated in freshly roasted cloves, cardamom, ginger-garlic, and vibrant red chillies. Sample storefront product.",
     "images": [
       {
-        "url": "/media/images/pickle-chicken-gongura.webp",
-        "alt": "Spicy boneless Andhra chicken pickle in dark stoneware bowl with roasted chillies",
-        "isIllustrative": true
-      },
-      {
-        "url": "/media/images/meal-rice-chicken-pickle.webp",
-        "alt": "Steamed rice served with boneless chicken pickle",
+        "url": "/media/images/catalogue/chicken-boneless-pickle.jpg",
+        "alt": "Illustrative food photograph of Chicken Boneless Pickle",
         "isIllustrative": true
       }
     ],
     "videoUrl": "/media/videos/pickle-showcase-loop.webm",
-    "videoPoster": "/media/images/pickle-chicken-gongura.webp",
+    "videoPoster": "/media/images/catalogue/chicken-boneless-pickle.jpg",
     "ingredients": ["Boneless Chicken", "Red Chilli Powder", "Ginger-Garlic Paste", "Whole Garam Masala", "Lemon Juice", "Curry Leaves", "Oil", "Salt (Illustrative recipe)"],
     "ingredientsNote": "Sample recipe listing pending final kitchen batch verification.",
     "allergenInfo": "Non-vegetarian poultry product; packed in a kitchen handling mustard and seafood.",
@@ -964,8 +914,8 @@
     "detailedDescription": "Prepared in classic coastal-Andhra style with bone-in cuts that infuse deep rich flavour into every spoonful of spicy masala oil. Sample storefront listing.",
     "images": [
       {
-        "url": "/media/images/pickle-chicken-gongura.webp",
-        "alt": "Traditional Andhra bone-in chicken pickle with fried garlic and curry leaves",
+        "url": "/media/images/catalogue/chicken-bone-in-pickle.jpg",
+        "alt": "Illustrative food photograph of Chicken Bone-in Pickle",
         "isIllustrative": true
       }
     ],
@@ -1005,8 +955,8 @@
     "detailedDescription": "An unmistakable Telugu delicacy marrying bold tangy gongura paste with tender roasted chicken pieces, roasted garlic, and fragrant curry leaves. Sample listing.",
     "images": [
       {
-        "url": "/media/images/pickle-chicken-gongura.webp",
-        "alt": "Dark rich Gongura Chicken pickle garnished with crisp curry leaves and chillies",
+        "url": "/media/images/catalogue/gongura-chicken-pickle.jpg",
+        "alt": "Illustrative food photograph of Gongura Chicken Pickle",
         "isIllustrative": true
       }
     ],
@@ -1046,8 +996,8 @@
     "detailedDescription": "Deep, velvety meat pickle crafted for special meals — slow-cooked boneless mutton sealed in richly spiced Andhra oil and aromatic whole spices. Sample storefront listing.",
     "images": [
       {
-        "url": "/media/images/pickle-mutton.webp",
-        "alt": "Dark spiced Andhra Mutton Pickle in ceramic dish with crispy curry leaves and garlic",
+        "url": "/media/images/catalogue/mutton-pickle.jpg",
+        "alt": "Illustrative food photograph of Mutton Pickle",
         "isIllustrative": true
       }
     ],
@@ -1087,8 +1037,8 @@
     "detailedDescription": "Coastal Andhra inspired fish pickle featuring crisply fried firm white fish cubes marinated in tangy garlic-fenugreek spice oil. Sample catalogue item.",
     "images": [
       {
-        "url": "/media/images/pickle-fish-prawn.webp",
-        "alt": "Coastal Andhra fish pickle in clay bowl with curry leaves and mustard oil",
+        "url": "/media/images/catalogue/fish-pickle.jpg",
+        "alt": "Illustrative food photograph of Fish Pickle",
         "isIllustrative": true
       }
     ],
@@ -1127,8 +1077,8 @@
     "detailedDescription": "Plump prawns slow-seared with aromatic turmeric, ginger-garlic, roasted masala, and crisp curry leaves for an unforgettable coastal pickle. Sample storefront product.",
     "images": [
       {
-        "url": "/media/images/pickle-fish-prawn.webp",
-        "alt": "Spiced Andhra Royya prawn pickle glowing in red oil with garlic and curry leaves",
+        "url": "/media/images/catalogue/royya-pickle.jpg",
+        "alt": "Illustrative food photograph of Royya Pickle — Prawn Pickle",
         "isIllustrative": true
       }
     ],
@@ -1610,13 +1560,8 @@
     "detailedDescription": "A four-pack assortment with 100g each of Munagaku (moringa leaf), Karivepaku (curry leaf), Nuvvulu (sesame) and Avisi Ginjalu (flaxseed) podi. Serve each variety separately with rice, idli or dosa. Sample pack configuration pending confirmation.",
     "images": [
       {
-        "url": "/media/images/podi-moringa-curryleaf.webp",
-        "alt": "Illustrative moringa and curry leaf podi with fresh leaves",
-        "isIllustrative": true
-      },
-      {
-        "url": "/media/images/podi-sesame-flaxseed.webp",
-        "alt": "Illustrative sesame and flaxseed podi with seeds",
+        "url": "/media/images/catalogue/andhra-podi-combination.jpg",
+        "alt": "Illustrative food photograph of Andhra Podi Combination — 4 Pack",
         "isIllustrative": true
       }
     ],
@@ -1681,8 +1626,8 @@
     "detailedDescription": "Two separate Andhra pickles in one pack. Enjoy savoury pearl-onion Ulli Avakaya and tangy, mustard-spiced Cauliflower Pickle with rice, dal or rotis. Sample pack configuration pending confirmation.",
     "images": [
       {
-        "url": "/media/images/pickle-mirchi-ulli-cauli-dosa.webp",
-        "alt": "Illustrative assortment of Andhra pickles including onion and cauliflower",
+        "url": "/media/images/catalogue/ulli-cauliflower-pickle-combination.jpg",
+        "alt": "Illustrative food photograph of Ulli Avakaya & Cauliflower Pickle Combination",
         "isIllustrative": true
       }
     ],
@@ -1751,8 +1696,8 @@
     "detailedDescription": "Pesara Vadiyalu are green gram based sun-dried snacks, served crisp after frying. Sample product details pending confirmation.",
     "images": [
       {
-        "url": "/media/images/vadiyalu-varieties.webp",
-        "alt": "Illustrative assortment of traditional sun-dried vadiyalu",
+        "url": "/media/images/catalogue/pesara-vadiyalu.jpg",
+        "alt": "Illustrative food photograph of Pesara Vadiyalu",
         "isIllustrative": true
       }
     ],

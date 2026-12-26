@@ -49,8 +49,8 @@ type CheckoutFormValues = z.infer<typeof checkoutSchema>;
 
 export default function CheckoutPage() {
   useSeoMetadata({
-    title: 'Checkout & WhatsApp Order Preview',
-    description: 'Review your Nanny Spices demo order summary, Cash on Delivery preview, or WhatsApp ordering message.',
+    title: 'Checkout & WhatsApp Orders',
+    description: 'Review your Nanny Spices basket and send an order request through WhatsApp.',
     canonicalPath: '/checkout',
   });
 
@@ -59,7 +59,7 @@ export default function CheckoutPage() {
   const { items, couponCode } = useAppSelector((s) => s.cart);
   const totals = selectCartTotals(items, couponCode);
 
-  const [paymentMethod, setPaymentMethod] = useState<PaymentMethod>('cod-demo');
+  const [paymentMethod, setPaymentMethod] = useState<PaymentMethod>(siteConfig.payments.whatsappOrderEnabled ? 'whatsapp' : 'cod-demo');
   const [copiedMsg, setCopiedMsg] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
 
@@ -81,7 +81,7 @@ export default function CheckoutPage() {
       state: 'Andhra Pradesh',
       pinCode: '',
       deliveryInstructions: '',
-      whatsappConsent: true,
+      whatsappConsent: false,
     },
   });
 
@@ -148,7 +148,14 @@ export default function CheckoutPage() {
         : null;
 
     if (paymentMethod === 'whatsapp' && whatsappData) {
-      window.open(whatsappData.whatsappUrl, '_blank', 'noopener,noreferrer');
+      if (!whatsappData.hasConfiguredNumber) {
+        setIsSubmitting(false);
+        return;
+      }
+      // Keep the basket until the customer has actually sent the message in WhatsApp.
+      window.location.assign(whatsappData.whatsappUrl);
+      setIsSubmitting(false);
+      return;
     }
 
     const demoOrder = await orderService.createDemoOrder({
@@ -188,15 +195,15 @@ export default function CheckoutPage() {
 
   return (
     <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 sm:py-12 lg:px-8">
-      <Breadcrumbs items={[{ label: 'Cart', to: '/cart' }, { label: 'Demo Checkout' }]} />
+      <Breadcrumbs items={[{ label: 'Cart', to: '/cart' }, { label: 'Checkout' }]} />
 
       <div className="mb-8 rounded-3xl border border-turmeric-400/40 bg-turmeric-50 p-4 sm:p-5">
         <div className="flex items-start gap-3 text-sm text-earth-900">
           <AlertCircle className="mt-0.5 h-5 w-5 shrink-0 text-turmeric-700" aria-hidden="true" />
           <div>
-            <p className="font-bold">Storefront Preview — Demo Checkout Mode</p>
+            <p className="font-bold">{paymentMethod === 'whatsapp' ? 'Order through WhatsApp' : 'Cash on Delivery Preview'}</p>
             <p className="mt-0.5 text-xs leading-relaxed text-earth-700">
-              This checkout operates in local demo mode. Submitting generates a local reference receipt in LocalStorage and optionally opens your pre-formatted WhatsApp order message. No real payment is charged and no live order is dispatched yet.
+              {paymentMethod === 'whatsapp' ? 'Review your details and open WhatsApp to send your order request to Nanny Spices. Your order is confirmed once the business replies. No payment is collected here.' : 'Cash on Delivery is a local demo preview and does not submit an order.'}
             </p>
           </div>
         </div>
@@ -449,13 +456,13 @@ export default function CheckoutPage() {
                   <div className="flex flex-wrap items-center gap-2">
                     <MessageCircle className="h-4 w-4 text-curry-600" aria-hidden="true" />
                     <span className="text-sm font-bold text-earth-900">
-                      Order via WhatsApp (Review Message Before Sending)
+                      Order via WhatsApp
                     </span>
                   </div>
                   <p className="mt-1 text-xs text-earth-600">
                     {whatsappPreview.hasConfiguredNumber
                       ? `Opens WhatsApp chat with our configured business number (+${siteConfig.contact.whatsappNumber}).`
-                      : 'No business WhatsApp number is configured yet in site-config.ts / VITE_WHATSAPP_NUMBER. You can still review, copy, or open WhatsApp composer with your formatted basket.'}
+                      : 'WhatsApp ordering is unavailable until the store configures its business number.'}
                   </p>
                 </div>
               </label>
@@ -494,7 +501,7 @@ export default function CheckoutPage() {
                     className="mt-0.5 h-4 w-4 accent-curry-500"
                   />
                   <span>
-                    I consent to include my entered delivery address and mobile number in the generated WhatsApp order enquiry message.
+                    Include my name, contact details and delivery address in the WhatsApp message.
                   </span>
                 </label>
 
@@ -596,6 +603,7 @@ export default function CheckoutPage() {
               size="lg"
               fullWidth
               isLoading={isSubmitting}
+              disabled={paymentMethod === 'whatsapp' && !whatsappPreview.hasConfiguredNumber}
               rightIcon={
                 paymentMethod === 'whatsapp' ? (
                   <ExternalLink className="h-4 w-4" aria-hidden="true" />
@@ -603,12 +611,12 @@ export default function CheckoutPage() {
               }
             >
               {paymentMethod === 'whatsapp'
-                ? 'Open WhatsApp & Save Demo Summary'
+                ? 'Continue to WhatsApp'
                 : 'Preview Demo Order Confirmation'}
             </Button>
 
             <p className="text-center text-[11px] text-earth-500">
-              Demo storefront preview — no financial charge or live order placement occurs.
+              WhatsApp opens with your message ready to send. Your basket stays saved here.
             </p>
           </div>
         </aside>

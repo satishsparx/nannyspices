@@ -4,3 +4,10 @@ node_modules
 .claude
 .codex
 .gemini
+
+# Local originals from image generation
+generated_images/
+
+# Local environment settings
+.env.local
+.env.*.local

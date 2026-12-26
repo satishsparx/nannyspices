@@ -20,7 +20,7 @@ export function buildWhatsAppOrderMessage(params: {
   const { items, subtotal, deliveryCharge, discountAmount, couponCode, totalAmount, address } = params;
 
   const lines: string[] = [
-    `*${siteConfig.brandName} — Order Enquiry (Storefront Preview)*`,
+    `*${siteConfig.brandName} — Order Request*`,
     '',
     '*Items Selected:*',
   ];
@@ -61,7 +61,7 @@ export function buildWhatsAppOrderMessage(params: {
   }
 
   lines.push('');
-  lines.push('_Sent from Nanny Spices storefront demo checkout._');
+  lines.push('_Sent from the Nanny Spices storefront. Please confirm availability and delivery._');
 
   const previewText = lines.join('\n');
   const encoded = encodeURIComponent(previewText);

@@ -85,7 +85,7 @@ export const siteConfig: SiteConfig = {
     email: import.meta.env.VITE_CONTACT_EMAIL || '',
     phone: import.meta.env.VITE_CONTACT_PHONE || '',
     whatsappNumber: rawWhatsapp,
-    whatsappConfigured: rawWhatsapp.length >= 10,
+    whatsappConfigured: /^[1-9]\d{9,14}$/.test(rawWhatsapp),
     addressLine: import.meta.env.VITE_BUSINESS_ADDRESS || '',
     cityRegion: import.meta.env.VITE_BUSINESS_LOCATION || 'Andhra Pradesh, India',
     workingHours: import.meta.env.VITE_BUSINESS_HOURS || '',
